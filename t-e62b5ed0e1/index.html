@@ -1968,7 +1968,7 @@ function trRecv(back){const d=$('dlg'),inp=el('input',{type:'file',multiple:true
     d.replaceChildren(...[el('div',{class:'flwin'},svg('tick'),el('h2',{},fin?'اكتمل النقل':'وصل هذا الملف'),el('p',{class:'soft'},(L.length?'وصل: '+L.join('، ')+'.':'لا جديد في الملف.')+(fin?' ودُمج مع ما في هذا الجهاز دون حذف شيء.':''))),bad?el('p',{class:'soft'},bad):null,fin?null:el('p',{},'بقي الملف '+r.left.join(' و')+'. اختره لتكتمل بقية ما أرسلته.'),r.miss.length&&fin?el('p',{class:'soft'},'محفوظات لم توجد تسجيلاتها هنا: '+[...new Set(r.miss)].slice(0,4).join('، ')+(r.miss.length>4?' وغيرها':'')+'. أضف تسجيلها ثم استلم الملف مرة أخرى.'):null,say,el('div',{class:'stack'},fin?btn('ابدأ',()=>location.reload(),'main'):b,btn(fin?'إغلاق':'لاحقًا',()=>location.reload())),inp].filter(Boolean));say.textContent=''};
   d.replaceChildren(el('h2',{},'استلم من جهازك الآخر'),el('ol',{class:'steps'},el('li',{},IOS()?'إن وصلك الملف عبر AirDrop فاختر «حفظ في الملفات».':'احفظ الملف في هذا الجهاز.'),el('li',{},'اضغط «اختر الملف»، واختر ملف سمّاع أو ملفاته كلها.'),el('li',{},'يُدمج مع ما هنا، ولا يُمسح شيء.')),say,b,inp,btn('رجوع',back,'',{style:'width:100%;margin-top:10px'}))}
 /* التحديث: الملف الصغير version.json يقول وش آخر نسخة */
-const APP_V='2026.12.22-25-dev250';
+const APP_V='2026.12.22-25-dev251';
 let swReg=null;
 if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('t-e62b5ed0e1/sw.js').then(r=>{swReg=r}).catch(()=>{});
 async function checkUpdate(loud){let v=null;
