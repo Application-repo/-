@@ -1,0 +1,2 @@
+<!DOCTYPE html><meta charset=utf-8><meta name=robots content=noindex><title>t</title><pre id=o></pre><script>
+(async()=>{for(const u of (new URLSearchParams(location.search).get('u')||'').split('|').filter(x=>/^https:\/\/(s2\.ketabonline\.com|[\w.-]*islamway\.net|[\w.-]*quranpedia\.net)\//.test(x))){let r='';try{const a=await fetch(u,{headers:{},referrerPolicy:'no-referrer'});r=a.status+' '+a.headers.get('content-type')+' '+a.headers.get('content-length');a.body?.cancel()}catch(e){r='BLOCKED '+e}o.textContent+=u+'\n'+r+'\n'}o.textContent+='END'})()</script>
