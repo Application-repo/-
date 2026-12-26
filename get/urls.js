@@ -1,0 +1,51 @@
+const F='https://files.a-alqasim.com/',A=F+'audio/Mutoon/',G='AbdulHamidAbdullahGhraio',L={
+bq:['منظومة البيقوني','عبد الحميد القريو',G+'/0401AlBayqooni_'+G,'2.5'],il:['منظومة الإلبيري','عبد الحميد القريو',G+'/0402AlIlbiri_'+G,'7'],aj:['الآجرومية','عبد الحميد القريو',G+'/0403AlAajurrumiyyah_'+G,'11'],af:['ألفية ابن مالك','عبد الحميد القريو',G+'/0603AlfiyyahIbnMaalik_'+G,'57'],
+sf:['الشاطبية','عبد الغني صادق الفقيه','AbdulGhaniSaadiqAlFaqeeh/0814AsShaatibiyyah_AbdulGhaniSaadiqAlFaqeeh','74'],nw:['الأربعون النووية','عبد الحميد القريو','AbdulHamidAbdullahGhraio/020402AlArbaunHawaashee_AbdulHamidAbdullahGhraio',''],
+nh:['الأربعون النووية','راشد الحليبة','RaashidAlHulaybah/0204AlArbaunAnNawawiyah_RaashidAlHulaybah',''],
+ad:['مختصر الأذكار والآداب','عبد الحميد القريو','AbdulHamidAbdullahGhraio/0102MukhtasarAlAthkaar_AbdulHamidAbdullahGhraio',''],
+ug:['الأصول الثلاثة','عبد الحميد القريو','AbdulHamidAbdullahGhraio/0201ThalaathAlUsul_AbdulHamidAbdullahGhraio',''],
+uz:['الأصول الثلاثة','عبد الله الزوري','AbdullahAzZwary/0201AlUsulAtThalaath_AbdullahAzZwary',''],
+qg:['القواعد الأربع','عبد الحميد القريو','AbdulHamidAbdullahGhraio/0202AlQawaidAlArba_AbdulHamidAbdullahGhraio',''],
+qy:['القواعد الأربع','يوسف العيناتي','YusufAlAynaaty/0202AlQawaidAlArba_YusufAlAynaaty',''],
+nz:['نواقض الإسلام','عبد الله الزوري','AbdullahAzZwary/0203NawaaqidAlIslaam_AbdullahAzZwary',''],
+ns:['نواقض الإسلام','عبد العزيز الصيني','AbdulAzizAsSini/0203NawaaqidAlIslaam_AbdulAzizAsSini',''],
+tg:['شروط الصلاة وأركانها وواجباتها','عبد الحميد القريو','AbdulHamidAbdullahGhraio/0302ShurutAsSalaah_AbdulHamidAbdullahGhraio',''],
+ts:['شروط الصلاة وأركانها وواجباتها','عبد العزيز الصيني','AbdulAzizAsSini/0302ShurutAsSalaah_AbdulAzizAsSini',''],
+tz:['شروط الصلاة وأركانها وواجباتها','عبد الله الزوري','AbdullahAzZwary/0302ShurutAsSalaah_AbdullahAzZwary',''],
+wz:['كتاب التوحيد','عبد الله الزوري','AbdullahAzZwary/0303KitaabAtTawheed_AbdullahAzZwary',''],
+ils:['منظومة الإلبيري','عبد العزيز الصيني','AbdulAzizAsSini/0402AlIlbiri_AbdulAzizAsSini',''],
+ws:['العقيدة الواسطية','عبد العزيز الصيني','AbdulAzizAsSini/0404AlWaasitiyyah_AbdulAzizAsSini',''],
+wq:['الورقات','عبد العزيز الصيني','AbdulAzizAsSini/0501AlWaraqat_AbdulAzizAsSini',''],
+hk:['عنوان الحكم','عبد العزيز الصيني','AbdulAzizAsSini/0502UnwanAlHikm_AbdulAzizAsSini',''],
+rh:['الرحبية','عبد العزيز الصيني','AbdulAzizAsSini/0503ArRahbiyah_AbdulAzizAsSini',''],
+th:['العقيدة الطحاوية','عبد العزيز الصيني','AbdulAzizAsSini/0504AtTahawiyah_AbdulAzizAsSini',''],
+uss:['الأصول الثلاثة','عبد العزيز الصيني','AbdulAzizAsSini/0201AlUsulAtThalaath_AbdulAzizAsSini',''],
+qs:['القواعد الأربع','عبد العزيز الصيني','AbdulAzizAsSini/0202AlQawaidAlArba_AbdulAzizAsSini',''],
+tus:['تحفة الأطفال','عبد العزيز الصيني','AbdulAzizAsSini/0301ThufatUlAtfaal_AbdulAzizAsSini',''],
+ws2:['كتاب التوحيد','عبد العزيز الصيني','AbdulAzizAsSini/0303KitaabAtTawheed_AbdulAzizAsSini',''],
+bm:['بلوغ المرام','عبد العزيز الصيني','AbdulAzizAsSini/0601Buloogh_AbdulAzizAsSini',''],
+zdm:['زاد المستقنع','ماجد مصطفى','MaajidMustafa/0602Zaad_MaajidMustafa',''],
+zda:['زاد المستقنع','عامر العامري','AmirAlAmiri/0602Zaad_AmirAlAmiri',''],
+jq:['الجزرية','عبد الحميد القريو','AbdulHamidAbdullahGhraio/0803AlJazariyah_AbdulHamidAbdullahGhraio',''],
+js:['الجزرية','عبد العزيز الصيني','AbdulAzizAsSini/0803AlJazariyah_AbdulAzizAsSini',''],
+jz:['الجزرية','عبد الله الزوري','AbdullahAzZwary/0803AlJazariyah_AbdullahAzZwary',''],
+jh:['الجزرية','د. محمود بن حليم','MahmudHaleem/0803AlJazariyah_MahmudHaleem',''],
+jy:['الجزرية','يوسف العيناتي','YusufAlAynaaty/0803AlJazariyah_YusufAlAynaaty',''],
+jsh:['الجزرية','سيف الرحمن شاهين','SayfAlRahmaanShaaheen/0803AlJazariyah_SayfAlRahmaanShaaheen',''],
+jhu:['الجزرية','عبد الله حذيفة','AbdullahHuthaifah/0803AlJazariyah_AbdullahHuthaifah',''],
+jaw:['الجزرية','عامر العولقي','AmirAlAwlaqi/0803AlJazariyah_AmirAlAwlaqi',''],
+jan:['الجزرية','عبد العزيز محمد أنور','AbdulAzizMuhammadAnwar/0803AlJazariyah_AbdulAzizMuhammadAnwar',''],
+dq:['الدرة المضية','عبد الحميد القريو','AbdulHamidAbdullahGhraio/0820AdDurrahAlMudeeah_AbdulHamidAbdullahGhraio',''],
+df:['الدرة المضية','عبد الغني الفقيه','AbdulGhaniSaadiqAlFaqeeh/0820AdDurrahAlMudeeah_AbdulGhaniSaadiqAlFaqeeh',''],
+dh:['الدرة المضية','د. محمود بن حليم','MahmudHaleem/0820AdDurrahAlMudeeah_MahmudHaleem',''],
+shf:['الشاطبية','عبد الغني الفقيه','AbdulGhaniSaadiqAlFaqeeh/0814AsShaatibiyyah_AbdulGhaniSaadiqAlFaqeeh','74'],
+sh:['الشاطبية','د. محمود بن حليم','MahmudHaleem/0814AsShaatibiyyah_MahmudHaleem','72']};
+/* ملفات الكتب كما هي في موقع الشيخ. اسم الصفحة هو اسم الملف بحروف صغيرة، وما اختلف مذكور هنا */
+const M='081801AlHaiyyahFiAsSunnah 083402KitabUmarFilQada 081301MiatAlMaaniWaAlBayaan 081701QaseedahFiFadlOmAlMumineen 0101Athkaar 081401AsShaatibiyyah 082001AdDurrahAlMudeeah 080101Nukhbah 080401Kashf 080601AlMuharrar 080501AlfiyyahAlIraaqi 070301Jazariyyah 081501AlHamawiyyah 070201AfraadAlBukhari 070301AfraadMuslim 070302AfraadMuslim 070101Muttafaq 070102Muttafaq 070103Muttafaq 080801AlfiyyahAsSuyouti 080701AlfiyyahAlIraaqiSeerah 080901TuhfatAlMuluk 071101AlMeiyyahSeerah 083302AtTaiyyah 081201MuqaddimahTafseer 080201AlUmdatuFilAhkaam'.split(' '),
+X={'0838itiqadashshaafiee':'083802ItiqadAshShaafiee','0839itiqadalbukhari':'083902ItiqadAlBukhari','0828murtaqalwusool':'082801MurtaqalWusool','0823qatrannadaa':'082301QatrAnNadaa_Sample','02mutoon':'0200Mutoon','03mutoon':'0300Mutoon','0400mutoon':'0400Mutoon','0500mutoon':'0500Mutoon','0601buloogh':'060101Buloogh','0602zaad':'060201Zaad','0603alfiyyah':'060301Alfiyyah','0837tayyibahannashr':'083701TayyibahAnNashr','0826nazimatuzzuhr':'082601NazimatuzZuhr','0821attadmuriyyah':'082101AtTadmuriyyah','0819lumahalitiqaad':'081901LumahAlItiqaad','0816milhataleraab':'081601MilhatAlEraab','0810laamiyyahalafaal':'081001LaamiyyahAlAfaal','0825alkhazrajiyah':'082501AlKhazrajiyah','0827mukhtasarabishuja':'082701MukhtasarAbiShuja'},
+S='01SharhUsoolAtThalaath 02SharhAlQawaidAlArba 03SharhNawaaqidAlIslaam 04SharhAlArbaeenAnNawawiyah 05SharhThufatUlAtfaal 06SharhShurutAsSalaah 07SharhKitaabAtTawheed 08SharhAlBayqooni 09SharhAlIlbiri 10SharhAlAajurrumiyyah 11SharhAlWaasitiyyah 12SharhAlWaraqat 13SharhUnwanAlHikm 14SharhArRahbiyah 15SharhAtTahawiyah'.split(' ');
+const Y={'083102qasidahfissunnah':'083102pdf','083201bidayatussul':'083201pdf','082901alilm':'082901pdf'};
+
+/* سهم الرجوع إلى سمّاع في الآيفون: زر «سمّاع» الصغير يكون في زاوية الشاشة العليا */
+function coach(rtl){document.getElementById('co')?.remove();const o=document.createElement('div');o.id='co';o.setAttribute('role','dialog');o.setAttribute('aria-label','الرجوع إلى سمّاع');o.innerHTML=`<style>#co{position:fixed;inset:0;z-index:99;background:rgb(6 8 10/.95);color:#fff;font:19px/1.6 system-ui,-apple-system,sans-serif;animation:cof .25s both}#co svg{position:absolute;top:6px;${rtl?'right':'left'}:10px;width:150px;height:170px;${rtl?'transform:scaleX(-1)':''}}#co path{fill:none;stroke:#ffd34d;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}#co .g{animation:cob .7s ease-in-out infinite alternate}#co .x{position:absolute;top:178px;inset-inline:24px;text-align:center}#co b{display:block;font-size:27px;line-height:1.4;margin-bottom:8px}#co i{font-style:normal;display:inline-block;background:#fff;color:#111;border-radius:9px;padding:0 10px}#co button{margin-top:22px;min-height:52px;padding:8px 30px;border:2px solid #fff;border-radius:16px;background:none;color:#fff;font:inherit;font-weight:700}@keyframes cof{from{opacity:0}}@keyframes cob{from{transform:translate(9px,11px)}}@media(prefers-reduced-motion:reduce){#co,#co .g{animation:none}}</style><svg viewBox="0 0 150 170" aria-hidden="true"><g class="g"><path d="M118 158C126 96 96 46 34 22"/><path d="M66 10L28 19L48 54"/></g></svg><div class="x"><b>اضغط <i>سمّاع</i> هنا</b>كلمة صغيرة في زاوية الشاشة، تعيدك إلى التطبيق.<br>وإن لم تجدها فافتح سمّاع من الشاشة الرئيسية.<br><button type="button">فهمت</button></div>`;
+  o.onclick=()=>o.remove();document.body.append(o);o.querySelector('button').focus({preventScroll:true})}
