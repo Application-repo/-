@@ -110,9 +110,9 @@ input[type=checkbox]{width:26px;height:26px;accent-color:var(--coral);flex:none}
 #what{font-size:15px;opacity:.8}#round{font-size:13px;color:rgb(255 255 255/.65);margin-bottom:auto}
 #read{height:40vh;max-height:46vh;overflow:auto;padding:14px 16px;margin:-6px -16px;font-size:calc(clamp(24px,7.2vw,34px) * var(--rs,1));line-height:1.9;font-weight:600}@font-face{font-family:'Uthmanic Hafs';src:url(mushaf/uthmanic-hafs.otf) format('opentype');font-display:swap}.qt,body.qf #read,body.qf .pv-tx,body.qf .body.clip .list .go>b{font-family:'Uthmanic Hafs','Readex Pro',serif!important;font-weight:400!important}.ayx{font-family:'Readex Pro',sans-serif;font-size:.89em;pointer-events:none}.shbd .ayw{font-family:'Uthmanic Hafs','Readex Pro',serif;font-weight:400;font-size:1.12em}body.qf #read{line-height:2.1}body.qf #read .ly{line-height:2}.qt{line-height:2.1!important}
 #read{isolation:isolate}#read .wd{position:relative}
-#read .ly{display:flex;gap:10px;align-items:baseline;width:100%;text-align:start;background:transparent;border:0;box-shadow:none;padding:6px 4px;margin:0;font-size:clamp(17px,4.6vw,21px);line-height:1.6;font-weight:500;opacity:.42;color:inherit;min-height:44px;border-radius:12px}
+#read .ly{display:flex;gap:10px;align-items:baseline;width:100%;text-align:start;background:transparent;border:0;box-shadow:none;padding:6px 4px;margin:0;font-size:.7em;line-height:1.6;font-weight:500;opacity:.42;color:inherit;min-height:44px;border-radius:12px}
 #read .ly:hover,#read .ly:focus-visible{opacity:.75}
-#read .ly .lyn{font-size:13px;opacity:.8;flex:none;min-width:22px}
+#read .ly .lyn{font-size:max(11px,.62em);opacity:.8;flex:none;min-width:22px}
 #read .ly.prev{opacity:.3}
 #read.man .ly{opacity:.92}#read .lycur{padding:4px 0}
 #read{position:relative;scroll-behavior:auto}#read:has(>.rin){overflow:hidden;touch-action:none;overscroll-behavior:contain}
@@ -533,7 +533,7 @@ html.ffa *:not(svg):not(svg *){font-family:"Vazirmatn","Readex Pro",sans-serif!i
 /* المراجعة: النص مخفي لين تسمع البيت كامل */
 #hidmsg{margin:0;font-size:16px;color:rgb(255 255 255/.8)}.play:not(.quiz) #hidmsg{display:none}
 .play.quiz #read{visibility:hidden}
-#hidmsg{white-space:pre-line;line-height:1.9;font-size:19px!important}.shw{width:100%;min-height:68px;font-size:22px!important;font-weight:800;margin:4px 0 12px;background:linear-gradient(120deg,#ffb52e,#ff9a00)!important;color:#2b1700!important}.shw[hidden]{display:none!important}.nxw{display:grid;grid-template-rows:auto 1fr;gap:6px;min-width:0}.nxw .ptop{display:grid!important;gap:2px;margin:0;font-size:13px;text-align:center}.nxw button{min-height:60px!important;width:100%}.keys button:disabled{opacity:.4}#hidmsg{border:1.5px dashed rgb(255 255 255/.35);border-radius:16px;padding:14px 10px}.play.quiz #shall{display:none!important}
+/* خيارات الجلسة: مطوية حتى يفتحها */.popt>summary{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:8px 16px;border-radius:18px;background:var(--key);color:inherit;font-weight:700;font-size:16px;cursor:pointer;list-style:none}.popt>summary::-webkit-details-marker{display:none}.popt>summary svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.popt[open]>summary .chev{transform:rotate(180deg)}.popt>div{display:grid;gap:10px;margin-top:10px}:root[data-skin] .popt>summary{background:var(--key);border:1px solid rgb(255 255 255/.2)}#hidmsg{white-space:pre-line;line-height:1.9;font-size:19px!important}.shw{width:100%;min-height:68px;font-size:22px!important;font-weight:800;margin:4px 0 12px;background:linear-gradient(120deg,#ffb52e,#ff9a00)!important;color:#2b1700!important}.shw[hidden]{display:none!important}.nxw{display:grid;grid-template-rows:auto 1fr;gap:6px;min-width:0}.nxw .ptop{display:grid!important;gap:2px;margin:0;font-size:13px;text-align:center}.nxw button{min-height:60px!important;width:100%}.keys button:disabled{opacity:.4}#hidmsg{border:1.5px dashed rgb(255 255 255/.35);border-radius:16px;padding:14px 10px}.play.quiz #shall{display:none!important}
 /* مكان السهم داخل الصفحة نفسها عشان ما يغطي شي */
 .hslot{position:relative;height:0;transition:height .3s}.hslot .hint{position:absolute;top:0}
 /* شريط التظليل يلحقك داخل الشرح */
@@ -658,7 +658,7 @@ const au={p:null,pcm:null,cs:null,ci:-1,off:0,url:null,sw:0,want:false,pend:null
 AU.addEventListener('timeupdate',()=>{if(!au.sw)au.ontimeupdate?.()});AU.addEventListener('seeked',()=>{if(!au.sw)au.onseeked?.()});
 AU.addEventListener('play',()=>{au.want=true;au.onplay?.()});AU.addEventListener('pause',()=>{if(au.sw||!au.cs||(!au.last&&(AU.ended||AU.currentTime>=AU.duration-.06)))return;au.want=false;au.onpause?.()});
 AU.addEventListener('ended',()=>{if(!au.cs||au.sw)return;if(!au.last){au.want=true;au.go(au.ci+1,au.cs[au.ci+1].s)}else au.onended?.()});
-AU.addEventListener('error',()=>{if(!au.cs||!AU.getAttribute('src'))return;if(au.tries++<2){const t=au.currentTime;au.go(au.ci<0?0:au.ci,t)}else au.onerror?.()});
+AU.addEventListener('error',()=>{if(!au.cs||!AU.getAttribute('src'))return;const n=au.tries++,id=au.n0;if(n<4)setTimeout(()=>{if(au.cs&&au.n0===id){const t=au.currentTime;au.go(au.ci<0?0:au.ci,t)}},[0,200,600,1200][n]);else au.onerror?.()});
 const el=(t,p={},...k)=>{const e=document.createElement(t);for(const a in p){const v=p[a];if(a.startsWith('on'))e[a]=v;else if(a==='class')e.className=v;else if(v===true)e.setAttribute(a,'');else if(v!==false&&v!=null)e.setAttribute(a,v)}e.append(...k.flat().filter(x=>x!=null&&x!==false));return e};
 const btn=(t,f,c,x={})=>el('button',{type:'button',class:c||'',onclick:f,...x},t);
 const fmt=s=>{s=Math.max(0,Math.floor(s||0));const m=Math.floor(s/60)%60,h=Math.floor(s/3600),z=String(s%60).padStart(2,'0');return h?h+':'+String(m).padStart(2,'0')+':'+z:m+':'+z};
@@ -2195,7 +2195,7 @@ function trRecv(back){const d=$('dlg'),inp=el('input',{type:'file',multiple:true
     d.replaceChildren(...[el('div',{class:'flwin'},svg('tick'),el('h2',{},fin?'اكتمل النقل':'وصل هذا الملف'),el('p',{class:'soft'},(L.length?'وصل: '+L.join('، ')+'.':'لا جديد في الملف.')+(fin?' ودُمج مع ما في هذا الجهاز دون حذف شيء.':''))),bad?el('p',{class:'soft'},bad):null,fin?null:el('p',{},'بقي الملف '+r.left.join(' و')+'. اختره لتكتمل بقية ما أرسلته.'),r.miss.length&&fin?el('p',{class:'soft'},'محفوظات لم توجد تسجيلاتها هنا: '+[...new Set(r.miss)].slice(0,4).join('، ')+(r.miss.length>4?' وغيرها':'')+'. أضف تسجيلها ثم استلم الملف مرة أخرى.'):null,say,el('div',{class:'stack'},fin?btn('ابدأ',()=>location.reload(),'main'):b,btn(fin?'إغلاق':'لاحقًا',()=>location.reload())),inp].filter(Boolean));say.textContent=''};
   d.replaceChildren(el('h2',{},'استلم من جهازك الآخر'),el('ol',{class:'steps'},el('li',{},IOS()?'إن وصلك الملف عبر AirDrop فاختر «حفظ في الملفات».':'احفظ الملف في هذا الجهاز.'),el('li',{},'اضغط «اختر الملف»، واختر ملف سمّاع أو ملفاته كلها.'),el('li',{},'يُدمج مع ما هنا، ولا يُمسح شيء.')),say,b,inp,btn('رجوع',back,'',{style:'width:100%;margin-top:10px'}))}
 /* التحديث: الملف الصغير version.json يقول وش آخر نسخة */
-const APP_V='2026.12.22-25-dev329';
+const APP_V='2026.12.22-25-dev334';
 let swReg=null;
 if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('t-e62b5ed0e1/sw.js').then(r=>{swReg=r}).catch(()=>{});
 async function checkUpdate(loud){let v=null;
@@ -3174,7 +3174,7 @@ function tafBody(c,draw){const mq=muQ(c),N=tafN(c),h=TAFM.has(N),cur=LS.get('taf
   el('div',{class:'amt tfo'},...TAFO.map(([k,t,x])=>btn([el('span',{},el('b',{},t),el('span',{class:'soft'},x))],()=>{LS.set('taf',k);draw()},k===cur?'on':'',{disabled:!h,'aria-pressed':k===cur}))),h&&(cur==='1'||cur==='2')?field('tafr','تكرار التفسير',pickOne([['0','المرة الأولى فقط'],['1','مع كل تكرار للآية']],LS.get('tafr')==='1'?'1':'0',v=>LS.set('tafr',v))):null,
   (()=>{const f=field('tfst','سرعة التفسير',pickOne(SPEEDS,tafSp(),v=>{LS.set('tafsp',v);if(ses&&!fastHeld)au.playbackRate=rateNow()}));f.lastChild.disabled=!h;return f})()].filter(Boolean)}
 function tafDlg(re,sp,c){const d=$('dlg'),key=()=>[LS.get('taf'),LS.get('tafsp'),LS.get('tafr'),TAFM.has(tafN(c))].join(),was=key();d.onclose=()=>{d.onclose=null;if(was!==key())re?.()};
-  const draw=()=>d.replaceChildren(el('h2',{},'التفسير المسموع'),...tafBody(c,draw),btn('تم',()=>d.close(),'main',{style:'width:100%;margin-top:12px'}));draw();d.showModal()}
+  const draw=()=>d.replaceChildren(el('h2',{},c.kind!=='quran'?'السرعة':sp?'السرعة والتفسير':'التفسير المسموع'),...(sp?[field('sps',c.kind==='quran'?'سرعة التلاوة':'سرعة القراءة',pickOne(SPEEDS,sp.get(),v=>sp.set(+v)))]:[]),...(c.kind==='quran'?tafBody(c,draw):[]),btn('تم',()=>d.close(),'main',{style:'width:100%;margin-top:12px'}));draw();d.showModal()}
 /* تجهيز الجلسة */
 async function showFree(c,ls){const r=await freeOf(c);if(!r)return;ls?showSetup(r.z,r.z+c.parts.length-1,r.cs,true):showSetup(r.z+r.f,Math.min(r.t-1,r.z+r.f+4),r.cs)}
 async function freeOf(c){const cs=freeClips(c);if(c.sec!=null){const off=cs.filter(x=>x.off);if(off.length===cs.length&&!await needRec(cs,c.group))return;off.forEach(x=>{x.off=false})}
@@ -3448,13 +3448,13 @@ function startSession(c,list,ov){man=false;carMode=false;LS.set('last',JSON.stri
   endSession(true);pv.pause();
   const tf=tafOpt(list.map(i=>({c,i})));if(tf){AU.src=SIL;AU.play().catch(()=>{})}
   const plan=makePlan(list.map(i=>({...c.parts[i],ref:c.parts[i],c})),list.map(i=>i+1),{...c.o,...ov,chime:true,taf:tf});if(tf)plan.multi=true;
-  ses={clip:c,plan,lap:1,ov:MY.loop?true:null,solo:list.length===1,done:false};idx=0;seeking=false;openNote=false;wantRate=c.o.speed;
+  ses={clip:c,plan,lap:1,ov:MY.loop?true:null,solo:list.length===1,done:false,re0:{L:list.map(i=>({c,i})),o:{...c.o,...ov}},whole:1,wn:1};idx=0;seeking=false;openNote=false;wantRate=c.o.speed;
   au.rate=wantRate;au.load(plan,tf?null:pcm);resume();showPlay();
 }
 /* جلسة حرة: أبيات من أي مكان في المتن، ولو كان المتن كله */
 function startFree(L,o,ls){man=false;carMode=false;if(!L.length)return;AU.src=SIL;AU.play().catch(()=>{});endSession(true);pv.pause();
   const plan=makePlan(L.map(({c,i})=>({...c.parts[i],ref:c.parts[i],c})),L.map(x=>x.i+1),{...o,chime:true,taf:tafOpt(L)});plan.multi=true;
-  const me=ses={qs:L[0].c.kind==='quran'?MSH.find(m=>m.t===L[0].c.group):null,re:{L,o,ls},plan,lap:1,ov:!ls&&MY.loop?true:null,solo:!ls&&L.length===1,done:false,multi:true,listen:!!ls,whole:ls?o.whole??1:1,wn:1,ord:L.map(x=>x.c.parts[x.i]),no:new Map(L.map(x=>[x.c.parts[x.i],pn(x.c,x.i)]))};
+  const me=ses={qs:L[0].c.kind==='quran'?MSH.find(m=>m.t===L[0].c.group):null,re:{L,o,ls},plan,lap:1,ov:!ls&&MY.loop?true:null,solo:!ls&&L.length===1,done:false,multi:true,listen:!!ls,whole:ls||o.rng?o.whole??1:1,wn:1,ord:L.map(x=>x.c.parts[x.i]),no:new Map(L.map(x=>[x.c.parts[x.i],pn(x.c,x.i)]))};
   Object.defineProperty(me,'clip',{get:()=>plan.parts[plan.st[Math.min(idx,plan.st.length-1)].it.at(-1)].c});
   idx=0;seeking=false;openNote=false;wantRate=o.speed;au.rate=wantRate;au.load(plan,null);resume();showPlay();
 }
@@ -3497,7 +3497,7 @@ au.ontimeupdate=()=>{if(!ses||seeking||ses.done)return;if(!ses.review&&au.durati
 au.onended=()=>{if(!ses||ses.done)return;if(ses.review&&ses.wait!=null){au.pause();tick(au.currentTime);return}const cur=ses.plan.st[idx];if(isLoop(cur)){loopBack(lpG(cur));au.play().catch(()=>{});return}finish()};
 function finish(){if(!ses||ses.done||ses.wt&&performance.now()-ses.wt<400)return;if(muGate(idx,finish))return;heard(idx);
   /* استماع فقط: يعود من أول ما اخترته بعدد المرات المطلوبة */
-  if(ses.listen&&(ses.whole===0||ses.wn<ses.whole)){ses.wn++;ses.wt=performance.now();const me=ses;seek(0);if(ses===me)resume();return}ses.done=true;au.pause();tick(ses.plan.dur);paintTrk(ses.plan.dur);ses.demo?demoDone():doneDlg()}
+  if(!ses.review&&!ses.demo&&(ses.whole===0||ses.wn<ses.whole)){ses.wn++;ses.wt=performance.now();const me=ses;seek(0);if(ses===me)resume();return}ses.done=true;au.pause();tick(ses.plan.dur);paintTrk(ses.plan.dur);ses.demo?demoDone():doneDlg()}
 au.onplay=au.onpause=()=>{if(ses&&!ses.review&&!ses.done&&au.duration&&au.currentTime>=au.duration-.2&&!isLoop(ses.plan.st[idx])){finish();return}tick(au.currentTime);media()};
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&ses?.done&&!ses.review&&!$('dlg').open)ses.demo?demoDone():doneDlg()});
 function media(){
@@ -3505,7 +3505,7 @@ function media(){
   try{m.metadata=new MediaMetadata({title:(ses.review?({cue:'البداية: ',say:'أكمل: ',check:'تأكد: ',grade:'عرفته؟ التالي=نعم، السابق=لا: ',hear:'اسمع: ',who:'من رواه؟ ',ans:'الراوي والتخريج: '}[s.ph]):s.k==='tf'?'التفسير: ':s.k==='l'?'اسمع: ':'ردد: ')+planLabel(ses.plan,s),artist:roundTxt(s),album:ses.clip.title});m.playbackState=au.paused?'paused':'playing'}catch(e){}
   for(const [n,f] of [['play',resume],['pause',()=>au.pause()],['nexttrack',()=>ses?.wait!=null?grade(true):ses?.review?rvNext():next()],['previoustrack',()=>ses?.wait!=null?grade(false):ses?.review?again():prevPart()]])try{m.setActionHandler(n,f)}catch(e){}
 }
-const roundTxt=s=>ses.listen&&ses.whole!==1&&!isLoop(s)?(s.n>1?`المرة ${s.r} من ${s.n}، `:'')+(ses.whole?`الإعادة ${ses.wn} من ${ses.whole}`:'الإعادة '+ses.wn):s.inf&&isLoop(s)?'تكرار مستمر، المرة '+ses.lap:isLoop(s)?`المرة ${s.r} من ${s.n}، الدورة ${ses.lap}`:`المرة ${s.r} من ${s.n}`;
+const roundTxt=s=>(ses.whole??1)!==1&&!isLoop(s)?(s.n>1?`المرة ${s.r} من ${s.n}، `:'')+(ses.whole?`الإعادة ${ses.wn} من ${ses.whole}`:'الإعادة '+ses.wn):s.inf&&isLoop(s)?'تكرار مستمر، المرة '+ses.lap:isLoop(s)?`المرة ${s.r} من ${s.n}، الدورة ${ses.lap}`:`المرة ${s.r} من ${s.n}`;
 function mini(){const on=ses&&view!=='play';$('mini').hidden=!on;if(on){$('mopen').textContent=planLabel(ses.plan,ses.plan.st[idx])+'، '+ses.clip.title;$('mpp').textContent=au.paused?'شغّل':'أوقف'}}
 function zoomSh(src,fs){const d=$('zoom');let big=false;const img=el('img',{src,alt:'صفحة الشرح مكبرة'}),zs=el('div',{class:'zs'},img);
   const close=()=>{if(document.fullscreenElement)document.exitFullscreen?.().catch(()=>{});else if(document.webkitFullscreenElement)document.webkitExitFullscreen?.();d.close()};
@@ -3635,22 +3635,29 @@ function doneDlg(){if(!ses||ses.review)return;const me=ses,d=$('dlg');d.onclose=
 /* من الاستماع إلى الحفظ: المقدار نفسه */
 async function learnIt(me){const P=me.plan.parts,a=P[0],z=P.at(-1),c=a.c||me.clip,e=z.c||me.clip,k=c.parts.indexOf(a.ref),q=e.parts.indexOf(z.ref);endSession();clip=c;if(c===e&&c.sec==null||c===e&&c.parts.length){await openClip(c);return showSetup(Math.max(0,k),q<0?c.parts.length-1:q)}
   const cs=freeClips(c),at=(x,i)=>cs.slice(0,cs.indexOf(x)).reduce((n,y)=>n+y.parts.length,0)+i;await openClip(c);showSetup(at(c,k),at(e,q),cs)}
+/* تكرار الآية أو البيت أو الجزء: تُبنى الجلسة من جديد على النطاق نفسه، وتكمل من موضعك */
+function reRep(v){const S=ses,R=S.re||S.re0,st=S.plan.st[Math.min(idx,S.plan.st.length-1)],ref=S.plan.parts[st.it.at(-1)].ref,w=S.whole??1,n=S.wn||1,go=!au.paused;if(!S.listen)LS.set('qrep',v);
+  startFree(R.L,{...R.o,rep:+v,speed:wantRate,whole:w,rng:1},R.ls);ses.wn=n;const j=ses.plan.st.findIndex(x=>x.k==='l'&&x.it.length===1&&ses.plan.parts[x.it[0]].ref===ref);if(j>0){seek(ses.plan.st[j].s);if(go)resume()}}
+function reWhole(v){ses.whole=+v;if(ses.whole&&ses.wn>ses.whole)ses.wn=ses.whole;const R=ses.re||ses.re0;if(R)R.o={...R.o,whole:+v,rng:1};document.body.classList.toggle('lsr',!!ses.listen&&(ses.whole!==1||ses.plan.o.rep!==1));tick(au.currentTime)}
+function repTop(){const R=ses.re||ses.re0;if(ses.review||ses.demo||!R)return null;const v=ses.plan.o.rep,w=ses.whole??1,a=pickOne(repOf(w),w,reWhole),b=pickOne(repOf(v),v,reRep);a.id='pwh';b.id='prep';
+  return el('div',{class:'ptop'},R.L.length>1?el('label',{},el('span',{},'تكرار النطاق'),a):null,el('label',{},el('span',{},'تكرار '+U(ses.clip).the),b))}
 function showPlay(){muCol();
   if(ses.clip.kind==='quran'&&!MU)muLoad().then(()=>{if(ses&&view==='play')reading()}).catch(()=>{});view='play';document.body.classList.toggle('lsn',!!ses.listen);document.body.classList.toggle('lsr',!!ses.listen&&(ses.whole!==1||ses.plan.o.rep!==1));fx(false);shown=null;const sp=pickOne(SPEEDS,wantRate,v=>{wantRate=+v;au.playbackRate=rateNow();tick(au.currentTime)});sp.setAttribute('aria-label',ses.clip.kind==='quran'?'سرعة التلاوة':'السرعة');sp.id='pspeed';
   keepAwake(carMode);mount(el('section',{class:'play'+(carMode?' car':'')},el('div',{class:'in',style:'max-width:620px'},
     el('div',{class:'head'},btn('رجوع',back(()=>{if(ses?.qs)return openMushaf(ses.qs,ses.clip.sec);clip===ses?.clip?showClip():ses?openClip(ses.clip):showLib()}),'',{'data-bk':''}),homeBtn(),el('b',{},''),btn('إنهاء',back(()=>{const c=ses.clip,qs=ses.qs;endSession();if(qs)return openMushaf(qs,c.sec);clip===c?showClip():openClip(c)}))),
-    (()=>{const x=el('div',{class:'plogo logo','aria-hidden':'true'});x.innerHTML=LOGO;return x})(),el('div',{id:'what'}),el('div',{class:'strow'},el('span',{id:'lt',class:'num'}),el('div',{id:'kind'}),el('div',{id:'round'})),el('p',{id:'hidmsg'},'النص مخفي، ردّد من حفظك'),ses.review?null:el('div',{class:'ptop'},el('label',{},el('span',{},'السرعة'),sp),ses.re?(()=>{const v=ses.plan.o.rep,r=pickOne(repOf(v),v,x=>{const S=ses,k=S.plan.st[Math.min(idx,S.plan.st.length-1)].it.at(-1);if(!S.listen)LS.set('qrep',x);startFree(S.re.L.slice(k),{...S.re.o,rep:+x,speed:wantRate},S.re.ls)});r.id='prep';return el('label',{},el('span',{},'التكرار'),r)})():null),el('div',{class:'fsz'},btn('↩ عُد إلى موضع القراءة',backNow,'',{id:'back2',hidden:!man}),btn('أ−',()=>setRs(-1),'',{'aria-label':'صغّر الخط'}),btn('أ+',()=>setRs(1),'',{'aria-label':'كبّر الخط'}),ses.clip.kind==='quran'&&!ses.review&&!ses.listen?btn('',null,'',{id:'mubn',disabled:true}):null),el('div',{id:'read'}),el('p',{id:'err',role:'alert',hidden:true,style:'background:#fff;color:#8c1d18;border-radius:14px;padding:12px;margin:0'}),
+    (()=>{const x=el('div',{class:'plogo logo','aria-hidden':'true'});x.innerHTML=LOGO;return x})(),el('div',{id:'what'}),el('div',{class:'strow'},el('span',{id:'lt',class:'num'}),el('div',{id:'kind'}),el('div',{id:'round'})),el('p',{id:'hidmsg'},'النص مخفي، ردّد من حفظك'),repTop(),el('div',{class:'fsz'},btn('↩ عُد إلى موضع القراءة',backNow,'',{id:'back2',hidden:!man}),btn('أ−',()=>setRs(-1),'',{'aria-label':'صغّر الخط'}),btn('أ+',()=>setRs(1),'',{'aria-label':'كبّر الخط'}),ses.clip.kind==='quran'&&!ses.review&&!ses.listen?btn('',null,'',{id:'mubn',disabled:true}):null),el('div',{id:'read'}),el('p',{id:'err',role:'alert',hidden:true,style:'background:#fff;color:#8c1d18;border-radius:14px;padding:12px;margin:0'}),
     el('div',{class:'bar'},el('i',{id:'fill'})),el('div',{id:'left',class:'num'}),
     el('div',{id:'grade',class:'gradep',hidden:true},btn('✓ عرفته',()=>{if(!fastHeld)grade(true)},'gok'),btn('✗ أخطأت',()=>{if(!fastHeld)gradeBad()},'gbad')),
     ses.review?btn('أرني الجواب',reveal,'shw',{id:'shw',hidden:true}):null,
-    ses.review?null:btn([svg('inf'),'تكرار بلا نهاية'],()=>{const s=ses.plan.st[idx];ses.ov=!isLoop(s);ses.lap=1;tick(au.currentTime);media()},'loop',{id:'loop','aria-pressed':false}),
     carMode?el('div',{class:'keys car'},btn('أعد',again),btn('أوقف',toggle,'',{id:'pp'}),ses.review?el('div',{class:'nxw'},el('label',{class:'ptop'},el('span',{},'السرعة'),sp),btn('التالي',rvNext,'',{id:'nx'})):btn('التالي',next,'',{id:'nx'})):
     ses.solo?el('div',{class:'keys solo'},btn('أوقف',toggle,'',{id:'pp'})):el('div',{class:'keys'},btn('أعد',again),btn('أوقف',toggle,'',{id:'pp'}),ses.review?el('div',{class:'nxw'},el('label',{class:'ptop'},el('span',{},'السرعة'),sp),btn('التالي',rvNext,'',{id:'nx'})):btn('التالي',next,'',{id:'nx'})),
-    btn([svg('car'),carMode?'الخروج من وضع السيارة':'وضع السيارة'],()=>{carMode=!carMode;keepAwake(carMode);showPlay()},'carb'),
-    mshB(ses.clip)?btn([svg('book'),'العودة إلى الصفحة '+ses.clip.sec],()=>{au.pause();mshB(ses.clip)()},'carb'):null,
-    ses.clip.kind==='quran'&&!ses.review?btn([svg('gear'),'إعدادات التفسير'],()=>tafDlg(()=>{if(ses&&view==='play')showPlay()},{get:()=>wantRate,set:v=>{wantRate=v;au.playbackRate=rateNow();const x=$('pspeed');if(x)x.value=v;tick(au.currentTime)}},ses.clip),'carb'):null,
+    carMode?btn([svg('car'),carMode?'الخروج من وضع السيارة':'وضع السيارة'],()=>{carMode=!carMode;keepAwake(carMode);showPlay()},'carb'):null,
     shBox(),
-    el('div',{class:'more'},ses.solo||ses.review?null:btn(U(ses.clip).the+(fU(ses.clip)?' السابقة':' السابق'),prevPart),ses.solo||ses.review?null:btn('تخطَّ '+U(ses.clip).the,nextGroup),btn('صعب',null,'',{id:'hard'}),btn('حفظته',null,'',{id:'done'})))));
+    (()=>{const S=ses,d=el('details',{class:'popt',open:!!S.opO},el('summary',{},svg('gear'),el('span',{},'خيارات أكثر'),el('span',{class:'chev','aria-hidden':'true'},'▾')),el('div',{},...[ses.review?null:btn([svg('inf'),'تكرار بلا نهاية'],()=>{const s=ses.plan.st[idx];ses.ov=!isLoop(s);ses.lap=1;tick(au.currentTime);media()},'loop',{id:'loop','aria-pressed':false}),
+    carMode?null:btn([svg('car'),carMode?'الخروج من وضع السيارة':'وضع السيارة'],()=>{carMode=!carMode;keepAwake(carMode);showPlay()},'carb'),
+    mshB(ses.clip)?btn([svg('book'),'العودة إلى الصفحة '+ses.clip.sec],()=>{au.pause();mshB(ses.clip)()},'carb'):null,
+    !ses.review?btn([svg('gear'),ses.clip.kind==='quran'?'السرعة والتفسير':'السرعة'],()=>tafDlg(()=>{if(ses&&view==='play')showPlay()},{get:()=>wantRate,set:v=>{wantRate=v;au.playbackRate=rateNow();tick(au.currentTime)}},ses.clip),'carb'):null,
+    el('div',{class:'more'},ses.solo||ses.review?null:btn(U(ses.clip).the+(fU(ses.clip)?' السابقة':' السابق'),prevPart),ses.solo||ses.review?null:btn('تخطَّ '+U(ses.clip).the,nextGroup),btn('صعب',null,'',{id:'hard'}),btn('حفظته',null,'',{id:'done'}))].filter(Boolean)));d.ontoggle=()=>{S.opO=d.open};return d})())));
   scrollTo(0,0);mini();tick(au.currentTime);placePlay();
 }
 let fastStop=()=>{},fastHeld=false;
@@ -4139,6 +4146,14 @@ const NEWS=[
 "i": 40,
 "t": [
 "شرح الأذكار «فتح العزيز الوهاب» يظهر عند فتح المتن، وينزل وحده بعد فتحه"
+]
+},
+{
+"i": 41,
+"t": [
+"في الجلسة: الموضع الذي يُقرأ أكبر من غيره، وكل الأسطر تتغير مع زري حجم الخط",
+"أعلى الجلسة: تكرار النطاق، وتكرار الآية أو البيت أو الجزء. والسرعة صارت في زر أسفلها",
+"باقي أزرار الجلسة داخل «خيارات أكثر»، وهي مقفلة حتى تفتحها"
 ]
 }
 ],last=NEWS.at(-1).i,showNews=all=>{const d=$('dlg'),N=NEWS.filter(x=>all||x.i>(+LS.get('newsSeen')||last-1)).slice(-4).reverse();LS.set('newsSeen',last);if(!N.length)return;d.replaceChildren(el('h2',{},'ما الجديد في هذا التحديث'),el('p',{class:'soft'},'النسخة ',el('bdi',{dir:'ltr'},APP_V.split('-').pop())),el('div',{style:'max-height:56vh;overflow:auto;text-align:start'},...N.map(x=>el('ul',{style:'margin:0;padding-inline-start:20px;display:grid;gap:9px;line-height:1.7'},...x.t.map(t=>el('li',{},t))))),btn('حسنًا',()=>d.close(),'main'));d.onclose=()=>{d.onclose=null};d.showModal()};
