@@ -1868,12 +1868,15 @@ const reBook2=()=>{const v=view,h=hubNow,s=secsNow,c=clip;return()=>{if(v==='hub
 const legal=S=>el('div',{class:'lgl'},...[['المصدر',S],['التنزيل','من المصدر إلى جهازك مباشرة. لا يستضيف سمّاع هذا الملف ولا يحتفظ بنسخة منه.'],['الصلة','الموقع مستقل، ولا تربطه بالتطبيق شراكة ولا اعتماد.'],['الحقوق','محفوظة لأصحابها، ويخضع الملف لشروط موقعه. نزّله لاستعمالك الشخصي، ولا تُعد نشره.']].map(([k,v])=>el('div',{},el('b',{},k+': '),el('bdi',{},v))));
 /* موقع الشيخ لا يسمح بالتحميل من داخل التطبيق، فملفات المتن تُنزّل من صفحة واحدة، ثم تُضاف معًا، والتطبيق يضع كل ملف في مكانه */
 const oneSh=n=>flSh(n).find(b=>/^x_\d\d/.test(b.own)&&flPack(b)),oneOn=n=>!!FLOW[n]&&flAud(n).some(l=>l.ok)&&!flAud(n).some(flHas);
+/* شرح ينزل وحده بعد فتح المتن، إن لم يكن له شرح ضمن الملفات */
+const selfSh=n=>oneSh(n)?null:flSh(n).find(b=>b.free&&flPack(b)&&!USH.has(b.own))||null;
+async function selfGet(name){const b=selfSh(name);if(!b||!db)return;try{const r=await fetch(b.f);if(!r.ok)return;const buf=await r.arrayBuffer();await kvPut('bk:'+b.own,buf);LS.set('own:'+b.own,1);cutReset();if(await addSharh(b.own,buf)&&hubNow===name&&(view==='secs'||view==='hub'||view==='clip'))flowRe(name)}catch(e){}}
 async function onePdf(name,f){const F=FLOW[name],buf=await f.arrayBuffer();if(String.fromCharCode(...new Uint8Array(buf,0,Math.min(5,buf.byteLength)))!=='%PDF-')return'';if(!db)throw 0;
   const id=(await fileKey(buf)).id,X=SHPK.find(p=>p.g===name&&p.ids.includes(id));if(X){await kvPut('bk:'+X.own,buf);LS.set('own:'+X.own,1);await addSharh(X.own,buf);cutReset();return'sh'}
   if(!F.f.test(f.name)){let n=0;try{const pd=await(await loadPdf()).getDocument({data:new Uint8Array(buf.slice(0)),isEvalSupported:false}).promise;n=pd.numPages;pd.destroy()}catch(e){}if(!F.n.includes(n))return''}
   await kvPut('bk:'+F.own,buf);LS.set('own:'+F.own,1);cutReset();return'm'}
 function oneBox(name){const A=flAud(name).filter(l=>l.ok),K='one:'+name;let L=A.find(l=>l.p===LS.get(K))||A[0],went=false;const F=FLOW[name],X=oneSh(name);
-  const st={m:el('li',{},'نص المتن'),a:el('li',{},'التسجيل'),sh:X?el('li',{},'الشرح'):null},have=()=>({m:flMatn(name),a:A.some(flHas),sh:!X||USH.has(X.own)}),
+  const st={m:el('li',{},'نص المتن'),a:el('li',{},'التسجيل'),sh:X?el('li',{},'الشرح'):null},SF=selfSh(name),have=()=>({m:flMatn(name),a:A.some(flHas),sh:!X||USH.has(X.own)}),
     href=()=>{const h=have();return'get/matn.html?t='+encodeURIComponent(name)+(h.a?'':'&a='+(/p=(\w+)/.exec(L.src)?.[1]||''))+(h.m?'':'&b='+F.b)+(h.sh?'':'&s='+X.own.slice(2))+dlR()},
     say=el('p',{class:'soft flsay',role:'status'}),inp=el('input',{type:'file',accept:'application/pdf,.pdf,audio/*,.mp3,.m4a',multiple:true,hidden:true}),
     s1=el('small',{}),a1=el('a',{target:'_blank',rel:'opener',class:'btnl flb'},el('span',{class:'num'},'1'),el('span',{},'نزّل الملفات',s1)),b2=btn([el('span',{class:'num'},'2'),el('span',{},'أضف الملفات',el('small',{},'اخترها كلها معًا من «التنزيلات»، والتطبيق يرتبها'))],()=>inp.click(),'flb'),
@@ -1881,8 +1884,8 @@ function oneBox(name){const A=flAud(name).filter(l=>l.ok),K='one:'+name;let L=A.
   const R=pickOne(A.map(l=>[l.p,l.by]),L.p,v=>{L=A.find(l=>l.p===v);LS.set(K,v);mark()});
   a1.addEventListener('click',()=>setTimeout(()=>{went=true;mark()},700));const saw=()=>{if(!b2.isConnected)return document.removeEventListener('visibilitychange',saw);if(!document.hidden&&went)say.textContent='مرحبًا بعودتك. اضغط «أضف الملفات»، واختر ما نزّلته.'};document.addEventListener('visibilitychange',saw);
   inp.onchange=async()=>{const fs=[...inp.files];inp.value='';if(!fs.length)return;b2.disabled=true;let no=0;for(const[i,f]of fs.entries()){say.textContent='جارٍ فحص الملف '+(i+1)+' من '+fs.length+'...';try{const m=new Uint8Array(await f.slice(0,5).arrayBuffer());let k='';if(m[0]===37&&m[1]===80)k=await onePdf(name,f);else for(const l of[L,...A.filter(z=>z!==L)])if(await openOwn(f,()=>{},l)){k='a';break}if(!k)no++}catch(e){console.warn(e);no++}mark()}
-    b2.disabled=false;const h=have();if(h.m&&h.a)return flowOpen(name,b2);const w=[h.m?'':'نص المتن',h.a?'':'التسجيل'].filter(Boolean).join(' و');say.textContent=(no?'لم يُعرف '+(no===1?'أحد الملفات':no+' ملفات')+'. ':'')+'بقي '+w+'.'};
-  mark();return el('div',{class:'flw onebx'},el('b',{class:'flh'},'افتح المتن بخطوتين'),A.length>1?el('div',{class:'qc'},el('label',{for:'oneR'},'القارئ'),Object.assign(R,{id:'oneR'})):null,el('ul',{class:'onels'},st.m,st.a,st.sh),el('div',{class:'flst'},a1,b2),say,legal('موقع الشيخ عبد المحسن القاسم (a-alqasim.com)'),inp)}
+    b2.disabled=false;const h=have();if(h.m&&h.a){selfGet(name);return flowOpen(name,b2)}const w=[h.m?'':'نص المتن',h.a?'':'التسجيل'].filter(Boolean).join(' و');say.textContent=(no?'لم يُعرف '+(no===1?'أحد الملفات':no+' ملفات')+'. ':'')+'بقي '+w+'.'};
+  mark();return el('div',{class:'flw onebx'},el('b',{class:'flh'},'افتح المتن بخطوتين'),A.length>1?el('div',{class:'qc'},el('label',{for:'oneR'},'القارئ'),Object.assign(R,{id:'oneR'})):null,el('ul',{class:'onels'},st.m,st.a,st.sh,SF?el('li',{},'الشرح: '+SF.t.split(' في شرح')[0]+'، ينزل وحده بعد فتح المتن'):null),el('div',{class:'flst'},a1,b2),say,legal('موقع الشيخ عبد المحسن القاسم (a-alqasim.com)'),inp)}
 /* ---------- مسار المتن: فعّل المتن، ثم الصوتيات، ثم الشروحات ---------- */
 const FLOW=Object.fromEntries([['qs0','0101athkaar',/^0101athkaar/i,[130],['مختصر الأذكار والآداب']],['qs1','02mutoon',/^0200mutoon/i,[148,170],['الأصول الثلاثة','القواعد الأربع','نواقض الإسلام','الأربعون النووية']],['qs2','03mutoon',/^0300mutoon/i,[236],['تحفة الأطفال','شروط الصلاة وأركانها وواجباتها','كتاب التوحيد']],['qs3','0400mutoon',/^0400mutoon/i,[220,184],['منظومة البيقوني','منظومة الإلبيري','الآجرومية','العقيدة الواسطية']],['qs4','0500mutoon',/^0500mutoon/i,[180],['الورقات','عنوان الحكم','الرحبية','العقيدة الطحاوية']],['qsa','0603alfiyyah',/^0603\d*alfiyyah/i,[131],['ألفية ابن مالك']],['qsb','0601buloogh',/^0601\d*buloogh/i,[498],['بلوغ المرام']],['qsz','0602zaad',/^0602\d*zaad/i,[478],['زاد المستقنع']],['shatibiyya','081401asshaatibiyyah',/^081401\w*shaatibiyyah/i,[184],['الشاطبية']],['q_070301jazariyyah','070301jazariyyah',/^070301\w*jazariyy/i,[44],['الجزرية']],['durra','082001addurrahalmudeeah',/^082001\w*durrah/i,[84],['الدرة المضية']]].flatMap(([own,b,f,n,L])=>L.map(t=>[t,{own,b,f,n}])));
 const flMatn=n=>!!LS.get('own:'+FLOW[n].own),flAud=n=>LOCKS.filter(l=>l.g===n),flHas=l=>lib.some(c=>lp(c,l)),flSh=n=>BOOKS.filter(b=>b.x===1&&b.own&&(b.src||flPack(b))&&b.g.includes(n)),flPack=b=>SHPK.find(x=>x.own===b.own);
@@ -2192,7 +2195,7 @@ function trRecv(back){const d=$('dlg'),inp=el('input',{type:'file',multiple:true
     d.replaceChildren(...[el('div',{class:'flwin'},svg('tick'),el('h2',{},fin?'اكتمل النقل':'وصل هذا الملف'),el('p',{class:'soft'},(L.length?'وصل: '+L.join('، ')+'.':'لا جديد في الملف.')+(fin?' ودُمج مع ما في هذا الجهاز دون حذف شيء.':''))),bad?el('p',{class:'soft'},bad):null,fin?null:el('p',{},'بقي الملف '+r.left.join(' و')+'. اختره لتكتمل بقية ما أرسلته.'),r.miss.length&&fin?el('p',{class:'soft'},'محفوظات لم توجد تسجيلاتها هنا: '+[...new Set(r.miss)].slice(0,4).join('، ')+(r.miss.length>4?' وغيرها':'')+'. أضف تسجيلها ثم استلم الملف مرة أخرى.'):null,say,el('div',{class:'stack'},fin?btn('ابدأ',()=>location.reload(),'main'):b,btn(fin?'إغلاق':'لاحقًا',()=>location.reload())),inp].filter(Boolean));say.textContent=''};
   d.replaceChildren(el('h2',{},'استلم من جهازك الآخر'),el('ol',{class:'steps'},el('li',{},IOS()?'إن وصلك الملف عبر AirDrop فاختر «حفظ في الملفات».':'احفظ الملف في هذا الجهاز.'),el('li',{},'اضغط «اختر الملف»، واختر ملف سمّاع أو ملفاته كلها.'),el('li',{},'يُدمج مع ما هنا، ولا يُمسح شيء.')),say,b,inp,btn('رجوع',back,'',{style:'width:100%;margin-top:10px'}))}
 /* التحديث: الملف الصغير version.json يقول وش آخر نسخة */
-const APP_V='2026.12.22-25-dev326';
+const APP_V='2026.12.22-25-dev329';
 let swReg=null;
 if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('t-e62b5ed0e1/sw.js').then(r=>{swReg=r}).catch(()=>{});
 async function checkUpdate(loud){let v=null;
@@ -4130,6 +4133,12 @@ const NEWS=[
 "المراجعة وأسئلة نهاية الورد: تكمل الآية أو البيت ثم تقرأ ما بعده، والوقت مفتوح حتى تضغط «أرني الجواب»",
 "الجواب يُعرض مكتوبًا ويقرؤه القارئ، والسرعة فوق زر «التالي»",
 "التفسير المكتوب زر أسفل الصفحة، ومقفل دائمًا حتى تفتحه"
+]
+},
+{
+"i": 40,
+"t": [
+"شرح الأذكار «فتح العزيز الوهاب» يظهر عند فتح المتن، وينزل وحده بعد فتحه"
 ]
 }
 ],last=NEWS.at(-1).i,showNews=all=>{const d=$('dlg'),N=NEWS.filter(x=>all||x.i>(+LS.get('newsSeen')||last-1)).slice(-4).reverse();LS.set('newsSeen',last);if(!N.length)return;d.replaceChildren(el('h2',{},'ما الجديد في هذا التحديث'),el('p',{class:'soft'},'النسخة ',el('bdi',{dir:'ltr'},APP_V.split('-').pop())),el('div',{style:'max-height:56vh;overflow:auto;text-align:start'},...N.map(x=>el('ul',{style:'margin:0;padding-inline-start:20px;display:grid;gap:9px;line-height:1.7'},...x.t.map(t=>el('li',{},t))))),btn('حسنًا',()=>d.close(),'main'));d.onclose=()=>{d.onclose=null};d.showModal()};
