@@ -74,6 +74,7 @@ m0809:['تحفة الملوك','سيف الرحمن شاهين','SayfAlRahmaanSh
 m0815:['الفتيا الحموية','يحفظ الشنقيطي','YahfazAsShanqiti/0815AlHamawiyyah_YahfazAsShanqiti','79'],
 m0802:['العمدة في الأحكام','عبد العزيز الصيني','AbdulAzizAsSini/0802AlUmdatuFilAhkaam_AbdulAzizAsSini','92'],
 m0821:['التدمرية','يحفظ الشنقيطي','YahfazAsShanqiti/0821AtTadmuriyyah_YahfazAsShanqiti','93'],
+mnuz:['نزهة النظر','د. المهدي بلقادي','AlMahdiBalqadi/NuzhaAnNathar_AlMahdiBalqadi','31'],
 shf:['الشاطبية','عبد الغني الفقيه','AbdulGhaniSaadiqAlFaqeeh/0814AsShaatibiyyah_AbdulGhaniSaadiqAlFaqeeh','74'],
 sh:['الشاطبية','د. محمود بن حليم','MahmudHaleem/0814AsShaatibiyyah_MahmudHaleem','72']};
 /* ملفات الكتب كما هي في موقع الشيخ. اسم الصفحة هو اسم الملف بحروف صغيرة، وما اختلف مذكور هنا */
