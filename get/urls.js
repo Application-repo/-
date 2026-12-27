@@ -121,6 +121,18 @@ mhksayfalrahmaanshaaheen:['عنوان الحكم','سيف الرحمن شاهي�
 mhkumarafoof:['عنوان الحكم','عمر عفوف','UmarAfoof/0502UnwanAlHikm_UmarAfoof','4'],
 mhkusaamahabuzayd:['عنوان الحكم','د. أسامة أبو زيد','UsaamahAbuZayd/0502UnwanAlHikm_UsaamahAbuZayd','4'],
 mhkyusufalaynaaty:['عنوان الحكم','يوسف العيناتي','YusufAlAynaaty/0502UnwanAlHikm_YusufAlAynaaty','5'],
+mtuabdulazizmuhammadanwar:['تحفة الأطفال','عبد العزيز محمد أنور','AbdulAzizMuhammadAnwar/0301ThufatUlAtfaal_AbdulAzizMuhammadAnwar','4'],
+mtuabdulhamidabdullahghraio:['تحفة الأطفال','عبد الحميد القريو','AbdulHamidAbdullahGhraio/0301ThufatUlAtfaal_AbdulHamidAbdullahGhraio','5'],
+mtuabdullahazzwary:['تحفة الأطفال','عبد الله الزوري','AbdullahAzZwary/0301ThufatUlAtfaal_AbdullahAzZwary','4'],
+mtuabdullahhuthaifah:['تحفة الأطفال','عبد الله حذيفة','AbdullahHuthaifah/0301ThufatUlAtfaal_AbdullahHuthaifah','4'],
+mtuahmadmustafaaljaasim:['تحفة الأطفال','أحمد مصطفى الجاسم','AhmadMustafaAlJaasim/0301ThufatUlAtfaal_AhmadMustafaAlJaasim','4'],
+mtualhasanalmihdaar:['تحفة الأطفال','الحسن المحضار','AlHasanAlMihdaar/0301ThufatUlAtfaal_AlHasanAlMihdaar','3'],
+mtuamiralawlaqi:['تحفة الأطفال','عامر العولقي','AmirAlAwlaqi/0301ThufatUlAtfaal_AmirAlAwlaqi','4'],
+mtuibraheemalansari:['تحفة الأطفال','إبراهيم الأنصاري','IbraheemAlAnsari/0301ThufatUlAtfaal_IbraheemAlAnsari','3'],
+mtumahmudhaleem:['تحفة الأطفال','د. محمود بن حليم','MahmudHaleem/0301ThufatUlAtfaal_MahmudHaleem','4'],
+mtusayfalrahmaanshaaheen:['تحفة الأطفال','سيف الرحمن شاهين','SayfAlRahmaanShaaheen/0301ThufatUlAtfaal_SayfAlRahmaanShaaheen','4'],
+mtuumarafoof:['تحفة الأطفال','عمر عفوف','UmarAfoof/0301ThufatUlAtfaal_UmarAfoof','3'],
+mtuyusufalaynaaty:['تحفة الأطفال','يوسف العيناتي','YusufAlAynaaty/0301ThufatUlAtfaal_YusufAlAynaaty','4'],
 shf:['الشاطبية','عبد الغني الفقيه','AbdulGhaniSaadiqAlFaqeeh/0814AsShaatibiyyah_AbdulGhaniSaadiqAlFaqeeh','74'],
 sh:['الشاطبية','د. محمود بن حليم','MahmudHaleem/0814AsShaatibiyyah_MahmudHaleem','72']};
 /* ملفات الكتب كما هي في موقع الشيخ. اسم الصفحة هو اسم الملف بحروف صغيرة، وما اختلف مذكور هنا */
