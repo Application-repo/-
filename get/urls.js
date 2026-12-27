@@ -194,6 +194,18 @@ mwsabdullahazzwary:['العقيدة الواسطية','عبد الله الزو�
 mwsibraheemalansari:['العقيدة الواسطية','إبراهيم الأنصاري','IbraheemAlAnsari/0404AlWaasitiyyah_IbraheemAlAnsari','24'],
 mtwibraheemalansari:['كتاب التوحيد','إبراهيم الأنصاري','IbraheemAlAnsari/0303KitaabAtTawheed_IbraheemAlAnsari','50'],
 mtwumarafoof:['كتاب التوحيد','عمر عفوف','UmarAfoof/0303KitaabAtTawheed_UmarAfoof','45'],
+m0801almahdibalqadi:['نخبة الفكر','د. المهدي بلقادي','AlMahdiBalqadi/0801Nukhbah_AlMahdiBalqadi','7'],
+m0801ibraheemalmihdaar:['نخبة الفكر','إبراهيم المحضار','IbraheemAlMihdaar/0801Nukhbah_IbraheemAlMihdaar','5'],
+m0825almahdibalqadi:['القصيدة الخزرجية في العروض','د. المهدي بلقادي','AlMahdiBalqadi/0825AlKhazrajiyah_AlMahdiBalqadi','7'],
+m0816amiralamiri:['ملحة الإعراب','عامر العامري','AmirAlAmiri/0816MilhatAlEraab_AmirAlAmiri','23'],
+m0102abdullahazzwary:['مختصر الأذكار والآداب','عبد الله الزوري','AbdullahAzZwary/0102MukhtasarAlAthkaar_AbdullahAzZwary','13'],
+m0102ibraheemasadmuhammad:['مختصر الأذكار والآداب','إبراهيم أسد محمد','IbraheemAsadMuhammad/0102MukhtasarAlAthkaar_IbraheemAsadMuhammad','18'],
+m0603abdulghanisaadiqalfaqeeh:['ألفية ابن مالك','عبد الغني الفقيه','AbdulGhaniSaadiqAlFaqeeh/0603AlfiyyahIbnMaalik_AbdulGhaniSaadiqAlFaqeeh','54'],
+m0603almahdibalqadi:['ألفية ابن مالك','د. المهدي بلقادي','AlMahdiBalqadi/0603AlfiyyahIbnMaalik_AlMahdiBalqadi','52'],
+m0805almahdibalqadi:['ألفية العراقي في علوم الحديث','د. المهدي بلقادي','AlMahdiBalqadi/0805AlfiyyahAlIraaqi_AlMahdiBalqadi','51'],
+m0807abdulazizassini:['ألفية العراقي في السيرة','عبد العزيز الصيني','AbdulAzizAsSini/0807AlfiyyahAlIraaqiSeerah_AbdulAzizAsSini','49'],
+m0807almahdibalqadi:['ألفية العراقي في السيرة','د. المهدي بلقادي','AlMahdiBalqadi/0807AlfiyyahAlIraaqiSeerah_AlMahdiBalqadi','55'],
+m0828almahdibalqadi:['مرتقى الوصول إلى علم الأصول','د. المهدي بلقادي','AlMahdiBalqadi/0828MurtaqalWusool_AlMahdiBalqadi','44'],
 shf:['الشاطبية','عبد الغني الفقيه','AbdulGhaniSaadiqAlFaqeeh/0814AsShaatibiyyah_AbdulGhaniSaadiqAlFaqeeh','74'],
 sh:['الشاطبية','د. محمود بن حليم','MahmudHaleem/0814AsShaatibiyyah_MahmudHaleem','72']};
 /* ملفات الكتب كما هي في موقع الشيخ. اسم الصفحة هو اسم الملف بحروف صغيرة، وما اختلف مذكور هنا */
