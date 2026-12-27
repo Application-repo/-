@@ -183,6 +183,17 @@ msssayfalrahmaanshaaheen:['شروط الصلاة وأركانها وواجبات
 musyusufalaynaaty:['الأصول الثلاثة','يوسف العيناتي','YusufAlAynaaty/0201ThalaathAlUsul_YusufAlAynaaty','11'],
 musabdullahrowzy:['الأصول الثلاثة','عبد الله روزي','AbdullahRowzy/0201AlUsulAtThalaath_AbdullahRowzy','8'],
 musibraheemalansari:['الأصول الثلاثة','إبراهيم الأنصاري','IbraheemAlAnsari/0201AlUsulAtThalaath_IbraheemAlAnsari','12'],
+m0204abdulazizassini:['الأربعون النووية','عبد العزيز الصيني','AbdulAzizAsSini/0204AlArbaunAnNawawiyah_AbdulAzizAsSini','17'],
+m0204abdullahalbilaady:['الأربعون النووية','د. عبد الله البلادي','AbdullahAlBilaady/0204AlArbaunAnNawawiyah_AbdullahAlBilaady','17'],
+m0204abdullahazzwary:['الأربعون النووية','عبد الله الزوري','AbdullahAzZwary/0204AlArbaunAnNawawiyah_AbdullahAzZwary','17'],
+m0204abdullahrowzy:['الأربعون النووية','عبد الله روزي','AbdullahRowzy/0204AlArbaunAnNawawiyah_AbdullahRowzy','11'],
+m0204amiralawlaqi:['الأربعون النووية','عامر العولقي','AmirAlAwlaqi/0204AlArbaunAnNawawiyah_AmirAlAwlaqi','17'],
+m0204sayfalrahmaanshaaheen:['الأربعون النووية','سيف الرحمن شاهين','SayfAlRahmaanShaaheen/0204AlArbaunAnNawawiyah_SayfAlRahmaanShaaheen','22'],
+mwsabdulazizanwarabuzayd:['العقيدة الواسطية','عبد العزيز أنور أبو زيد','AbdulAzizAnwarAbuZayd/0404AlWaasitiyyah_AbdulAzizAnwarAbuZayd','27'],
+mwsabdullahazzwary:['العقيدة الواسطية','عبد الله الزوري','AbdullahAzZwary/0404AlWaasitiyyah_AbdullahAzZwary','27'],
+mwsibraheemalansari:['العقيدة الواسطية','إبراهيم الأنصاري','IbraheemAlAnsari/0404AlWaasitiyyah_IbraheemAlAnsari','24'],
+mtwibraheemalansari:['كتاب التوحيد','إبراهيم الأنصاري','IbraheemAlAnsari/0303KitaabAtTawheed_IbraheemAlAnsari','50'],
+mtwumarafoof:['كتاب التوحيد','عمر عفوف','UmarAfoof/0303KitaabAtTawheed_UmarAfoof','45'],
 shf:['الشاطبية','عبد الغني الفقيه','AbdulGhaniSaadiqAlFaqeeh/0814AsShaatibiyyah_AbdulGhaniSaadiqAlFaqeeh','74'],
 sh:['الشاطبية','د. محمود بن حليم','MahmudHaleem/0814AsShaatibiyyah_MahmudHaleem','72']};
 /* ملفات الكتب كما هي في موقع الشيخ. اسم الصفحة هو اسم الملف بحروف صغيرة، وما اختلف مذكور هنا */
