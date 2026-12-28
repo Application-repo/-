@@ -5,7 +5,7 @@
 <base href="../"><meta name="robots" content="noindex,nofollow">
 <script>/* نسخة المطوّر: حفظ منفصل، وملفات التجربة من مجلدها */
 const DLS={getItem:k=>localStorage.getItem('dev:'+k),setItem:(k,v)=>localStorage.setItem('dev:'+k,v),removeItem:k=>localStorage.removeItem('dev:'+k)};
-{const F=new Set(["version.json", "i18n/bn.json", "i18n/en.json", "i18n/fa.json", "i18n/fr.json", "i18n/ha.json", "i18n/hi.json", "i18n/id.json", "i18n/ms.json", "i18n/my.json", "i18n/ru.json", "i18n/so.json", "i18n/sw.json", "i18n/tl.json", "i18n/tr.json", "i18n/ur.json", "pack-af.json", "pack-aj.json", "pack-bm.json", "pack-bq.json", "pack-fp-adhkar-qaryu.json", "pack-fp-durra-qaryu.json", "pack-fp-durra-sf.json", "pack-fp-durra-sh.json", "pack-fp-hk-sini.json", "pack-fp-il-sini.json", "pack-fp-jaz-anwar.json", "pack-fp-jaz-awlaqi.json", "pack-fp-jaz-aynaaty.json", "pack-fp-jaz-haleem.json", "pack-fp-jaz-huthaifah.json", "pack-fp-jaz-qaryu.json", "pack-fp-jaz-shaheen.json", "pack-fp-jaz-sini.json", "pack-fp-jaz-zuwairi.json", "pack-fp-nawawi-hulaiba.json", "pack-fp-nawawi-qaryu.json", "pack-fp-nq-sini.json", "pack-fp-nq-zuwairi.json", "pack-fp-q1-humaid.json", "pack-fp-q10-humaid.json", "pack-fp-q100-humaid.json", "pack-fp-q101-humaid.json", "pack-fp-q102-humaid.json", "pack-fp-q103-humaid.json", "pack-fp-q104-humaid.json", "pack-fp-q105-humaid.json", "pack-fp-q106-humaid.json", "pack-fp-q107-humaid.json", "pack-fp-q108-humaid.json", "pack-fp-q109-humaid.json", "pack-fp-q11-humaid.json", "pack-fp-q110-humaid.json", "pack-fp-q111-humaid.json", "pack-fp-q112-humaid.json", "pack-fp-q113-humaid.json", "pack-fp-q114-humaid.json", "pack-fp-q12-humaid.json", "pack-fp-q13-humaid.json", "pack-fp-q14-badr.json", "pack-fp-q15-humaid.json", "pack-fp-q16-badr.json", "pack-fp-q17-badr.json", "pack-fp-q18-humaid.json", "pack-fp-q18.json", "pack-fp-q19-humaid.json", "pack-fp-q19.json", "pack-fp-q2-humaid.json", "pack-fp-q20-humaid.json", "pack-fp-q20.json", "pack-fp-q21-humaid.json", "pack-fp-q21.json", "pack-fp-q22-humaid.json", "pack-fp-q22.json", "pack-fp-q23-badr.json", "pack-fp-q23.json", "pack-fp-q24-badr.json", "pack-fp-q24.json", "pack-fp-q25-humaid.json", "pack-fp-q25.json", "pack-fp-q26-humaid.json", "pack-fp-q26.json", "pack-fp-q27-humaid.json", "pack-fp-q27.json", "pack-fp-q28-humaid.json", "pack-fp-q29-humaid.json", "pack-fp-q3-humaid.json", "pack-fp-q30-humaid.json", "pack-fp-q31-humaid.json", "pack-fp-q32-humaid.json", "pack-fp-q33-badr.json", "pack-fp-q34-humaid.json", "pack-fp-q35-humaid.json", "pack-fp-q36-humaid.json", "pack-fp-q37-humaid.json", "pack-fp-q38-humaid.json", "pack-fp-q39-humaid.json", "pack-fp-q4-humaid.json", "pack-fp-q40-humaid.json", "pack-fp-q41-humaid.json", "pack-fp-q42-humaid.json", "pack-fp-q43-humaid.json", "pack-fp-q44-humaid.json", "pack-fp-q45-humaid.json", "pack-fp-q46-humaid.json", "pack-fp-q47-humaid.json", "pack-fp-q48-humaid.json", "pack-fp-q49-humaid.json", "pack-fp-q5-humaid.json", "pack-fp-q50-humaid.json", "pack-fp-q51-humaid.json", "pack-fp-q52-humaid.json", "pack-fp-q53-humaid.json", "pack-fp-q54-humaid.json", "pack-fp-q55-humaid.json", "pack-fp-q56-humaid.json", "pack-fp-q57-humaid.json", "pack-fp-q58-humaid.json", "pack-fp-q59-humaid.json", "pack-fp-q6-humaid.json", "pack-fp-q60-humaid.json", "pack-fp-q61-humaid.json", "pack-fp-q62-humaid.json", "pack-fp-q63-humaid.json", "pack-fp-q64-humaid.json", "pack-fp-q65-humaid.json", "pack-fp-q66-humaid.json", "pack-fp-q67-humaid.json", "pack-fp-q68-humaid.json", "pack-fp-q69-humaid.json", "pack-fp-q7-humaid.json", "pack-fp-q70-humaid.json", "pack-fp-q71-humaid.json", "pack-fp-q72-humaid.json", "pack-fp-q73-humaid.json", "pack-fp-q74-humaid.json", "pack-fp-q75-humaid.json", "pack-fp-q76-humaid.json", "pack-fp-q77-humaid.json", "pack-fp-q78-humaid.json", "pack-fp-q79-humaid.json", "pack-fp-q8-humaid.json", "pack-fp-q80-humaid.json", "pack-fp-q81-humaid.json", "pack-fp-q82-humaid.json", "pack-fp-q83-humaid.json", "pack-fp-q84-humaid.json", "pack-fp-q85-humaid.json", "pack-fp-q86-humaid.json", "pack-fp-q87-humaid.json", "pack-fp-q88-humaid.json", "pack-fp-q89-humaid.json", "pack-fp-q9-badr.json", "pack-fp-q90-humaid.json", "pack-fp-q91-humaid.json", "pack-fp-q92-humaid.json", "pack-fp-q93-humaid.json", "pack-fp-q94-humaid.json", "pack-fp-q95-humaid.json", "pack-fp-q96-humaid.json", "pack-fp-q97-humaid.json", "pack-fp-q98-humaid.json", "pack-fp-q99-humaid.json", "pack-fp-qw-ayn.json", "pack-fp-qw-qaryu.json", "pack-fp-qw-sini.json", "pack-fp-rh-sini.json", "pack-fp-ss-qaryu.json", "pack-fp-ss-sini.json", "pack-fp-ss-zuwairi.json", "pack-fp-th-sini.json", "pack-fp-tuhfa-sini.json", "pack-fp-tw-sini.json", "pack-fp-tw-zuwairi.json", "pack-fp-usul-qaryu.json", "pack-fp-usul-sini.json", "pack-fp-usul-zuwairi.json", "pack-fp-wq-sini.json", "pack-fp-ws-sini.json", "pack-il.json", "pack-m-0101-AbdulHamidAbdullahGhraio.json", "pack-m-0101-SayfAlRahmaanShaaheen.json", "pack-m-0101-UmarIbraheemKhalil.json", "pack-m-0101.json", "pack-m-0102-AbdullahAzZwary.json", "pack-m-0102-IbraheemAsadMuhammad.json", "pack-m-0204-AbdulAzizAsSini.json", "pack-m-0204-AbdullahAlBilaady.json", "pack-m-0204-AbdullahAzZwary.json", "pack-m-0204-AbdullahRowzy.json", "pack-m-0204-AmirAlAwlaqi.json", "pack-m-0204-SayfAlRahmaanShaaheen.json", "pack-m-0403-AbdulAzizAsSini.json", "pack-m-0403-AbdulAzizMuhammadAnwar.json", "pack-m-0403-AbdullahAzZwary.json", "pack-m-0403-IbraheemAlAnsari.json", "pack-m-0403-SayfAlRahmaanShaaheen.json", "pack-m-0403-UmarAfoof.json", "pack-m-0403-YusufAlAynaaty.json", "pack-m-0501-AbdullahAzZwary.json", "pack-m-0501-AbdullahRowzy.json", "pack-m-0501-IbraheemAlAnsari.json", "pack-m-0501-UmarAfoof.json", "pack-m-0601-RaashidAlHulaybah.json", "pack-m-0601-SayfAlRahmaanShaaheen.json", "pack-m-0602-MaajidMustafa.json", "pack-m-0603-AbdulGhaniSaadiqAlFaqeeh.json", "pack-m-0603-AlMahdiBalqadi.json", "pack-m-0603-TahaAlFahd.json", "pack-m-0701.json", "pack-m-0702.json", "pack-m-0703.json", "pack-m-0711.json", "pack-m-0801-AlMahdiBalqadi.json", "pack-m-0801-IbraheemAlMihdaar.json", "pack-m-0801.json", "pack-m-0802-AbdullahArRaashid.json", "pack-m-0802-RaashidAlHulaybah.json", "pack-m-0802-UsaamahAbuZayd.json", "pack-m-0802.json", "pack-m-0804.json", "pack-m-0805-AlMahdiBalqadi.json", "pack-m-0805-TahaAlFahd.json", "pack-m-0805.json", "pack-m-0806.json", "pack-m-0807-AbdulAzizAsSini.json", "pack-m-0807-AlMahdiBalqadi.json", "pack-m-0807.json", "pack-m-0808-TahaAlFahd.json", "pack-m-0808.json", "pack-m-0809.json", "pack-m-0810-TahaAlFahd.json", "pack-m-0810.json", "pack-m-0811-AlMahdiBalqadi.json", "pack-m-0811-AmirAlAwlaqi.json", "pack-m-0811-HammaamAlWaadihi.json", "pack-m-0811-IbraheemAsadMuhammad.json", "pack-m-0811-SayfAlRahmaanShaaheen.json", "pack-m-0811-YusufAlAynaaty.json", "pack-m-0812.json", "pack-m-0813-AlMahdiBalqadi.json", "pack-m-0813.json", "pack-m-0815.json", "pack-m-0816-AmirAlAmiri.json", "pack-m-0816.json", "pack-m-0817-AbdulGhaniSaadiqAlFaqeeh.json", "pack-m-0817-AbdullahArRaashid.json", "pack-m-0817-AbdullahHuthaifah.json", "pack-m-0817-IbraheemAsadMuhammad.json", "pack-m-0817-KhalidAbdulGhani.json", "pack-m-0817-TahaAlFahd.json", "pack-m-0817-YusufAlAynaaty.json", "pack-m-0817.json", "pack-m-0818.json", "pack-m-0819.json", "pack-m-0821.json", "pack-m-0824.json", "pack-m-0825-AlMahdiBalqadi.json", "pack-m-0825.json", "pack-m-0826-TahaAlFahd.json", "pack-m-0827.json", "pack-m-0828-AlMahdiBalqadi.json", "pack-m-0828.json", "pack-m-0831-AliAlAmiri.json", "pack-m-0831.json", "pack-m-0832.json", "pack-m-0833-AliAlAmiri.json", "pack-m-0833-IbraheemAsadMuhammad.json", "pack-m-0833-MuhammadAlMahdi.json", "pack-m-0833.json", "pack-m-0834.json", "pack-m-0838.json", "pack-m-0839.json", "pack-m-0841.json", "pack-m-bq-AbdulAzizAsSini.json", "pack-m-bq-AbdulAzizMuhammadAnwar.json", "pack-m-bq-AbdullahAzZwary.json", "pack-m-bq-AbdullahRowzy.json", "pack-m-bq-AlMahdiBalqadi.json", "pack-m-bq-AmirAlAwlaqi.json", "pack-m-bq-IbraheemAlAnsari.json", "pack-m-bq-SadTalaalAlFaarisi.json", "pack-m-bq-SayfAlRahmaanShaaheen.json", "pack-m-bq-TahaAlFahd.json", "pack-m-bq-UmarAfoof.json", "pack-m-bq-YusufAlAynaaty.json", "pack-m-hk-AbdullahAzZwary.json", "pack-m-hk-AbdullahRowzy.json", "pack-m-hk-AmirAlAwlaqi.json", "pack-m-hk-IbraheemAlAnsari.json", "pack-m-hk-MuhammadAsShadhily.json", "pack-m-hk-SadTalaalAlFaarisi.json", "pack-m-hk-SayfAlRahmaanShaaheen.json", "pack-m-hk-UmarAfoof.json", "pack-m-hk-UsaamahAbuZayd.json", "pack-m-hk-YusufAlAynaaty.json", "pack-m-hy-AbdullahHuthaifah.json", "pack-m-hy-AliAlAmiri.json", "pack-m-hy-IbraheemAsadMuhammad.json", "pack-m-hy-YusufAlAynaaty.json", "pack-m-il-AbdullahAzZwary.json", "pack-m-il-AbdullahRowzy.json", "pack-m-il-AmirAlAwlaqi.json", "pack-m-il-IbraheemAlAnsari.json", "pack-m-il-MuhammadAsShadhily.json", "pack-m-il-UmarAfoof.json", "pack-m-il-YusufAlAynaaty.json", "pack-m-itf.json", "pack-m-nas.json", "pack-m-nq-AbdulHamidAbdullahGhraio.json", "pack-m-nq-AbdullahRowzy.json", "pack-m-nq-AlHasanAlMihdaar.json", "pack-m-nq-IbraheemAlAnsari.json", "pack-m-nq-MuhammadAlMushabbib.json", "pack-m-nq-MuhammadAzZawry.json", "pack-m-nq-YusufAlAynaaty.json", "pack-m-nuz.json", "pack-m-nz.json", "pack-m-qaz.json", "pack-m-qw-AlHasanAlMihdaar.json", "pack-m-qw-IbraheemAsadMuhammad.json", "pack-m-rh-AbdulAzizMuhammadAnwar.json", "pack-m-rh-AbdullahAzZwary.json", "pack-m-rh-AbdullahRowzy.json", "pack-m-rh-AmirAlAwlaqi.json", "pack-m-rh-IbraheemAlAnsari.json", "pack-m-rh-SadTalaalAlFaarisi.json", "pack-m-rh-SayfAlRahmaanShaaheen.json", "pack-m-rh-UmarAfoof.json", "pack-m-rh-YusufAlAynaaty.json", "pack-m-silG.json", "pack-m-silH.json", "pack-m-silR.json", "pack-m-ss-IbraheemAlAnsari.json", "pack-m-ss-SayfAlRahmaanShaaheen.json", "pack-m-ss-UmarAfoof.json", "pack-m-th-AbdullahAzZwary.json", "pack-m-th-IbraheemAlAnsari.json", "pack-m-th-UmarAfoof.json", "pack-m-tu-AbdulAzizMuhammadAnwar.json", "pack-m-tu-AbdulHamidAbdullahGhraio.json", "pack-m-tu-AbdullahAzZwary.json", "pack-m-tu-AbdullahHuthaifah.json", "pack-m-tu-AhmadMustafaAlJaasim.json", "pack-m-tu-AlHasanAlMihdaar.json", "pack-m-tu-AmirAlAwlaqi.json", "pack-m-tu-IbraheemAlAnsari.json", "pack-m-tu-MahmudHaleem.json", "pack-m-tu-SayfAlRahmaanShaaheen.json", "pack-m-tu-UmarAfoof.json", "pack-m-tu-YusufAlAynaaty.json", "pack-m-tw-IbraheemAlAnsari.json", "pack-m-tw-UmarAfoof.json", "pack-m-ty.json", "pack-m-us-AbdullahRowzy.json", "pack-m-us-IbraheemAlAnsari.json", "pack-m-us-YusufAlAynaaty.json", "pack-m-ws-AbdulAzizAnwarAbuZayd.json", "pack-m-ws-AbdullahAzZwary.json", "pack-m-ws-IbraheemAlAnsari.json", "pack-mu-by3.json", "pack-mu-r3.json", "pack-mu2.json", "pack-net.json", "pack-nt.json", "pack-nw-hulaiba.json", "pack-nw-qaryu.json", "pack-qs.json", "pack-qst.json", "pack-qt.json", "pack-saadi-q1.json", "pack-saadi-q10.json", "pack-saadi-q100.json", "pack-saadi-q101.json", "pack-saadi-q102.json", "pack-saadi-q103.json", "pack-saadi-q104.json", "pack-saadi-q105.json", "pack-saadi-q106.json", "pack-saadi-q107.json", "pack-saadi-q108.json", "pack-saadi-q109.json", "pack-saadi-q11.json", "pack-saadi-q110.json", "pack-saadi-q111.json", "pack-saadi-q112.json", "pack-saadi-q113.json", "pack-saadi-q114.json", "pack-saadi-q12.json", "pack-saadi-q13.json", "pack-saadi-q14.json", "pack-saadi-q15.json", "pack-saadi-q16.json", "pack-saadi-q17.json", "pack-saadi-q18.json", "pack-saadi-q19.json", "pack-saadi-q2.json", "pack-saadi-q20.json", "pack-saadi-q21.json", "pack-saadi-q22.json", "pack-saadi-q23.json", "pack-saadi-q24.json", "pack-saadi-q25.json", "pack-saadi-q26.json", "pack-saadi-q27.json", "pack-saadi-q28.json", "pack-saadi-q29.json", "pack-saadi-q3.json", "pack-saadi-q30.json", "pack-saadi-q31.json", "pack-saadi-q32.json", "pack-saadi-q33.json", "pack-saadi-q34.json", "pack-saadi-q35.json", "pack-saadi-q36.json", "pack-saadi-q37.json", "pack-saadi-q38.json", "pack-saadi-q39.json", "pack-saadi-q4.json", "pack-saadi-q40.json", "pack-saadi-q41.json", "pack-saadi-q42.json", "pack-saadi-q43.json", "pack-saadi-q44.json", "pack-saadi-q45.json", "pack-saadi-q46.json", "pack-saadi-q47.json", "pack-saadi-q48.json", "pack-saadi-q49.json", "pack-saadi-q5.json", "pack-saadi-q50.json", "pack-saadi-q51.json", "pack-saadi-q52.json", "pack-saadi-q53.json", "pack-saadi-q54.json", "pack-saadi-q55.json", "pack-saadi-q56.json", "pack-saadi-q57.json", "pack-saadi-q58.json", "pack-saadi-q59.json", "pack-saadi-q6.json", "pack-saadi-q60.json", "pack-saadi-q61.json", "pack-saadi-q62.json", "pack-saadi-q63.json", "pack-saadi-q64.json", "pack-saadi-q65.json", "pack-saadi-q66.json", "pack-saadi-q67.json", "pack-saadi-q68.json", "pack-saadi-q69.json", "pack-saadi-q7.json", "pack-saadi-q70.json", "pack-saadi-q71.json", "pack-saadi-q72.json", "pack-saadi-q73.json", "pack-saadi-q74.json", "pack-saadi-q75.json", "pack-saadi-q76.json", "pack-saadi-q77.json", "pack-saadi-q78.json", "pack-saadi-q79.json", "pack-saadi-q8.json", "pack-saadi-q80.json", "pack-saadi-q81.json", "pack-saadi-q82.json", "pack-saadi-q83.json", "pack-saadi-q84.json", "pack-saadi-q85.json", "pack-saadi-q86.json", "pack-saadi-q87.json", "pack-saadi-q88.json", "pack-saadi-q89.json", "pack-saadi-q9.json", "pack-saadi-q90.json", "pack-saadi-q91.json", "pack-saadi-q92.json", "pack-saadi-q93.json", "pack-saadi-q94.json", "pack-saadi-q95.json", "pack-saadi-q96.json", "pack-saadi-q97.json", "pack-saadi-q98.json", "pack-saadi-q99.json", "pack-sh-aqil1.json", "pack-sh-aqil2.json", "pack-sh-aqil3.json", "pack-sh-aqil4.json", "pack-sh-awn.json", "pack-sh-bq.json", "pack-sh-bulugh01.json", "pack-sh-bulugh02.json", "pack-sh-bulugh03.json", "pack-sh-bulugh04.json", "pack-sh-bulugh05.json", "pack-sh-bulugh06.json", "pack-sh-bulugh07.json", "pack-sh-bulugh08.json", "pack-sh-bulugh09.json", "pack-sh-bulugh10.json", "pack-sh-durra.json", "pack-sh-fa.json", "pack-sh-fa2.json", "pack-sh-fq.json", "pack-sh-haiyyah.json", "pack-sh-hamawiyyah.json", "pack-sh-idah.json", "pack-sh-jz-laali.json", "pack-sh-kashf.json", "pack-sh-khaz.json", "pack-sh-lumah.json", "pack-sh-maqsura.json", "pack-sh-meiyyah.json", "pack-sh-minha1.json", "pack-sh-minha2.json", "pack-sh-minha3.json", "pack-sh-minha4.json", "pack-sh-muqaddimah.json", "pack-sh-nazima.json", "pack-sh-nihayai.json", "pack-sh-nihayas.json", "pack-sh-nuzha.json", "pack-sh-omdah.json", "pack-sh-qs01.json", "pack-sh-qs02.json", "pack-sh-qs03.json", "pack-sh-qs04.json", "pack-sh-qs05.json", "pack-sh-qs06.json", "pack-sh-qs07.json", "pack-sh-qs09.json", "pack-sh-qs10.json", "pack-sh-qs11.json", "pack-sh-qs12.json", "pack-sh-qs13.json", "pack-sh-qs14.json", "pack-sh-qs15.json", "pack-sh-rawda.json", "pack-sh-rood.json", "pack-sh-tadmur.json", "pack-sh-tazheeb.json", "pack-sh-wafi.json", "pack-sh-wardi.json", "pack-shat-sf.json", "pack-shat-sh.json", "pack-sz-aj.json", "pack-sz-du.json", "pack-sz-hk.json", "pack-sz-mh.json", "pack-sz-mq.json", "pack-sz-rh.json", "pack-sz-tu.json", "pack-sz-wd.json", "pack-sz-wq.json", "pack-taf-saadi.json", "pack-taf.json", "pack-uq.json", "pack-zd-amiri.json"]),of=window.fetch.bind(window);window.fetch=(u,o)=>of(typeof u==='string'&&F.has(u.split('?')[0])?'t-e62b5ed0e1/'+u:u,o)}
+{const F=new Set(["version.json", "i18n/bn.json", "i18n/en.json", "i18n/fa.json", "i18n/fr.json", "i18n/ha.json", "i18n/hi.json", "i18n/id.json", "i18n/ms.json", "i18n/my.json", "i18n/ru.json", "i18n/so.json", "i18n/sw.json", "i18n/tl.json", "i18n/tr.json", "i18n/ur.json", "pack-af.json", "pack-aj.json", "pack-bm.json", "pack-bq.json", "pack-fp-adhkar-qaryu.json", "pack-fp-durra-qaryu.json", "pack-fp-durra-sf.json", "pack-fp-durra-sh.json", "pack-fp-hk-sini.json", "pack-fp-il-sini.json", "pack-fp-jaz-anwar.json", "pack-fp-jaz-awlaqi.json", "pack-fp-jaz-aynaaty.json", "pack-fp-jaz-haleem.json", "pack-fp-jaz-huthaifah.json", "pack-fp-jaz-qaryu.json", "pack-fp-jaz-shaheen.json", "pack-fp-jaz-sini.json", "pack-fp-jaz-zuwairi.json", "pack-fp-nawawi-hulaiba.json", "pack-fp-nawawi-qaryu.json", "pack-fp-nq-sini.json", "pack-fp-nq-zuwairi.json", "pack-fp-q1-humaid.json", "pack-fp-q10-humaid.json", "pack-fp-q100-humaid.json", "pack-fp-q101-humaid.json", "pack-fp-q102-humaid.json", "pack-fp-q103-humaid.json", "pack-fp-q104-humaid.json", "pack-fp-q105-humaid.json", "pack-fp-q106-humaid.json", "pack-fp-q107-humaid.json", "pack-fp-q108-humaid.json", "pack-fp-q109-humaid.json", "pack-fp-q11-humaid.json", "pack-fp-q110-humaid.json", "pack-fp-q111-humaid.json", "pack-fp-q112-humaid.json", "pack-fp-q113-humaid.json", "pack-fp-q114-humaid.json", "pack-fp-q12-humaid.json", "pack-fp-q13-humaid.json", "pack-fp-q14-badr.json", "pack-fp-q15-humaid.json", "pack-fp-q16-badr.json", "pack-fp-q17-badr.json", "pack-fp-q18-humaid.json", "pack-fp-q18.json", "pack-fp-q19-humaid.json", "pack-fp-q19.json", "pack-fp-q2-humaid.json", "pack-fp-q20-humaid.json", "pack-fp-q20.json", "pack-fp-q21-humaid.json", "pack-fp-q21.json", "pack-fp-q22-humaid.json", "pack-fp-q22.json", "pack-fp-q23-badr.json", "pack-fp-q23.json", "pack-fp-q24-badr.json", "pack-fp-q24.json", "pack-fp-q25-humaid.json", "pack-fp-q25.json", "pack-fp-q26-humaid.json", "pack-fp-q26.json", "pack-fp-q27-humaid.json", "pack-fp-q27.json", "pack-fp-q28-humaid.json", "pack-fp-q29-humaid.json", "pack-fp-q3-humaid.json", "pack-fp-q30-humaid.json", "pack-fp-q31-humaid.json", "pack-fp-q32-humaid.json", "pack-fp-q33-badr.json", "pack-fp-q34-humaid.json", "pack-fp-q35-humaid.json", "pack-fp-q36-humaid.json", "pack-fp-q37-humaid.json", "pack-fp-q38-humaid.json", "pack-fp-q39-humaid.json", "pack-fp-q4-humaid.json", "pack-fp-q40-humaid.json", "pack-fp-q41-humaid.json", "pack-fp-q42-humaid.json", "pack-fp-q43-humaid.json", "pack-fp-q44-humaid.json", "pack-fp-q45-humaid.json", "pack-fp-q46-humaid.json", "pack-fp-q47-humaid.json", "pack-fp-q48-humaid.json", "pack-fp-q49-humaid.json", "pack-fp-q5-humaid.json", "pack-fp-q50-humaid.json", "pack-fp-q51-humaid.json", "pack-fp-q52-humaid.json", "pack-fp-q53-humaid.json", "pack-fp-q54-humaid.json", "pack-fp-q55-humaid.json", "pack-fp-q56-humaid.json", "pack-fp-q57-humaid.json", "pack-fp-q58-humaid.json", "pack-fp-q59-humaid.json", "pack-fp-q6-humaid.json", "pack-fp-q60-humaid.json", "pack-fp-q61-humaid.json", "pack-fp-q62-humaid.json", "pack-fp-q63-humaid.json", "pack-fp-q64-humaid.json", "pack-fp-q65-humaid.json", "pack-fp-q66-humaid.json", "pack-fp-q67-humaid.json", "pack-fp-q68-humaid.json", "pack-fp-q69-humaid.json", "pack-fp-q7-humaid.json", "pack-fp-q70-humaid.json", "pack-fp-q71-humaid.json", "pack-fp-q72-humaid.json", "pack-fp-q73-humaid.json", "pack-fp-q74-humaid.json", "pack-fp-q75-humaid.json", "pack-fp-q76-humaid.json", "pack-fp-q77-humaid.json", "pack-fp-q78-humaid.json", "pack-fp-q79-humaid.json", "pack-fp-q8-humaid.json", "pack-fp-q80-humaid.json", "pack-fp-q81-humaid.json", "pack-fp-q82-humaid.json", "pack-fp-q83-humaid.json", "pack-fp-q84-humaid.json", "pack-fp-q85-humaid.json", "pack-fp-q86-humaid.json", "pack-fp-q87-humaid.json", "pack-fp-q88-humaid.json", "pack-fp-q89-humaid.json", "pack-fp-q9-badr.json", "pack-fp-q90-humaid.json", "pack-fp-q91-humaid.json", "pack-fp-q92-humaid.json", "pack-fp-q93-humaid.json", "pack-fp-q94-humaid.json", "pack-fp-q95-humaid.json", "pack-fp-q96-humaid.json", "pack-fp-q97-humaid.json", "pack-fp-q98-humaid.json", "pack-fp-q99-humaid.json", "pack-fp-qw-ayn.json", "pack-fp-qw-qaryu.json", "pack-fp-qw-sini.json", "pack-fp-rh-sini.json", "pack-fp-ss-qaryu.json", "pack-fp-ss-sini.json", "pack-fp-ss-zuwairi.json", "pack-fp-th-sini.json", "pack-fp-tuhfa-sini.json", "pack-fp-tw-sini.json", "pack-fp-tw-zuwairi.json", "pack-fp-usul-qaryu.json", "pack-fp-usul-sini.json", "pack-fp-usul-zuwairi.json", "pack-fp-wq-sini.json", "pack-fp-ws-sini.json", "pack-il.json", "pack-m-0101-AbdulHamidAbdullahGhraio.json", "pack-m-0101-SayfAlRahmaanShaaheen.json", "pack-m-0101-UmarIbraheemKhalil.json", "pack-m-0101.json", "pack-m-0102-AbdullahAzZwary.json", "pack-m-0102-IbraheemAsadMuhammad.json", "pack-m-0204-AbdulAzizAsSini.json", "pack-m-0204-AbdullahAlBilaady.json", "pack-m-0204-AbdullahAzZwary.json", "pack-m-0204-AbdullahRowzy.json", "pack-m-0204-AmirAlAwlaqi.json", "pack-m-0204-SayfAlRahmaanShaaheen.json", "pack-m-0403-AbdulAzizAsSini.json", "pack-m-0403-AbdulAzizMuhammadAnwar.json", "pack-m-0403-AbdullahAzZwary.json", "pack-m-0403-IbraheemAlAnsari.json", "pack-m-0403-SayfAlRahmaanShaaheen.json", "pack-m-0403-UmarAfoof.json", "pack-m-0403-YusufAlAynaaty.json", "pack-m-0501-AbdullahAzZwary.json", "pack-m-0501-AbdullahRowzy.json", "pack-m-0501-IbraheemAlAnsari.json", "pack-m-0501-UmarAfoof.json", "pack-m-0601-RaashidAlHulaybah.json", "pack-m-0601-SayfAlRahmaanShaaheen.json", "pack-m-0602-MaajidMustafa.json", "pack-m-0603-AbdulGhaniSaadiqAlFaqeeh.json", "pack-m-0603-AlMahdiBalqadi.json", "pack-m-0603-TahaAlFahd.json", "pack-m-0701.json", "pack-m-0702.json", "pack-m-0703.json", "pack-m-0711.json", "pack-m-0801-AlMahdiBalqadi.json", "pack-m-0801-IbraheemAlMihdaar.json", "pack-m-0801.json", "pack-m-0802-AbdullahArRaashid.json", "pack-m-0802-RaashidAlHulaybah.json", "pack-m-0802-UsaamahAbuZayd.json", "pack-m-0802.json", "pack-m-0804.json", "pack-m-0805-AlMahdiBalqadi.json", "pack-m-0805-TahaAlFahd.json", "pack-m-0805.json", "pack-m-0806.json", "pack-m-0807-AbdulAzizAsSini.json", "pack-m-0807-AlMahdiBalqadi.json", "pack-m-0807.json", "pack-m-0808-TahaAlFahd.json", "pack-m-0808.json", "pack-m-0809.json", "pack-m-0810-TahaAlFahd.json", "pack-m-0810.json", "pack-m-0811-AlMahdiBalqadi.json", "pack-m-0811-AmirAlAwlaqi.json", "pack-m-0811-HammaamAlWaadihi.json", "pack-m-0811-IbraheemAsadMuhammad.json", "pack-m-0811-SayfAlRahmaanShaaheen.json", "pack-m-0811-YusufAlAynaaty.json", "pack-m-0812.json", "pack-m-0813-AlMahdiBalqadi.json", "pack-m-0813.json", "pack-m-0815.json", "pack-m-0816-AmirAlAmiri.json", "pack-m-0816.json", "pack-m-0817-AbdulGhaniSaadiqAlFaqeeh.json", "pack-m-0817-AbdullahArRaashid.json", "pack-m-0817-AbdullahHuthaifah.json", "pack-m-0817-IbraheemAsadMuhammad.json", "pack-m-0817-KhalidAbdulGhani.json", "pack-m-0817-TahaAlFahd.json", "pack-m-0817-YusufAlAynaaty.json", "pack-m-0817.json", "pack-m-0818.json", "pack-m-0819.json", "pack-m-0821.json", "pack-m-0824.json", "pack-m-0825-AlMahdiBalqadi.json", "pack-m-0825.json", "pack-m-0826-TahaAlFahd.json", "pack-m-0827.json", "pack-m-0828-AlMahdiBalqadi.json", "pack-m-0828.json", "pack-m-0831-AliAlAmiri.json", "pack-m-0831.json", "pack-m-0832.json", "pack-m-0833-AliAlAmiri.json", "pack-m-0833-IbraheemAsadMuhammad.json", "pack-m-0833-MuhammadAlMahdi.json", "pack-m-0833.json", "pack-m-0834.json", "pack-m-0838.json", "pack-m-0839.json", "pack-m-0841.json", "pack-m-bq-AbdulAzizAsSini.json", "pack-m-bq-AbdulAzizMuhammadAnwar.json", "pack-m-bq-AbdullahAzZwary.json", "pack-m-bq-AbdullahRowzy.json", "pack-m-bq-AlMahdiBalqadi.json", "pack-m-bq-AmirAlAwlaqi.json", "pack-m-bq-IbraheemAlAnsari.json", "pack-m-bq-SadTalaalAlFaarisi.json", "pack-m-bq-SayfAlRahmaanShaaheen.json", "pack-m-bq-TahaAlFahd.json", "pack-m-bq-UmarAfoof.json", "pack-m-bq-YusufAlAynaaty.json", "pack-m-hk-AbdullahAzZwary.json", "pack-m-hk-AbdullahRowzy.json", "pack-m-hk-AmirAlAwlaqi.json", "pack-m-hk-IbraheemAlAnsari.json", "pack-m-hk-MuhammadAsShadhily.json", "pack-m-hk-SadTalaalAlFaarisi.json", "pack-m-hk-SayfAlRahmaanShaaheen.json", "pack-m-hk-UmarAfoof.json", "pack-m-hk-UsaamahAbuZayd.json", "pack-m-hk-YusufAlAynaaty.json", "pack-m-hy-AbdullahHuthaifah.json", "pack-m-hy-AliAlAmiri.json", "pack-m-hy-IbraheemAsadMuhammad.json", "pack-m-hy-YusufAlAynaaty.json", "pack-m-il-AbdullahAzZwary.json", "pack-m-il-AbdullahRowzy.json", "pack-m-il-AmirAlAwlaqi.json", "pack-m-il-IbraheemAlAnsari.json", "pack-m-il-MuhammadAsShadhily.json", "pack-m-il-UmarAfoof.json", "pack-m-il-YusufAlAynaaty.json", "pack-m-itf.json", "pack-m-nas.json", "pack-m-nq-AbdulHamidAbdullahGhraio.json", "pack-m-nq-AbdullahRowzy.json", "pack-m-nq-AlHasanAlMihdaar.json", "pack-m-nq-IbraheemAlAnsari.json", "pack-m-nq-MuhammadAlMushabbib.json", "pack-m-nq-MuhammadAzZawry.json", "pack-m-nq-YusufAlAynaaty.json", "pack-m-nuz.json", "pack-m-nz.json", "pack-m-qaz.json", "pack-m-qw-AlHasanAlMihdaar.json", "pack-m-qw-IbraheemAsadMuhammad.json", "pack-m-rh-AbdulAzizMuhammadAnwar.json", "pack-m-rh-AbdullahAzZwary.json", "pack-m-rh-AbdullahRowzy.json", "pack-m-rh-AmirAlAwlaqi.json", "pack-m-rh-IbraheemAlAnsari.json", "pack-m-rh-SadTalaalAlFaarisi.json", "pack-m-rh-SayfAlRahmaanShaaheen.json", "pack-m-rh-UmarAfoof.json", "pack-m-rh-YusufAlAynaaty.json", "pack-m-shat-Mishari.json", "pack-m-shat-Salamah.json", "pack-m-shat-Sufi.json", "pack-m-silG.json", "pack-m-silH.json", "pack-m-silR.json", "pack-m-ss-IbraheemAlAnsari.json", "pack-m-ss-SayfAlRahmaanShaaheen.json", "pack-m-ss-UmarAfoof.json", "pack-m-th-AbdullahAzZwary.json", "pack-m-th-IbraheemAlAnsari.json", "pack-m-th-UmarAfoof.json", "pack-m-tu-AbdulAzizMuhammadAnwar.json", "pack-m-tu-AbdulHamidAbdullahGhraio.json", "pack-m-tu-AbdullahAzZwary.json", "pack-m-tu-AbdullahHuthaifah.json", "pack-m-tu-AhmadMustafaAlJaasim.json", "pack-m-tu-AlHasanAlMihdaar.json", "pack-m-tu-AmirAlAwlaqi.json", "pack-m-tu-IbraheemAlAnsari.json", "pack-m-tu-MahmudHaleem.json", "pack-m-tu-SayfAlRahmaanShaaheen.json", "pack-m-tu-UmarAfoof.json", "pack-m-tu-YusufAlAynaaty.json", "pack-m-tw-IbraheemAlAnsari.json", "pack-m-tw-UmarAfoof.json", "pack-m-ty-Mazrui.json", "pack-m-ty.json", "pack-m-us-AbdullahRowzy.json", "pack-m-us-IbraheemAlAnsari.json", "pack-m-us-YusufAlAynaaty.json", "pack-m-ws-AbdulAzizAnwarAbuZayd.json", "pack-m-ws-AbdullahAzZwary.json", "pack-m-ws-IbraheemAlAnsari.json", "pack-mu-by3.json", "pack-mu-r3.json", "pack-mu2.json", "pack-net.json", "pack-nt.json", "pack-nw-hulaiba.json", "pack-nw-qaryu.json", "pack-qs.json", "pack-qst.json", "pack-qt.json", "pack-saadi-q1.json", "pack-saadi-q10.json", "pack-saadi-q100.json", "pack-saadi-q101.json", "pack-saadi-q102.json", "pack-saadi-q103.json", "pack-saadi-q104.json", "pack-saadi-q105.json", "pack-saadi-q106.json", "pack-saadi-q107.json", "pack-saadi-q108.json", "pack-saadi-q109.json", "pack-saadi-q11.json", "pack-saadi-q110.json", "pack-saadi-q111.json", "pack-saadi-q112.json", "pack-saadi-q113.json", "pack-saadi-q114.json", "pack-saadi-q12.json", "pack-saadi-q13.json", "pack-saadi-q14.json", "pack-saadi-q15.json", "pack-saadi-q16.json", "pack-saadi-q17.json", "pack-saadi-q18.json", "pack-saadi-q19.json", "pack-saadi-q2.json", "pack-saadi-q20.json", "pack-saadi-q21.json", "pack-saadi-q22.json", "pack-saadi-q23.json", "pack-saadi-q24.json", "pack-saadi-q25.json", "pack-saadi-q26.json", "pack-saadi-q27.json", "pack-saadi-q28.json", "pack-saadi-q29.json", "pack-saadi-q3.json", "pack-saadi-q30.json", "pack-saadi-q31.json", "pack-saadi-q32.json", "pack-saadi-q33.json", "pack-saadi-q34.json", "pack-saadi-q35.json", "pack-saadi-q36.json", "pack-saadi-q37.json", "pack-saadi-q38.json", "pack-saadi-q39.json", "pack-saadi-q4.json", "pack-saadi-q40.json", "pack-saadi-q41.json", "pack-saadi-q42.json", "pack-saadi-q43.json", "pack-saadi-q44.json", "pack-saadi-q45.json", "pack-saadi-q46.json", "pack-saadi-q47.json", "pack-saadi-q48.json", "pack-saadi-q49.json", "pack-saadi-q5.json", "pack-saadi-q50.json", "pack-saadi-q51.json", "pack-saadi-q52.json", "pack-saadi-q53.json", "pack-saadi-q54.json", "pack-saadi-q55.json", "pack-saadi-q56.json", "pack-saadi-q57.json", "pack-saadi-q58.json", "pack-saadi-q59.json", "pack-saadi-q6.json", "pack-saadi-q60.json", "pack-saadi-q61.json", "pack-saadi-q62.json", "pack-saadi-q63.json", "pack-saadi-q64.json", "pack-saadi-q65.json", "pack-saadi-q66.json", "pack-saadi-q67.json", "pack-saadi-q68.json", "pack-saadi-q69.json", "pack-saadi-q7.json", "pack-saadi-q70.json", "pack-saadi-q71.json", "pack-saadi-q72.json", "pack-saadi-q73.json", "pack-saadi-q74.json", "pack-saadi-q75.json", "pack-saadi-q76.json", "pack-saadi-q77.json", "pack-saadi-q78.json", "pack-saadi-q79.json", "pack-saadi-q8.json", "pack-saadi-q80.json", "pack-saadi-q81.json", "pack-saadi-q82.json", "pack-saadi-q83.json", "pack-saadi-q84.json", "pack-saadi-q85.json", "pack-saadi-q86.json", "pack-saadi-q87.json", "pack-saadi-q88.json", "pack-saadi-q89.json", "pack-saadi-q9.json", "pack-saadi-q90.json", "pack-saadi-q91.json", "pack-saadi-q92.json", "pack-saadi-q93.json", "pack-saadi-q94.json", "pack-saadi-q95.json", "pack-saadi-q96.json", "pack-saadi-q97.json", "pack-saadi-q98.json", "pack-saadi-q99.json", "pack-sh-aqil1.json", "pack-sh-aqil2.json", "pack-sh-aqil3.json", "pack-sh-aqil4.json", "pack-sh-awn.json", "pack-sh-bq.json", "pack-sh-bukhari.json", "pack-sh-bulugh01.json", "pack-sh-bulugh02.json", "pack-sh-bulugh03.json", "pack-sh-bulugh04.json", "pack-sh-bulugh05.json", "pack-sh-bulugh06.json", "pack-sh-bulugh07.json", "pack-sh-bulugh08.json", "pack-sh-bulugh09.json", "pack-sh-bulugh10.json", "pack-sh-durra.json", "pack-sh-fa.json", "pack-sh-fa2.json", "pack-sh-fq.json", "pack-sh-haiyyah.json", "pack-sh-hamawiyyah.json", "pack-sh-idah.json", "pack-sh-jz-laali.json", "pack-sh-kashf.json", "pack-sh-khaz.json", "pack-sh-lumah.json", "pack-sh-maqsura.json", "pack-sh-meiyyah.json", "pack-sh-minha1.json", "pack-sh-minha2.json", "pack-sh-minha3.json", "pack-sh-minha4.json", "pack-sh-muqaddimah.json", "pack-sh-nazima.json", "pack-sh-nihayai.json", "pack-sh-nihayas.json", "pack-sh-nuzha.json", "pack-sh-nuzhaf.json", "pack-sh-omdah.json", "pack-sh-qs01.json", "pack-sh-qs02.json", "pack-sh-qs03.json", "pack-sh-qs04.json", "pack-sh-qs05.json", "pack-sh-qs06.json", "pack-sh-qs07.json", "pack-sh-qs09.json", "pack-sh-qs10.json", "pack-sh-qs11.json", "pack-sh-qs12.json", "pack-sh-qs13.json", "pack-sh-qs14.json", "pack-sh-qs15.json", "pack-sh-rawda.json", "pack-sh-rood.json", "pack-sh-tadmur.json", "pack-sh-tazheeb.json", "pack-sh-umar.json", "pack-sh-wafi.json", "pack-sh-waraqat.json", "pack-sh-wardi.json", "pack-shat-sf.json", "pack-shat-sh.json", "pack-sz-aj.json", "pack-sz-du.json", "pack-sz-hk.json", "pack-sz-mh.json", "pack-sz-mq.json", "pack-sz-rh.json", "pack-sz-tu.json", "pack-sz-wd.json", "pack-sz-wq.json", "pack-taf-saadi.json", "pack-taf.json", "pack-uq.json", "pack-zd-amiri.json"]),of=window.fetch.bind(window);window.fetch=(u,o)=>of(typeof u==='string'&&F.has(u.split('?')[0])?'t-e62b5ed0e1/'+u:u,o)}
 </script>
 <meta name="google" content="notranslate">
 <title>سمّاع تجربة</title>
@@ -1272,7 +1272,11 @@ const LOCKS=[...[[18,'الكهف',12],[19,'مريم',8],[20,'طه',10],[21,'ال
   {g:'الدرة المضية',f:'pack-fp-durra-sh.json',p:'ready-durra-sh',ids:[],fp:1,ok:1,dur:2275,by:'د. محمود بن حليم',n:37,u:'باب',src:'get/?p=dh',at:'موقع الشيخ عبد المحسن القاسم'},
   {g:'الشاطبية',f:'pack-shat-sf.json',p:'ready-shat-sf',ids:['6564c770ded0c61bb674223e8262ae77'],ok:1,big:1,mb:74,by:'عبد الغني الفقيه',n:78,u:'باب',src:'get/?p=shf',at:'موقع الشيخ عبد المحسن القاسم'},
   {g:'الشاطبية',f:'pack-shat-sh.json',p:'ready-shat-sh',ids:['1ddce91a2027a3ff45ab6122c38a6b1d'],ok:1,big:1,mb:72,by:'د. محمود بن حليم',n:78,u:'باب',src:'get/?p=sh',at:'موقع الشيخ عبد المحسن القاسم'},
+  {g:'الشاطبية',f:'pack-m-shat-Sufi.json',p:'ready-m-shat-Sufi',ids:['99d8e43639b870bb411a5ac81d1e5755', '01ac0a6f92c04b05a498a42fd57d4227', '23f7b844d24e615f7cf3d1bcf04b8653', 'e04ef791ffa24145c24eb2c4e91c0510', '41251555aad18226a35b31898e8d11fa', 'f63ee75ee89fc795061cc7c299f8275e', '8793b45cdb1e398820d3fe3696b98672', '2596924e8b0a3be1b64fc45a450f658f', '5ea3ab02990b1705ad1869d655dacf48', '5794e266ea8e7221f41fa7df4f99056e', '71f9ee108bcd223105a6bfaefcb0893b', 'a221634e61e30eec094e932b71a5603b', '2857fe8574d07aa71964d5d6220fc946', '298f6547c1120b861b4abecc7bbaeb96', '63e98266519ab7495b0b360f1822d4d3', 'f1ff551612f5142ff74202c52ea490d7', '86ca700ecef28b8343e3e9ad1e5be872', '53af97dce8e9647cbfa71cff9439b2b4', 'd208620931a0ca232c16b8c3459f8c3f', '1e4f446f614100235b0811ec0f0a786e', 'c49be29e2913ce9d4b19f830b9165bbd', '239af973b1ec9b62d0868f636b5fd1f2', '4398d26227a617a2b8967fce3c4f3c52', '9c818e40c7fe651b089f955201712006', 'ece478cb30f2e5326d837ee90048df36', '8247f4efadd292f96b9e850583d3407c', '56ccf0620c06cff0f5ea77b18f853d98', 'cd9f9ebb54bf0576085b79d837da9f8c', '3d474d8d111b1935ef06876c9bdaa4b6', '2a811ba263ac95c4d6524047fe99a4d4', 'c5d24ec61a34571451f4d09944853d3a', '871165ed66b3121e5f80129b3f7a8b3e', 'b34f7794973b10b6cb715875f75230ce', '57c7a08a1fa5036f4eb7924e40bf41fb', '998e8d082e671616dcc9fd106f63f61f', '55e450c6e44b672223320a64c345b843', '76666332a36e1ce1d994c3ef8ce8b1b3', '4294675e68b1d4dd7dc07be44a9ece7c', 'b563e61af7f48efe1d580e4756c4a578', '91928f41ddd8cb26910377c63fe8a0a9', 'fc8b06003bfba8d5fe3ec2a38407c733', '7cd821c8bad9836cbf7d74d778f66dbd', '2c34769b2ec8c2ac5e35ba989d5e1290', '3c590a843b102e07101af7ebd02c2adc', '696c689022fa127a39dab43a5e995437', 'c85d42cc011ce5e500476d7dcf96af79', '5cbbfabb6fbf4b0c11e35bd4b4c4d6c2', '1ff178cf7810667c37a56a0a58e7ec5f', 'eb5e2abf09a575866bcea1e1640ba619', '3f1fdbdd22ef700a0436407503e65ccb', '2b897f5eb899bc1e930de7f601ca83f4', '86799be2814abacd975821ffbb1ac61b', '6fc550eb7b7127edd7652ee5cd1d13f7', '8eba6c9fa50d917c63dbe69fffa7da77', 'e1727054d3c78f4dd58ad70fe9eb2bb2', '2840fa1748821728b16888e8709b8ee3', '4ff1b075a040a2a09a842c8e9563376b', '056ef28dc9901e099835645af1eb5273', '04cff3f8fb21a04fe9a0c86774879ec9', 'fa41869c7a2cbe3dba8269b8149af0d3', '909a92017b4a29397fd42863cfd691eb', '2640ee377ce4c3bc0b8f2d79633a62e9', '3e971d55d3fb09d2c37e3d78992ce4e5', '77fe8455326106de1b5fb4f4101f654d', 'bcad193e198077da96e6d478d45d3268', 'b10655d221b1baa3d3362c9e374e0a70', '017db384c2a85d0b7a81acdb0c0d2da8', '86ab79c7a0a45e55aa952f0b1085a15f', 'a3ccb114d8454ba9c5f9c4cfc2eb8135', 'ed8171f8b481b309bc53582f045b22d7', 'ac2834a3b63c71337ea4f7e037020438', '6a42dc91f5946557b0f42dfd049bd5f7', '24d82e90de888a7b7bdfc53dee9d2563', '9453777c3e0ec63e6889ff9f2a0c4ddf', '0cf6d0bae602d7ea676311be3c401a19', 'c43c3c4a0e86dcbda28e62e5e315fedd', '61e8f444ad2a9a388b3323ea63e85db3'],ok:1,many:77,mb:147,by:'عبد الرشيد صوفي',n:78,u:'باب',src:'https://islamhouse.com/ar/audios/321504/',at:'دار الإسلام'},
+  {g:'الشاطبية',f:'pack-m-shat-Salamah.json',p:'ready-m-shat-Salamah',ids:['a40c35da957f10a933a8377f2743d052', '8302998a1eaacb6597081ccef64d59e3', '24f932c924684b357d87189f278f6057', 'b5ff52a1290189383b0287c29bffec42', '62529c6ca97d07d3414789a42b3e0424', 'b7eda8a2e6609058cd416d780b0cce2b', '0deb6e3eb40f7841922023c10dc2d02f', '7e13d9646ac745c749dab01adeda6263', '2d7a9931a0a6a585ac7b270eda92b06e', '4f0e95dee1bdcca6613deb1a5102fa65', '0c44fd5bab375deb9df1da1c436ec7ea', 'd9fd254436b91034993a921d7427f284', 'b6c66a23bb983a7dc621315535413805', 'b42b33a952e745410b9dd491117489a7', '525c00256e968919b63b07a4ab162943', '25dd666596179f841743c5718df93c0f', '0082d8172a5144da26de7967f6bab58d', '07ebd11ad3a81d4164caa1a8b150ec18', '621631eb0c105ed57c00c801784ec42d', '0716ab9d1f73257f523a9e5dffc1d987', '8e135c7a0f409c18b1b35f219a90c3c2', '1dcc5834080059e9ac575056eff0b96c', '5fbf01aa3f95c708837b24b8391b8d66', '07d8e71f73eb3e142df8d8edf49ee092', '11d6239d8203a9fe99a56b16d54c415b', '641fcdc062588de7018e38fda2ffbbba', '8bf9fc56c96eb9733c4e7e5c651bae1a', '2fb47407548fb0478ae52f826f6aed5a', '643c4dda0a0e82dbd39e369418e65ca4', '4d19ac07d2f935534b2cf59ef3369149', '10bb6f2905419d92e4203225628635ac', 'c8f2be46fad30fc94c66d6dc9045f071', '514a61c75f3a0e8f523cf10a19502ff7', 'a93032151532ed109244f479a9bc4ef5', 'ba096c667de78861156f7ec9e47ab3a9', 'f4d203530d90b5f630a3d2137eaf1764', '029860583375702128ac0e83c12bd548', '02e1921b8f42c088462e3a10877c0864', 'b32099082db3a040543ff54bb943c4bf', '9edab0bbfb419977147d3dbeb5e96fb7', 'e456013b4b1017c63ec617b925fc0977', '150d8b96760c76ad5bf0fe3948ec951a', '900d1aa3cb631170b54be65658c83de9', 'ac0388a093b2992a625c44b7c435adee', '6d58b0985224b2a704dc49fc25380ff6', 'ee14f7644020b9388c9cf5cc78c73d77', 'fc5993d855abbdb813e96a31ae9ba4b8', '8c856fde7b8aeec6dd37ccc7963423eb', '3bac257533735a4c2cb8263e4ea13292', 'd4f3462aca81c9c268a10a794b202e40', '37e266293c5975517284e0555197b5c0', '25fa3ad45341a23ee28ed7c608a0d1e6', 'dcfa0fda651d45aef32585f77183080f', '91b8c3888e60179c5169457b9a6cf1cb', 'a2015c75a1c8f0f211c7ff792ea704c5', '1f750e3cd91e4d247d32faa340810564', '4c221e58515543e619c27efcb5bf3eb7', '93c5d5b041e5d1e8cfbf8253f549c6ab', '7ba3f292f00755f1ce1f81e48990da07', 'c8a8647ca698eb97c243adc253f4f7e4', '9c85133e6d2f243c7e097a4f7019c54b', 'f67e8be4e451e2ea19317425c446bd10', '27ea1ac1bbbedb62038e9296969ebbb1', '81d583f73cb0da735c5afcd36f354d2b', '9227a5e5f17814d1ceeec5be7f742c09', 'd2a369474815e05bbe1f32229f107ae3', 'f23405b4a9e9dd660695f5d07f43a0d6', '9ed47f738d4d3185c7165bfdba233449', '2d2226c19b3fc37a08379118b32c09a7', 'a821c7488c77b3f7d564ad42d0ae9428', '65bca41ad82c2167996a6b890c61e901', '2935596da5f794d19146fb4ac82de002', '04cc41b3bfe18944697c34ff6ed89c2f', '73d284b7299f24f065b61fe293d1f3ed', '0796c41d8b186c8ec2ea272011ecebaa', 'c9366b2a94bba410e9fc33f363e68862', '1c6f491e45dec5a4f3fe488826b768be', 'ac8c6c9d2b254536661999f67809cd3a', 'e63d448bd83c12c34eb1fd75ade859f5'],ok:1,many:79,mb:77,by:'ياسر سلامة',n:79,u:'باب',src:'https://islamhouse.com/ar/audios/289092/',at:'دار الإسلام'},
+  {g:'الشاطبية',f:'pack-m-shat-Mishari.json',p:'ready-m-shat-Mishari',ids:['99ef0c1029506db8d20c7e6710cc37f0', '018b36597c204808b6719e01ebfd4e1f', '90eb2d2ebbeaf5d19a5f6e8c73680e1c', '8054c412d8ecbcb566ade4cbe9daf923', '0c92d897497d90054f7192042f8ea759', 'a8b73f82705f7c21809989be21a77f97', 'feed708b52cbec17235b3b96dd41e433', '9a63745ebb08b5ee18e728c480ff9e4e', '29c02c2e9923bf0a1e4cbd04723c210f', '54c1034735f7d560b8a4f92552b2caa8', '8fb2b04b824aa40a6b1e695358bdd635', '2e63e33aa134bb1c5de27b4bcfd49474', '625d3da21d6889bfcb08c99b62a8a184', '6c75913ba1beaa5f032be292dd6356c0', '456584d5f02a8b889c7d7f367162b338', 'd536698d9220a6874dbeb559b50bc1cf', 'e9af93569fa3518c0de3533fc1f34cc0', 'f869ec03f65115d45503e153e06f06cf', '097704b553946c1ca1c8b62be43508e0', 'c2f1d17e9ab6846ba4850a43c2e4d1c1', '5c20efe0e9264b9f644eef117dda543a', 'e37395f664098f60b05cb44105be8e5b', '5d8f56645af8275bebfbdbaac9aed38b', '2d5022bc6d9ca2db94623c1cf617b0d7', '7fc3c5580f3142f6e7e05d4d8b37463b', '3d395601aa7c8632ccb3408bdde54c8b', '99de1fc44fe097d0ec3790b94659ff1e', '0301fd65f9a47fa5621c48cedfdb66a1', '059e5c18ff9c607db4bd36e4876468b6', '741d85b38b699e4d6b64e435f6a49d78', '4722b21a4f7a4118dae191749f166574', '15f7e8be2f889c9817d05d303beb43a5', '8b8f6371e73ab6e8ea1213680fe76248', '339e8283d2ac725766ae1fa2047be3c1', '7678a39aa6035a77926f0dbcc71125e9', '0a6e0af9c188bfaa0d01939390b16e25', '3af9f504f0c17676be66f544cfc09681', '51f4831c703faad6c754b7e4e75675f3', '5ae9773b5a05187674c87d4bd196a3d2', 'dc29550d1f897971ce35989eef467d7c', '194c69b8e8d80bdb4198855bb881de70', 'e983a5bd152516385f1fe4b78bb5a4f9', '2208ab820b7494d73448da56802de3da', 'f4aea21f69994dff13edbb39dd31a100', '9c81573c327ab82f9394d3b3f4d6eeed', 'fdd05615f98777af9c2576c78ddc46d3', 'e97d0667da6c7ad31b2373d6d668b3a7', '2ed3c991c8582d3e4b7f2593cc64c62c', 'da7644781c95550dd834d617262de813', '35e12bb885a0241b4b93c5dd7762f53f', '202312004355bd66708fef87b2bd9440', '44577eb8047a6f61a6a27559abcdb14f', '596a21e3b0c5beae608c6bad32eadb2c', '1a32e002c970dce9d50f0373195c0144', '635e3c152cb4d9a9b78281ced2b34e85', 'e75ab95493867af9c0f94ca361b8680e', '75263f44e26c294e72f5606a3b8bd05d', '313a135e33e042754a8841e98bc3501f', 'ba791d5f21f9ec494892eb5dd9de6ec6', 'dff9aba54ff305bccd16fa9dbad2c58d', '78f1945126b24bbf2b1ee932bbdbf44b', '6686fb30696d7be71c4b0fa77efefdee', 'fbee26da55e8b4f5259984719919eb39', 'c0dcd9123ded830b4fe06ca86f0643d5', 'a542f150e521dba4c6da23198f9afaf9', 'b2e0317c4827c4f8b4754f64e2208375', '46245315c449a8435f7ec2a55fb252d2', 'a7c99528cf6e3c52ee88552a07e78810', 'a94a7437bcb4849118dcb46ef1a896b8', '3d014e1442632f3ca53a096b616b6b97', '39ec302927526244be102082b4cfb67e', '09a64399a2d7b2b976151dc93f7ff8dd', 'd39a26c47bba1cc505f536e1065164ce', '523aad4ce897540fbd053220a211319c', 'aeccc44a3b5deaf14073e60fee1c0777', 'cccb6f6e61d063122771fb9770f4e7df', 'e0a00e8f4dd6e630deecf211c4216e31'],ok:1,many:77,mb:95,by:'مشاري العفاسي',n:78,u:'باب',src:'https://islamhouse.com/ar/audios/289087/',at:'دار الإسلام'},
   {g:'طيبة النشر',f:'pack-m-ty.json',p:'ready-m-ty',ids:['b76c4636dfb584cf824f3f0acc94efc4'],ok:1,big:1,mb:40,by:'طه الفهد',n:64,u:'باب',src:'get/?p=mty',at:'موقع الفقه (alfiqh.net)',zip:1},
+  {g:'طيبة النشر',f:'pack-m-ty-Mazrui.json',p:'ready-m-ty-Mazrui',ids:['1a51f44b69a2eca4adce09f1bdea75a8', 'a01d6efbd1d35104f580717ed610384a', '729ea896d193c0ba01b7a251bfc17a27', '97b7c1226aa348632fe92b46af13835e', '4b4e43f37e16478633d149c652bb35ad', 'b3809d52e30e0ae194783afc5486afdc', '3db3db4505ff658a2b0346dc62bb87d1', '5d601674abc63671f358da22c6c34ea2', 'e5794bb1aa5c272bc78166038050646d', 'fa89d010e5c8450b9b28c784eb81a57f', 'df0ea70bba8bc0581f8cb9d1f5347220', 'ef0bb00810cc08d4d5aad144b966fc7b', '833a458fe12027639c4f95c0e0d5b90a', '60b0897571b548ccb79a23ef551ae8ef', '252d3b58ba512940655ead52cdf72adc', '9c6b92de5e4c58ba31dc5666cb553805', '608fbf2f0163d5fc7a5f6b18c26fc0c1', '9cb29300c421194c6b935f2055afb83a', '8af58324763381b5c8a148780d14f07e', '3d36d8cd1b7cc86dc7900161ac00382b', 'fcce3573536f436eb8d361bcc1bb4fbc', 'f6a25239d4d4abbf560490b23a622d31', 'bf556df33543003802153192626d202f', '6ec2bbdc10b72b4a2c81c57f16742921', 'a5d68ceb8c3b965e01cd17fd9d5c9254', '644d5aa83c2a74fe0fc14e5f6adbfc43', '47852b4bcd3accb7961bd4828d25681d', '77490856298673f28ac21db0625f669f', '76db4498e762570d9285914561f0a418'],ok:1,many:29,mb:63,by:'ياسر المزروعي',n:29,u:'باب',note:'يقف هذا التسجيل عند آخر سورة البقرة.',src:'https://islamhouse.com/ar/audios/289561/',at:'دار الإسلام'},
   {g:'ناظمة الزهر',f:'pack-m-nz.json',p:'ready-m-nz',ids:['7abc5d553851d7735a48a3e6fa3b0492'],ok:1,big:1,mb:22,by:'عبد الحميد القريو',n:49,u:'باب',src:'get/?p=mnz',at:'موقع الشيخ عبد المحسن القاسم'},
   {g:'القصيدة الحائية في السنة',f:'pack-m-0818.json',p:'ready-m-0818',ids:['7ab4496574c1b070d624c481e421f705'],ok:1,mb:3,by:'عبد الحميد القريو',n:33,u:'بيت',src:'get/?p=m0818',at:'موقع الشيخ عبد المحسن القاسم'},
   {g:'القصيدة التائية في الافتقار إلى الله',f:'pack-m-0833.json',p:'ready-m-0833',ids:['50c0c4c9d1138ebdd5ef502467901966'],ok:1,mb:1,by:'عبد الحميد القريو',n:12,u:'بيت',src:'get/?p=m0833',at:'موقع الشيخ عبد المحسن القاسم'},
@@ -1478,15 +1482,15 @@ function mp3Cut(buf){const u=new Uint8Array(buf),B1=[0,32,40,48,56,64,80,96,112,
 async function fileKey(buf){const S=crypto.subtle,k=new Uint8Array(await S.digest('SHA-256',buf)),tg=new TextEncoder().encode('sama-id'),m=new Uint8Array(k.length+tg.length);m.set(k);m.set(tg,k.length);return{k,id:[...new Uint8Array(await S.digest('SHA-256',m))].map(x=>x.toString(16).padStart(2,'0')).join('').slice(0,32)}}
 const packC={};async function openPack(f,k,id){const S=crypto.subtle,j=packC.f===f?packC.j:await(await fetch(f)).json(),dec=async(key,iv,d)=>S.decrypt({name:'AES-GCM',iv:b64(iv)},await S.importKey('raw',key,'AES-GCM',false,['decrypt']),b64(d)),F=j.files[id];packC.f=f;packC.j=j;return new Response(new Blob([await dec(await dec(k,F[0],F[1]),j.iv,j.d)]).stream().pipeThrough(new DecompressionStream('gzip'))).json()}
 /* الشروح المجهزة: نصها مربوط بكل بيت، وتُفتح بملف الكتاب الذي نزّله المستخدم */
-const SHPK=[{own:'x_s_khaz',g:'القصيدة الخزرجية في العروض',f:'pack-sh-khaz.json',ids:['76c5842614dcd7a48e9eac72923ba874']},{own:'x_s_wardi',g:'لامية ابن الوردي',f:'pack-sh-wardi.json',ids:['60720408865f4e772430a52bfdd1f9d1']},{own:'x_s_durra',g:'الدرة البهية',f:'pack-sh-durra.json',ids:['53739a3e098c62e5d4649edc87af6afd']},{own:'x_s_maqsura',g:'مقصورة ابن دريد',f:'pack-sh-maqsura.json',ids:['b14c4c368ad82ce96a71c5b01655c39c']},{own:'x_s_awn',g:'مئة المعاني والبيان',f:'pack-sh-awn.json',ids:['ced1445f5d402530f23ebfcc37a0c3dc']},{own:'x_s_rood',g:'زاد المستقنع',f:'pack-sh-rood.json',ids:['d2511ec87e2b880f00f23a664b5af01e']},{own:'x_s_bulugh01',g:'بلوغ المرام',f:'pack-sh-bulugh01.json',ids:['bfe4ad0f0e2639d14a680c60e4ae14e3']},{own:'x_s_bulugh02',g:'بلوغ المرام',f:'pack-sh-bulugh02.json',ids:['3e53c4051d2c9e4d15ade5698d00c80c']},{own:'x_s_bulugh03',g:'بلوغ المرام',f:'pack-sh-bulugh03.json',ids:['63ae2f012a6a3daf7e3870c2c2a35b39']},{own:'x_s_bulugh04',g:'بلوغ المرام',f:'pack-sh-bulugh04.json',ids:['995825b2066f9afc4e4f1c16f27c72a6']},{own:'x_s_bulugh05',g:'بلوغ المرام',f:'pack-sh-bulugh05.json',ids:['83f1e4e39ac962784512e020a90aa22a']},{own:'x_s_bulugh06',g:'بلوغ المرام',f:'pack-sh-bulugh06.json',ids:['ecc4f907df29595c8dcf14487f7fee20']},{own:'x_s_bulugh07',g:'بلوغ المرام',f:'pack-sh-bulugh07.json',ids:['d998af089dc9f3c6130e23cd6e405f5d']},{own:'x_s_bulugh08',g:'بلوغ المرام',f:'pack-sh-bulugh08.json',ids:['96ac6241937a41f298d0e218dc7989e0']},{own:'x_s_bulugh09',g:'بلوغ المرام',f:'pack-sh-bulugh09.json',ids:['b8c8eab835a7e6f5f107d390bb07169a']},{own:'x_s_bulugh10',g:'بلوغ المرام',f:'pack-sh-bulugh10.json',ids:['58ea1b824d3b7cf0d6be075f284e4b42']},{own:'x_s_nazima',g:'ناظمة الزهر',f:'pack-sh-nazima.json',ids:['4d76d6f9abec3bd8dc1e90d3e676243f']},{own:'x_s_nihayai',g:'ألفية العراقي في علوم الحديث',f:'pack-sh-nihayai.json',ids:['4057201719ed81e6920c8b4ae81c5d5e']},{own:'x_s_nihayas',g:'ألفية السيوطي في علم الأثر',f:'pack-sh-nihayas.json',ids:['4057201719ed81e6920c8b4ae81c5d5e']},{own:'x_s_aqil1',g:'ألفية ابن مالك',f:'pack-sh-aqil1.json',ids:['71fae36bc748f0d5ac845ecb9226e2e8']},{own:'x_s_aqil2',g:'ألفية ابن مالك',f:'pack-sh-aqil2.json',ids:['3203114be7aa771ed9a4f7ea04027a03']},{own:'x_s_aqil3',g:'ألفية ابن مالك',f:'pack-sh-aqil3.json',ids:['6c70d4a3e317bfe0d56713949102a5d3']},{own:'x_s_aqil4',g:'ألفية ابن مالك',f:'pack-sh-aqil4.json',ids:['9433cd06f161bb2854479b8c1df7c6bd']},{own:'x_s_haiyyah',g:'القصيدة الحائية في السنة',f:'pack-sh-haiyyah.json',ids:['e9a3400536d39bd782679e405c386595']},{own:'x_s_meiyyah',g:'الأرجوزة المئية في السيرة',f:'pack-sh-meiyyah.json',ids:['16aa6889d08698f770128cf58ef9e73d']},{own:'x_s_nuzha',g:'نخبة الفكر',f:'pack-sh-nuzha.json',ids:['a1800aec05337b7be610f98dc8a80ad8']},{own:'x_s_omdah',g:'العمدة في الأحكام',f:'pack-sh-omdah.json',ids:['7f44bcd1c7e8a6b715e547537522bb93']},{own:'x_s_hamawiyyah',g:'الفتيا الحموية',f:'pack-sh-hamawiyyah.json',ids:['1622b3fc5993ed6cfb05c04c2d2b8789']},{own:'x_s_minha1',g:'تحفة الملوك',f:'pack-sh-minha1.json',ids:['f2f279e69e46f87d4cfc695c4d0ab292']},{own:'x_s_minha2',g:'تحفة الملوك',f:'pack-sh-minha2.json',ids:['91d3a5f5053c20bc60ab2255bfe67693']},{own:'x_s_minha3',g:'تحفة الملوك',f:'pack-sh-minha3.json',ids:['a8f564f44c966433a513ab795c23991e']},{own:'x_s_minha4',g:'تحفة الملوك',f:'pack-sh-minha4.json',ids:['cdd83412640275a483d2e2095483f876']},{own:'x_s_tazheeb',g:'غاية الاختصار (مختصر أبي شجاع)',f:'pack-sh-tazheeb.json',ids:['b1b658837a77347583008f91d760226c']},{own:'x_s_tadmur',g:'التدمرية',f:'pack-sh-tadmur.json',ids:['94c068379a6c8eb94d41c10d4b8c6fff']},{own:'x_s_muqaddimah',g:'مقدمة في أصول التفسير',f:'pack-sh-muqaddimah.json',ids:['09cc5daa9c3019cd0a72e5642d57751a']},{own:'x_s_kashf',g:'كشف الشبهات',f:'pack-sh-kashf.json',ids:['3d566d7f883a83175ab638a9e56a67cb']},{own:'x_s_lumah',g:'لمعة الاعتقاد',f:'pack-sh-lumah.json',ids:['214869d556704c6c3f0faebe0ae7aee5']},{own:'rawda',g:'الجزرية',f:'pack-sh-rawda.json',ids:['73cb5aaf472f14f7ea5eb4f94d208c10']},{own:'idah',g:'الدرة المضية',f:'pack-sh-idah.json',ids:['955a1a370a1ba3e29be6639a0bb31525']},{own:'x_laali',g:'الجزرية',f:'pack-sh-jz-laali.json',ids:['7138a44b0a36e86549dbb9c01135c124']},{own:'wafi',g:'الشاطبية',f:'pack-sh-wafi.json',ids:['05182deea9b8994a036ee5c18011e203']},{own:'x_fathaziz2',g:'الأذكار والآداب',f:'pack-sh-fa2.json',ids:['16df98f797d114073abe8b1be4af8d9d']},{own:'x_fathaziz',g:'مختصر الأذكار والآداب',f:'pack-sh-fa.json',ids:['16df98f797d114073abe8b1be4af8d9d']},{own:'x_fathqawi',g:'الأربعون النووية',f:'pack-sh-fq.json',ids:['139102b82ae8fd468fa36d200987eee3']},{own:'x_08sharhalbayqooni',g:'منظومة البيقوني',f:'pack-sh-bq.json',ids:['93bad68ca074c436cb45a15ade3e16cc']},
+const SHPK=[{own:'x_s_nuzhaf',g:'نزهة النظر',f:'pack-sh-nuzhaf.json',ids:['e912716fb58c5e4bd1ccb9dd10c57127']},{own:'x_s_waraqat',g:'نظم الورقات',f:'pack-sh-waraqat.json',ids:['b4ecfb239109804b8844ce43d5aee9d6']},{own:'x_s_bukhari',g:'اعتقاد الإمام البخاري',f:'pack-sh-bukhari.json',ids:['46af2242a106ec5cca8c35c5566de537']},{own:'x_s_umar',g:'كتاب عمر بن الخطاب في القضاء',f:'pack-sh-umar.json',ids:['728b35c509fc377b294ab3f1fedc13c2']},{own:'x_s_khaz',g:'القصيدة الخزرجية في العروض',f:'pack-sh-khaz.json',ids:['76c5842614dcd7a48e9eac72923ba874']},{own:'x_s_wardi',g:'لامية ابن الوردي',f:'pack-sh-wardi.json',ids:['60720408865f4e772430a52bfdd1f9d1']},{own:'x_s_durra',g:'الدرة البهية',f:'pack-sh-durra.json',ids:['53739a3e098c62e5d4649edc87af6afd']},{own:'x_s_maqsura',g:'مقصورة ابن دريد',f:'pack-sh-maqsura.json',ids:['b14c4c368ad82ce96a71c5b01655c39c']},{own:'x_s_awn',g:'مئة المعاني والبيان',f:'pack-sh-awn.json',ids:['ced1445f5d402530f23ebfcc37a0c3dc']},{own:'x_s_rood',g:'زاد المستقنع',f:'pack-sh-rood.json',ids:['d2511ec87e2b880f00f23a664b5af01e']},{own:'x_s_bulugh01',g:'بلوغ المرام',f:'pack-sh-bulugh01.json',ids:['bfe4ad0f0e2639d14a680c60e4ae14e3']},{own:'x_s_bulugh02',g:'بلوغ المرام',f:'pack-sh-bulugh02.json',ids:['3e53c4051d2c9e4d15ade5698d00c80c']},{own:'x_s_bulugh03',g:'بلوغ المرام',f:'pack-sh-bulugh03.json',ids:['63ae2f012a6a3daf7e3870c2c2a35b39']},{own:'x_s_bulugh04',g:'بلوغ المرام',f:'pack-sh-bulugh04.json',ids:['995825b2066f9afc4e4f1c16f27c72a6']},{own:'x_s_bulugh05',g:'بلوغ المرام',f:'pack-sh-bulugh05.json',ids:['83f1e4e39ac962784512e020a90aa22a']},{own:'x_s_bulugh06',g:'بلوغ المرام',f:'pack-sh-bulugh06.json',ids:['ecc4f907df29595c8dcf14487f7fee20']},{own:'x_s_bulugh07',g:'بلوغ المرام',f:'pack-sh-bulugh07.json',ids:['d998af089dc9f3c6130e23cd6e405f5d']},{own:'x_s_bulugh08',g:'بلوغ المرام',f:'pack-sh-bulugh08.json',ids:['96ac6241937a41f298d0e218dc7989e0']},{own:'x_s_bulugh09',g:'بلوغ المرام',f:'pack-sh-bulugh09.json',ids:['b8c8eab835a7e6f5f107d390bb07169a']},{own:'x_s_bulugh10',g:'بلوغ المرام',f:'pack-sh-bulugh10.json',ids:['58ea1b824d3b7cf0d6be075f284e4b42']},{own:'x_s_nazima',g:'ناظمة الزهر',f:'pack-sh-nazima.json',ids:['4d76d6f9abec3bd8dc1e90d3e676243f']},{own:'x_s_nihayai',g:'ألفية العراقي في علوم الحديث',f:'pack-sh-nihayai.json',ids:['4057201719ed81e6920c8b4ae81c5d5e']},{own:'x_s_nihayas',g:'ألفية السيوطي في علم الأثر',f:'pack-sh-nihayas.json',ids:['4057201719ed81e6920c8b4ae81c5d5e']},{own:'x_s_aqil1',g:'ألفية ابن مالك',f:'pack-sh-aqil1.json',ids:['71fae36bc748f0d5ac845ecb9226e2e8']},{own:'x_s_aqil2',g:'ألفية ابن مالك',f:'pack-sh-aqil2.json',ids:['3203114be7aa771ed9a4f7ea04027a03']},{own:'x_s_aqil3',g:'ألفية ابن مالك',f:'pack-sh-aqil3.json',ids:['6c70d4a3e317bfe0d56713949102a5d3']},{own:'x_s_aqil4',g:'ألفية ابن مالك',f:'pack-sh-aqil4.json',ids:['9433cd06f161bb2854479b8c1df7c6bd']},{own:'x_s_haiyyah',g:'القصيدة الحائية في السنة',f:'pack-sh-haiyyah.json',ids:['e9a3400536d39bd782679e405c386595']},{own:'x_s_meiyyah',g:'الأرجوزة المئية في السيرة',f:'pack-sh-meiyyah.json',ids:['16aa6889d08698f770128cf58ef9e73d']},{own:'x_s_nuzha',g:'نخبة الفكر',f:'pack-sh-nuzha.json',ids:['a1800aec05337b7be610f98dc8a80ad8']},{own:'x_s_omdah',g:'العمدة في الأحكام',f:'pack-sh-omdah.json',ids:['7f44bcd1c7e8a6b715e547537522bb93']},{own:'x_s_hamawiyyah',g:'الفتيا الحموية',f:'pack-sh-hamawiyyah.json',ids:['1622b3fc5993ed6cfb05c04c2d2b8789']},{own:'x_s_minha1',g:'تحفة الملوك',f:'pack-sh-minha1.json',ids:['f2f279e69e46f87d4cfc695c4d0ab292']},{own:'x_s_minha2',g:'تحفة الملوك',f:'pack-sh-minha2.json',ids:['91d3a5f5053c20bc60ab2255bfe67693']},{own:'x_s_minha3',g:'تحفة الملوك',f:'pack-sh-minha3.json',ids:['a8f564f44c966433a513ab795c23991e']},{own:'x_s_minha4',g:'تحفة الملوك',f:'pack-sh-minha4.json',ids:['cdd83412640275a483d2e2095483f876']},{own:'x_s_tazheeb',g:'غاية الاختصار (مختصر أبي شجاع)',f:'pack-sh-tazheeb.json',ids:['b1b658837a77347583008f91d760226c']},{own:'x_s_tadmur',g:'التدمرية',f:'pack-sh-tadmur.json',ids:['94c068379a6c8eb94d41c10d4b8c6fff']},{own:'x_s_muqaddimah',g:'مقدمة في أصول التفسير',f:'pack-sh-muqaddimah.json',ids:['09cc5daa9c3019cd0a72e5642d57751a']},{own:'x_s_kashf',g:'كشف الشبهات',f:'pack-sh-kashf.json',ids:['3d566d7f883a83175ab638a9e56a67cb']},{own:'x_s_lumah',g:'لمعة الاعتقاد',f:'pack-sh-lumah.json',ids:['214869d556704c6c3f0faebe0ae7aee5']},{own:'rawda',g:'الجزرية',f:'pack-sh-rawda.json',ids:['73cb5aaf472f14f7ea5eb4f94d208c10']},{own:'idah',g:'الدرة المضية',f:'pack-sh-idah.json',ids:['955a1a370a1ba3e29be6639a0bb31525']},{own:'x_laali',g:'الجزرية',f:'pack-sh-jz-laali.json',ids:['7138a44b0a36e86549dbb9c01135c124']},{own:'wafi',g:'الشاطبية',f:'pack-sh-wafi.json',ids:['05182deea9b8994a036ee5c18011e203']},{own:'x_fathaziz2',g:'الأذكار والآداب',f:'pack-sh-fa2.json',ids:['16df98f797d114073abe8b1be4af8d9d']},{own:'x_fathaziz',g:'مختصر الأذكار والآداب',f:'pack-sh-fa.json',ids:['16df98f797d114073abe8b1be4af8d9d']},{own:'x_fathqawi',g:'الأربعون النووية',f:'pack-sh-fq.json',ids:['139102b82ae8fd468fa36d200987eee3']},{own:'x_08sharhalbayqooni',g:'منظومة البيقوني',f:'pack-sh-bq.json',ids:['93bad68ca074c436cb45a15ade3e16cc']},
   {own:'x_01sharhusoolatthalaath',g:'الأصول الثلاثة',f:'pack-sh-qs01.json',ids:['cc4e0e2245e0ddfe55b6079689ea915a']},{own:'x_02sharhalqawaidalarba',g:'القواعد الأربع',f:'pack-sh-qs02.json',ids:['b369525e12f3ee767b8d0eb0027a0118']},{own:'x_03sharhnawaaqidalislaam',g:'نواقض الإسلام',f:'pack-sh-qs03.json',ids:['a11ee30742139efa2fbf97abf379bc35']},{own:'x_04sharhalarbaeenannawawiyah',g:'الأربعون النووية',f:'pack-sh-qs04.json',ids:['57419f5e1109d518097f7ff27656f953']},{own:'x_05sharhthufatulatfaal',g:'تحفة الأطفال',f:'pack-sh-qs05.json',ids:['503a4f07e33ae23a81ff1455ebf821d7']},{own:'x_06sharhshurutassalaah',g:'شروط الصلاة وأركانها وواجباتها',f:'pack-sh-qs06.json',ids:['3b0a0adab5d7fb2ca728df2e23ae3eda']},{own:'x_07sharhkitaabattawheed',g:'كتاب التوحيد',f:'pack-sh-qs07.json',ids:['01d2bd6ed8d8ee790e1062b2668a4b1b']},{own:'x_09sharhalilbiri',g:'منظومة الإلبيري',f:'pack-sh-qs09.json',ids:['eed5cde9bd6540d553eb5e04a743f125']},{own:'x_10sharhalaajurrumiyyah',g:'الآجرومية',f:'pack-sh-qs10.json',ids:['23c871f986896f52f21efa4dc79dbf21']},{own:'x_11sharhalwaasitiyyah',g:'العقيدة الواسطية',f:'pack-sh-qs11.json',ids:['1d59a00b1ab6729d17dffbad3300e308']},{own:'x_12sharhalwaraqat',g:'الورقات',f:'pack-sh-qs12.json',ids:['0bd3ed0adc04e617ac4a641bbdb110ed']},{own:'x_13sharhunwanalhikm',g:'عنوان الحكم',f:'pack-sh-qs13.json',ids:['4140428728dfccf3c00e801633c50866']},{own:'x_14sharharrahbiyah',g:'الرحبية',f:'pack-sh-qs14.json',ids:['c237102cad0910395055d497bd39d0b0']},{own:'x_15sharhattahawiyah',g:'العقيدة الطحاوية',f:'pack-sh-qs15.json',ids:['01ffc80131a60e5cc55b167c8ec7ceae']}];
 const USH=new Map();
 const ushSet=(b,d)=>{const V=(d.vs||[d]).map(v=>{const M=new Map();for(const[a,i,x]of v.by)M.set((a||0)+'|'+i,x);return{r:v.r,n:v.n,M}});USH.set(b,{own:b,g:SHPK.find(x=>x.own===b)?.g,name:d.name,x:d.x,V})};
-const ushOf=(c,p)=>{const o=[];if(USH.size&&c&&p)for(const u of USH.values())if(u.g===c.group){const ok=v=>!v.n||v.n[c.sec||0]===c.parts.length,v=u.V.find(v=>v.r===c.reciter&&ok(v))||u.V.find(ok);if(!v)continue;const x=v.M.get((c.sec||0)+'|'+c.parts.indexOf(p))||v.M.get((c.sec||0)+'|-1');if(x)o.push({...x,name:u.name,own:u.own,x:u.x})}return o};
+const ushOf=(c,p)=>{const o=[];if(USH.size&&c&&p)for(const u of USH.values())if(u.g===c.group){const us=c.us||[c.sec||0,0,c.parts.length],ok=v=>!v.n||v.n[us[0]]===us[2],v=u.V.find(v=>v.r===c.reciter&&ok(v))||u.V.find(ok);if(!v)continue;const x=v.M.get(us[0]+'|'+(c.parts.indexOf(p)+us[1]))||v.M.get(us[0]+'|-1');if(x)o.push({...x,...(us[1]&&x.with?{with:x.with.map(n=>n-us[1]).filter(n=>n>0&&n<=c.parts.length)}:{}),name:u.name,own:u.own,x:u.x})}return o};
 const hasSh=(c,p)=>!!p.sh||c.kind==='quran'||ushOf(c,p).length>0;
 /* متون التجربة: مفتوحة دون ملفات، وصوتها من موقعه، وشرحها يُقرأ من موقعه إن سمح */
 const NETG=new Set(),/* الشروح التي يسمح موقعها بقراءتها من داخل التطبيق: رابط الملف، أو [اسمه، صفحته] في دار الإسلام فيُعرف مجلده عند أول طلب */
-BNET={x_s_haiyyah:'https://www.alukah.net/Books/Files/Book_17908/BookFile/dormandood.pdf',x_s_nazima:'https://www.alukah.net/Books/Files/Book_16196/BookFile/Za7ernazm3tsemple.pdf',x_s_nihayai:'https://www.alukah.net/Books/Files/Book_13584/BookFile/finalbook.pdf',x_s_nihayas:'https://www.alukah.net/Books/Files/Book_13584/BookFile/finalbook.pdf',x_s_muqaddimah:'https://files.quranpedia.net/attachments/documents/BOOK_17990_1.pdf',x_s_omdah:'https://d1.islamhouse.com/data/ar/ih_books/single5/ar_Explain_Omdat_Alahkam.pdf',x_s_rood:['ar_shar7_alrood_almorbe3.pdf','books/2826974'],x_s_bulugh01:['ar_01_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh02:['ar_02_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh03:['ar_03_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh04:['ar_04_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh05:['ar_05_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh06:['ar_06_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh07:['ar_07_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh08:['ar_08_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh09:['ar_09_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh10:['ar_10_Shrh_blough_almram.pdf','books/2828317'],x_s_aqil1:['ar_01_Shrh_Alfeyyat_Ibn_Malek_Ibn_Akil.pdf','books/2794595'],x_s_minha1:['ar_01_ElMasbouk.pdf','books/203877'],x_s_aqil2:['ar_02_Shrh_Alfeyyat_Ibn_Malek_Ibn_Akil.pdf','books/2794595'],x_s_minha2:['ar_02_ElMasbouk.pdf','books/203877'],x_s_aqil3:['ar_03_Shrh_Alfeyyat_Ibn_Malek_Ibn_Akil.pdf','books/2794595'],x_s_minha3:['ar_03_ElMasbouk.pdf','books/203877'],x_s_aqil4:['ar_04_Shrh_Alfeyyat_Ibn_Malek_Ibn_Akil.pdf','books/2794595'],x_s_minha4:['ar_04_ElMasbouk.pdf','books/203877'],x_s_meiyyah:['ar_syarh_urjuzah_alme3yah.pdf','books/344685'],x_s_nuzha:['ar-2832285-nuzhat-annathar-tahqiq-alqasim-pp.pdf','books/2832285'],x_s_tazheeb:['ar_altazheeb_adila-taqreeb.pdf','books/461164'],x_s_tadmur:['ar_tadmorih_Barrak.pdf','books/322216']},
+BNET={x_s_bukhari:'https://www.alukah.net/Books/Files/Book_2405/BookFile/Re-Bukhari%20belief.pdf',x_s_waraqat:'https://www.alukah.net/Books/Files/Book_5689/BookFile/fawteh.pdf',x_s_nuzhaf:'https://www.alukah.net/Books/Files/Book_13353/BookFile/nuzhat_alnazar_mae_jme.pdf',x_s_haiyyah:'https://www.alukah.net/Books/Files/Book_17908/BookFile/dormandood.pdf',x_s_nazima:'https://www.alukah.net/Books/Files/Book_16196/BookFile/Za7ernazm3tsemple.pdf',x_s_nihayai:'https://www.alukah.net/Books/Files/Book_13584/BookFile/finalbook.pdf',x_s_nihayas:'https://www.alukah.net/Books/Files/Book_13584/BookFile/finalbook.pdf',x_s_muqaddimah:'https://files.quranpedia.net/attachments/documents/BOOK_17990_1.pdf',x_s_omdah:'https://d1.islamhouse.com/data/ar/ih_books/single5/ar_Explain_Omdat_Alahkam.pdf',x_s_rood:['ar_shar7_alrood_almorbe3.pdf','books/2826974'],x_s_bulugh01:['ar_01_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh02:['ar_02_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh03:['ar_03_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh04:['ar_04_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh05:['ar_05_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh06:['ar_06_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh07:['ar_07_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh08:['ar_08_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh09:['ar_09_Shrh_blough_almram.pdf','books/2828317'],x_s_bulugh10:['ar_10_Shrh_blough_almram.pdf','books/2828317'],x_s_aqil1:['ar_01_Shrh_Alfeyyat_Ibn_Malek_Ibn_Akil.pdf','books/2794595'],x_s_minha1:['ar_01_ElMasbouk.pdf','books/203877'],x_s_aqil2:['ar_02_Shrh_Alfeyyat_Ibn_Malek_Ibn_Akil.pdf','books/2794595'],x_s_minha2:['ar_02_ElMasbouk.pdf','books/203877'],x_s_aqil3:['ar_03_Shrh_Alfeyyat_Ibn_Malek_Ibn_Akil.pdf','books/2794595'],x_s_minha3:['ar_03_ElMasbouk.pdf','books/203877'],x_s_aqil4:['ar_04_Shrh_Alfeyyat_Ibn_Malek_Ibn_Akil.pdf','books/2794595'],x_s_minha4:['ar_04_ElMasbouk.pdf','books/203877'],x_s_meiyyah:['ar_syarh_urjuzah_alme3yah.pdf','books/344685'],x_s_nuzha:['ar-2832285-nuzhat-annathar-tahqiq-alqasim-pp.pdf','books/2832285'],x_s_tazheeb:['ar_altazheeb_adila-taqreeb.pdf','books/461164'],x_s_tadmur:['ar_tadmorih_Barrak.pdf','books/322216']},
 IHD='https://d1.islamhouse.com/data/ar/ih_books/',IHS=['single','single5','chain','parts','single2','single3','single4','single6','single7','single8','single9','single10'],
 bnUrl=async own=>{const v=BNET[own];if(typeof v==='string')return v;const k='ihd:'+v[0].replace(/^ar_\d\d_/,''),ok=async u=>{try{return(await fetch(u,{method:'HEAD'})).ok}catch(e){return false}},sv=LS.get(k);if(sv)return sv+v[0];
   try{const r=await fetch('https://islamhouse.com/ar/'+v[1]+'/');if(r.ok){const m=(await r.text()).replace(/\\\//g,'/').match(new RegExp('(https?:)?//[^"\'<>\\s]+/'+v[0].replace(/[.]/g,'\\.')));if(m){const d=m[0].replace(/^(https?:)?\/\//,'https://').slice(0,-v[0].length);LS.set(k,d);return d+v[0]}}}catch(e){}
@@ -1495,12 +1499,15 @@ const netBook=own=>{if(BKN.has(own))return Promise.resolve(BKN.get(own));if(!BNE
 /* تسجيلات تُسمع من موقعها بعد إضافة كتاب المتن: u رابط التسجيل، وo موضع كل باب فيه، وt بداية نص الباب */
 let NTI={};const ntHas=l=>!!NTI[l?.p],/* التسجيل الموزع على ملفات: لكل باب ملفه */ntU=(N,i)=>N.f?N.u[N.f[i]]:N.u;
 /* التسجيلات التي في الجهاز تُربط بموضعها في ملف الموقع، فيختار المستخدم أيهما */
-function netTie(){for(const l of LOCKS){const N=NTI[l.p];if(!N)continue;for(const c of lib){if(!lp(c,l)||c.net&&!c.loc)continue;const i=c.sec==null?0:N.n.indexOf(c.sec);if(i<0||N.o[i]==null||Array.isArray(N.o[i]))continue;const p=c.parts[0];Object.assign(c,{net:ntU(N,i),nk:l.p,no:+(N.o[i]-((p.s0??p.s)-N.t[i])).toFixed(3),nat:l.at,ndl:N.d||0,nmb:N.mb,loc:1})}}}
-async function netAdd(L){const N=NTI[L.p];if(!N)return false;if(flHas(L))return true;try{const pk=await(await fetch(L.f)).json();let r=pk.r;
+const ihSet=N=>{const b=LS.get('ihd:a'+N.ih);if(b&&!N.ok){N.ok=1;N.u=N.u.map(x=>b+x)}return N.ok},ihP={},ihNeed=N=>N.ih&&!N.ok?ihP[N.ih]||=(async()=>{try{if(ihSet(N))return true;const r=await fetch('https://islamhouse.com/ar/audios/'+N.ih+'/');if(!r.ok)throw 0;const m=(await r.text()).replace(/\\\//g,'/').match(/(?:https?:)?\/\/[^"'<>\s\\]+\/(?=ar_\d\d_[^"'<>\s\\\/]+\.mp3)/i);if(!m)throw 0;LS.set('ihd:a'+N.ih,m[0].replace(/^(https?:)?\/\//,'https://'));return!!ihSet(N)}catch(e){return false}finally{delete ihP[N.ih]}})():Promise.resolve(true);
+function netTie(){for(const l of LOCKS){const N=NTI[l.p];if(!N||N.ih&&!ihSet(N))continue;for(const c of lib){if(!lp(c,l)||c.net&&!c.loc)continue;const i=c.sec==null?0:N.n.indexOf(c.sec);if(i<0||N.o[i]==null||Array.isArray(N.o[i]))continue;const p=c.parts[0];Object.assign(c,{net:ntU(N,i),nk:l.p,no:+(N.o[i]-((p.s0??p.s)-N.t[i])).toFixed(3),nat:l.at,ndl:N.d||0,nmb:N.mb,loc:1})}}}
+/* السورة تُسمع من موقعها: ملف واحد، وموضع كل صفحة فيه معروف */
+const qNetOk=L=>!!(L?.q&&L.ok&&L.ex&&recUrl(L).length),qLoc=L=>lib.some(c=>lp(c,L)&&(!c.net||c.loc)),qNP={},qNet=s=>{const L=mqLk(s,mqBy(s));if(!qNetOk(L))return Promise.resolve(false);return qNP[L.p]||=netAdd(L).finally(()=>delete qNP[L.p])};
+async function netAdd(L){let N=NTI[L.p];if(!N&&qNetOk(L))N={u:recUrl(L)[0],mb:Math.round(L.z/1e5)/10,d:1,q:1};if(!N)return false;if(flHas(L))return true;if(!await ihNeed(N))return false;try{const pk=await(await fetch(L.f)).json();let r=pk.r;if(N.q){let t=0;N.o=pk.el.map(n=>{const a=t/50;t+=n;return a})}
     if(!r){const b=db&&await kvGet('bk:'+FLOW[L.g].own);if(!b)return false;const{k,id}=await fileKey(b);if(!pk.files[id])return false;r=(await openPack(L.f,k,id)).r}
     const one=!r.sections,A=[];(r.sections||[r]).forEach((x,i)=>{if(N.o[i]==null)return;const pid=one?L.p:L.p+'#'+x.n,o=held.find(z=>z.preset===pid&&z.parts.length===x.parts.length),c=o||{id:uid(),ov:{},o:{...DEF,...KINDS[r.kind][2],...MY},added:Date.now()-(x.n||0)},P=x.parts.map((p,k)=>{const z={id:uid(),note:'',hard:false,heard:0,...o?.parts[k],s:p.s,e:p.e,text:p.text,sh:p.sh,w:p.w||[]};delete z.s0;delete z.e0;return z});
       Object.assign(c,{preset:pid,unit:r.unit||'بيت',title:x.title,kind:r.kind,shelf:r.shelf,source:r.source,sharh:r.sharh,sharhs:r.sharhs,group:r.group,reciter:r.reciter,parts:P,mine:1,off:false,file:null,lazy:false,env:null,dur:x.dur||P.at(-1).e,loc:0,net:ntU(N,i),nk:L.p,no:N.o[i],nat:L.at,ndl:N.d||0,nmb:N.mb,vs:{n:P.length,list:P.map(p=>p.text),fix:{}}});
-      if(!one)Object.assign(c,{sec:x.n,secWord:r.secWord,secPl:r.secPl,n0:x.n0,qz:x.qz});A.push(c)});
+      if(!one)Object.assign(c,{sec:x.n,secWord:r.secWord,secPl:r.secPl,n0:x.n0,qz:x.qz,us:x.us});A.push(c)});
     held=held.filter(c=>!A.includes(c));for(const c of A){lib.push(c);save(c)}return true}catch(e){console.warn(e);return false}}
 const netSharh=async n=>{for(const x of SHPK)if(x.g===n&&BNET[x.own]&&(!USH.has(x.own)||LS.get('shv:'+x.own)!=='2')&&!LS.get('own:'+x.own))try{const b=await netBook(x.own);if(b&&await addSharh(x.own,b)){LS.set('shv:'+x.own,'2');if(ses&&view==='play'&&ses.clip.group===n){shown=null;tick(au.currentTime)}else if(!ses&&view==='clip'&&clip?.group===n)stay(showClip)}}catch(e){}};
 async function netInit(){try{NTI=await(await fetch('pack-nt.json')).json();netTie()}catch(e){}let A;try{A=await(await fetch('pack-net.json')).json()}catch(e){lib.forEach(c=>{if(c.net)NETG.add(c.group)});return}
@@ -1509,7 +1516,7 @@ async function netInit(){try{NTI=await(await fetch('pack-nt.json')).json();netTi
     Object.assign(c,{net:a.net,nat:a.at,ndl:a.dl,nmb:a.mb,lazy:false});save(c)}}
 /* من أين يُسمع: من موقعه، أو من نسخة في الجهاز */
 function srcBox(c){if(!c?.net)return null;const G=view==='secs'?c.group:null;const on=ntUse(c),say=el('p',{class:'soft',role:'status'}),L=LOCKS.find(l=>lp(c,l)),put=v=>{LS.set(ntK(c),v);stay(()=>G?showSecs(rows().find(r=>r.group===G)):openClip(c))},own=btn(on?'تحميل':'تحميل ✓',async()=>{if(!on)return;if(await pcmHas(c))return put('dl');
-    if(!c.ndl)return flowStep(c.group,'aud',L);own.disabled=true;say.textContent='جارٍ التحميل...';try{const r=await fetch(c.net);if(!r.ok)throw 0;const b=await r.arrayBuffer();if(b.byteLength<1000)throw 0;if(c.nk){if(!await openOwn(new File([b],'a.mp3'),()=>{},L))throw 0;const q=lib.find(x=>lp(x,L)&&x.sec===c.sec)||lib.find(x=>lp(x,L));return stay(()=>G?showSecs(rows().find(r=>r.group===G)):openClip(q))}if(!await putZ(c,b))throw 0;save(c);put('dl')}catch(e){own.disabled=false;say.textContent='تعذّر التحميل. تأكد من اتصالك بالإنترنت وحاول مرة أخرى.'}},on?'':'on',{'aria-pressed':!on});
+    if(!c.ndl)return flowStep(c.group,'aud',L);own.disabled=true;say.textContent='جارٍ التحميل...';try{if(c.nk&&NTI[c.nk]?.f){await mfAll(L,say);const q=lib.find(x=>lp(x,L)&&x.sec===c.sec)||lib.find(x=>lp(x,L));return stay(()=>G?showSecs(rows().find(r=>r.group===G)):openClip(q))}const r=await fetch(c.net);if(!r.ok)throw 0;const b=await r.arrayBuffer();if(b.byteLength<1000)throw 0;if(c.nk){if(!await openOwn(new File([b],'a.mp3'),()=>{},L))throw 0;const q=lib.find(x=>lp(x,L)&&x.sec===c.sec)||lib.find(x=>lp(x,L));return stay(()=>G?showSecs(rows().find(r=>r.group===G)):openClip(q))}if(!await putZ(c,b))throw 0;save(c);put('dl')}catch(e){own.disabled=false;say.textContent='تعذّر التحميل. تأكد من اتصالك بالإنترنت وحاول مرة أخرى.'}},on?'':'on',{'aria-pressed':!on});
   if(on)pcmHas(c).then(h=>{if(!h)own.replaceChildren('تحميل',el('small',{},c.nmb+' ميجا'))});
   say.textContent=on?'يُسمع من '+c.nat+'، ولا يُحفظ في جهازك.':'يُسمع من نسختك، ويعمل دون إنترنت.';
   return el('div',{class:'nsrc'},el('div',{class:'knh'},el('b',{},'الاستماع/الحفظ'),kn('src')),el('div',{class:'nsr2'},btn(on?'بالإنترنت ✓':'بالإنترنت',()=>on||put('net'),on?'on':'',{'aria-pressed':on}),own),say)}
@@ -1540,13 +1547,13 @@ async function sameVoice(buf,say,want){const Ls=want?[want]:LOCKS.filter(l=>l.fp
   whyNot='مدة الملف '+fmt(cv.D)+(top?'، ووُجد منه '+top.ok+' من '+top.n+' ('+Math.round(top.best*100)+'%)':'');return null}
 async function openOwn(file,say,want,idOnly){whyNot='';const buf=await file.arrayBuffer(),{k,id}=await fileKey(buf);let L=LOCKS.find(l=>l.ids.includes(id)),vo=null;
   if(!L&&idOnly)return null;const X=!L&&LOCKS.find(l=>l.ex===id);if(X){const pk=await(await fetch(X.f)).json();let t=0;vo={L:X,r:pk.r,o:pk.el.map(n=>{const a=t/50;t+=n;return a})};L=X}if(!L){if(want&&!want.fp){whyNot='الملف يختلف عن النسخة المعدّة';return null}try{vo=await sameVoice(buf,say,want)}catch(e){whyNot='تعذّرت قراءة الملف: '+(e?.message||e);console.warn(e)}if(!vo)return null;L=vo.L}
-  const NC=lib.filter(c=>c.nk===L.p&&c.net&&(!L.many||!c.loc));if(NC.length&&!await pcmHas(NC[0])){held.push(...NC);lib=lib.filter(c=>!NC.includes(c));try{const r=await openOwn(file,say,want,idOnly);if(!r)throw 0;for(const c of lib)if(lp(c,L))c.loc=1;netTie();if(L.many){const h=new Set(lib.map(c=>c.preset)),B=NC.filter(c=>!h.has(c.preset));held=held.filter(c=>!B.includes(c));lib.push(...B);LS.set('nt:'+L.p,null)}else LS.set('nt:'+L.p,'dl');for(const c of lib)if(lp(c,L))save(c);return r}catch(e){for(const c of NC)if(!lib.includes(c)){held=held.filter(x=>x!==c);lib.push(c)}if(e)throw e;return null}}
+  const NC=lib.filter(c=>c.nk===L.p&&c.net&&(!L.many||!c.loc));if(NC.length&&!await pcmHas(NC[0])){const Q0=L.q?new Map(NC.map(c=>[c.preset,[c.no,c.parts[0].s]])):0;held.push(...NC);lib=lib.filter(c=>!NC.includes(c));try{const r=await openOwn(file,say,want,idOnly);if(!r)throw 0;for(const c of lib)if(lp(c,L)){c.loc=1;const m=Q0&&Q0.get(c.preset),p=c.parts[0];if(m)c.no=+(m[0]-((p.s0??p.s)-m[1])).toFixed(3)}netTie();if(L.many){const h=new Set(lib.map(c=>c.preset)),B=NC.filter(c=>!h.has(c.preset));held=held.filter(c=>!B.includes(c));lib.push(...B);LS.set('nt:'+L.p,null)}else LS.set('nt:'+L.p,'dl');for(const c of lib)if(lp(c,L))save(c);return r}catch(e){for(const c of NC)if(!lib.includes(c)){held=held.filter(x=>x!==c);lib.push(c)}if(e)throw e;return null}}
   const have=lib.find(c=>lp(c,L));if(have?.net&&!have.nk&&!await pcmHas(have)){if(!await putZ(have,buf))throw new Error('حفظ');delete mem[have.id];ZC.delete(have.id);LS.set(ntK(have),'dl');save(have);return{L,c:have,n:1}}if(have&&!L.many&&!(L.big&&lkHave(L)<L.n))return{L,c:have};
   const {r,off}=vo||await openPack(L.f,k,id),one=!r.sections,o=vo?one?vo.o[0]:vo.o:off[id],cut=one?null:mp3Cut(buf),made=[];
   /* النص والأوقات من عندنا، والصوت من ملف المستخدم. والتقدم القديم يرجع */
   const mk=(x,pid,by)=>{const sh=t=>+(t+(typeof by==='function'?by(t):by)).toFixed(3);let c=held.find(z=>z.preset===pid);const P=x.parts.map((p,i)=>{const q=c?.parts.length===x.parts.length?c.parts[i]:{id:uid(),note:'',hard:false,heard:0},z={...q,s:sh(p.s),e:sh(p.e),text:p.text,sh:p.sh,w:(p.w||[]).map(sh)};delete z.s0;delete z.e0;return z});
     if(c){delete mem[c.id];ZC.delete(c.id);FC.delete(c.id)}else c={id:uid(),ov:{},o:{...DEF,...KINDS[r.kind][2],...MY},added:Date.now()-(x.n||0)};
-    Object.assign(c,{preset:pid,unit:r.unit||'بيت',title:x.title,kind:r.kind,shelf:r.shelf,source:r.source,sharh:r.sharh,sharhs:r.sharhs,group:r.group,reciter:r.reciter,parts:P,mine:1,off:false,file:null,vs:{n:P.length,list:P.map(p=>p.text),fix:{}}});if(!one)Object.assign(c,{sec:x.n,secWord:r.secWord,secPl:r.secPl,n0:x.n0,qz:x.qz,env:null});return c};
+    Object.assign(c,{preset:pid,unit:r.unit||'بيت',title:x.title,kind:r.kind,shelf:r.shelf,source:r.source,sharh:r.sharh,sharhs:r.sharhs,group:r.group,reciter:r.reciter,parts:P,mine:1,off:false,file:null,vs:{n:P.length,list:P.map(p=>p.text),fix:{}}});if(!one)Object.assign(c,{sec:x.n,secWord:r.secWord,secPl:r.secPl,n0:x.n0,qz:x.qz,us:x.us,env:null});return c};
   const store=async(c,b)=>{if(!await putZ(c,b))throw new Error('حفظ');made.push(c)};
   if(one){const c=mk(r,L.p,o),d=await decodeBuf(buf.slice(0));await store(c,buf);Object.assign(c,{lazy:false,dur:d.n/R,env:d.env});snapCuts(c)}
   else for(let i=0;i<r.sections.length;i++){if(o[i]==null)continue;const x=r.sections[i],pid=L.p+'#'+x.n;if((L.many||L.big)&&lib.some(c=>c.preset===pid))continue;const g=Array.isArray(o[i])?o[i]:null,q=g?joinCut(cut,g):cut(o[i]-.25,o[i]+x.dur+.2),c=mk(x,pid,g?q.by:o[i]-q.t);c.dur=q.z.byteLength?x.dur+.45:x.dur;c.lazy=true;await store(c,q.z);if(!L.many)say?.('جارٍ تجهيز المتن... '+(i+1)+' من '+r.sections.length)}
@@ -1573,7 +1580,9 @@ function ownBtn(t,want){const say=el('p',{class:'soft',role:'status',hidden:true
     if(!ok.length)return tell(want?'ليس هذا الملف المطلوب. نزّل تسجيل '+want.by+' من الزر أعلاه، وأضفه كما هو دون تعديل.':'لم يتعرّف التطبيق إلى هذا الملف. يجب أن يكون التسجيل نفسه من موقعه، دون قص أو تحويل. '+(whyNot?'['+whyNot+']':''));
     if(want&&ok[0].L.g===want.g||ok.length===1&&(fs.length===1||!bad))openLk(ok[0]);else{showBooks();notice('فُتح: '+ok.map(x=>x.L.g).join('، ')+(bad?'. و'+numU(bad,{one:'ملف واحد',two:'ملفين',pl:'ملفات',acc:'ملف'})+' لم يُتعرَّف إليه.':''))}};
   const b=btn(t,()=>inp.click(),'main');return[b,inp,say]}
-function lkOne(L){const N=NTI[L.p];if(!N?.d||N.f)return null;const say=el('p',{class:'soft',role:'status'}),b=btn('حمّل التسجيل ('+N.mb+' ميجابايت)',async()=>{b.disabled=true;say.textContent='جارٍ التحميل...';try{const r=await fetch(N.u);if(!r.ok)throw 0;if(!await openOwn(new File([await r.arrayBuffer()],'a.mp3'),t=>say.textContent=t,L))throw 0;FLOW[L.g]?flowRe(L.g):flowGo(L.g)}catch(e){b.disabled=false;say.textContent='تعذّر التحميل. تأكد من اتصالك بالإنترنت، أو اتبع الخطوات اليدوية.'}},'main',{style:'width:100%'});return el('div',{},b,say)}
+async function mfAll(L,say){const N=NTI[L.p];if(!await ihNeed(N))throw 0;const Q=[...N.u.keys()].filter(i=>N.f.includes(i)&&!N.o.some((o,s)=>N.f[s]===i&&lib.some(c=>c.preset===L.p+'#'+N.n[s]&&(c.loc||!c.net)))),n=new Set(N.f.filter(x=>x!=null)).size;let k=n-Q.length;for(const i of Q){say.textContent='جارٍ تحميل الملف '+(++k)+' من '+n+'...';let ok=0;for(let t=0;t<3&&!ok;t++)try{const r=await fetch(N.u[i]);if(!r.ok)throw 0;const x=await openOwn(new File([await r.arrayBuffer()],'a.mp3'),null,L,true);ok=x?1:0;if(!x)break}catch(e){await new Promise(f=>setTimeout(f,900))}if(!ok)throw 0}}
+function lkMany(L){const N=NTI[L.p],say=el('p',{class:'soft',role:'status'}),b=btn('حمّل التسجيل ('+N.mb+' ميجابايت)',async()=>{b.disabled=true;say.textContent='جارٍ التحميل...';try{await mfAll(L,say);FLOW[L.g]?flowRe(L.g):flowGo(L.g)}catch(e){b.disabled=false;say.textContent='توقف التحميل. تأكد من اتصالك بالإنترنت، ثم اضغط الزر ليكمل من حيث وقف.'}},'main',{style:'width:100%'});return el('div',{},b,say)}
+function lkOne(L){const N=NTI[L.p];if(!N?.d)return null;if(N.f)return lkMany(L);const say=el('p',{class:'soft',role:'status'}),b=btn('حمّل التسجيل ('+N.mb+' ميجابايت)',async()=>{b.disabled=true;say.textContent='جارٍ التحميل...';try{const r=await fetch(N.u);if(!r.ok)throw 0;if(!await openOwn(new File([await r.arrayBuffer()],'a.mp3'),t=>say.textContent=t,L))throw 0;FLOW[L.g]?flowRe(L.g):flowGo(L.g)}catch(e){b.disabled=false;say.textContent='تعذّر التحميل. تأكد من اتصالك بالإنترنت، أو اتبع الخطوات اليدوية.'}},'main',{style:'width:100%'});return el('div',{},b,say)}
 function lockBox(L){const one=lkOne(L),man=[el('ol',{class:'steps'},...['اضغط «نزّل التسجيل» لتُفتح صفحة التنزيل، ثم اضغط الزر الكبير فيها '+dlPress()+' واختر '+dlHow()+'.','حين يصبح الزر أخضر اضغطه لتعود إلى هنا، ثم اضغط «أضف الملف»، وستجده في مجلد «التنزيلات» (Downloads). مرة واحدة فقط، ثم يبقى في جهازك.'].map(t=>el('li',{},t))),
   el('div',{class:'stack'},el('a',{href:L.src+dlR(),target:'_blank',rel:'opener',class:'main btnl'},'١. نزّل التسجيل'),...ownBtn('٢. أضف الملف',L))];return el('div',{class:'audb lkb'},el('b',{},'المتن جاهز، ويُفعَّل بنسختك من التسجيل'),el('p',{class:'soft'},numU(L.n,UNITS[L.u]||{one:L.u,two:L.u+'ين',pl:L.u,acc:L.u})+' بصوت '+L.by+': النص والتقسيم وتوهج الكلمات والمراجعة، تُفتح كلها فور إضافة التسجيل.'),...(one?[one,el('details',{class:'mno'},el('summary',{},'التحميل اليدوي'),...man)]:man))}
 const SOON_TOP=[];
@@ -1692,6 +1701,10 @@ BOOKS.push({t:'شرح مقصورة ابن دريد، طبعة 1355هـ',own:'x_s
 BOOKS.push({t:'اللآلئ الزهية في ضبط الدرة البهية، محمود مرسي',own:'x_s_durra',src:'https://www.alukah.net/library/0/153853',at:'شبكة الألوكة',mb:5.1,g:['الدرة البهية'],x:1,dl:'x_s_durra'});
 BOOKS.push({t:'نصيحة الإخوان، شرح لامية ابن الوردي للقناوي، طبعة 1880م',own:'x_s_wardi',src:'https://archive.org/details/AAlexandrina-114883',at:'archive.org',mb:14.1,g:['لامية ابن الوردي'],x:1,dl:'x_s_wardi'});
 BOOKS.push({t:'العيون الغامزة على خبايا الرامزة للدماميني، طبعة 1885م',own:'x_s_khaz',src:'https://archive.org/details/AAlexandrina-187870',at:'archive.org',mb:26.6,g:['القصيدة الخزرجية في العروض'],x:1,dl:'x_s_khaz'});
+BOOKS.push({t:'خطاب عمر بن الخطاب في القضاء، عبد الله آل خنين',own:'x_s_umar',src:'https://www.alukah.net/web/khunayn/11945/88075/',at:'شبكة الألوكة',mb:2.1,g:['كتاب عمر بن الخطاب في القضاء'],x:1,dl:'x_s_umar'});
+BOOKS.push({t:'اعتقاد البخاري مع حاشيته، محمد زياد التكلة',own:'x_s_bukhari',src:'https://www.alukah.net/library/0/41091/',at:'شبكة الألوكة',mb:1.6,g:['اعتقاد الإمام البخاري'],x:1,dl:'x_s_bukhari'});
+BOOKS.push({t:'فواتح البركات، شرح نظم الورقات',own:'x_s_waraqat',src:'https://www.alukah.net/Books/Files/Book_5689/BookFile/fawteh.pdf',at:'شبكة الألوكة',mb:1.0,g:['نظم الورقات'],x:1,dl:'x_s_waraqat'});
+BOOKS.push({t:'نزهة النظر بتعليقات عبد الله الرحيلي',own:'x_s_nuzhaf',src:'https://www.alukah.net/library/0/151154/',at:'شبكة الألوكة',mb:12.1,g:['نزهة النظر'],x:1,dl:'x_s_nuzhaf'});
 for(const[g,own,t,src,at,mb,dl]of[/*شروح الدفعة*/
 ['مئة المعاني والبيان','x_s_awn','عون البديع في شرح منظومة مائة المعاني والبيان والبديع، عبد الله العواضي','https://www.alukah.net/library/0/175859/','شبكة الألوكة',13.3],
 ['زاد المستقنع','x_s_rood','شرح الروض المربع، سامي الصقير','https://islamhouse.com/ar/books/2826974/','دار الإسلام',35.1],
@@ -1962,7 +1975,7 @@ const mxTog=()=>{const X=ses.mx;if(X.st!==2)return mxNext();if(mvA.paused)mvA.pl
 async function mxRead(){const me=ses,X=me.mx;mxA();const t=mxN,ok=()=>ses===me&&me.mx===X&&X.st===2&&t===mxN,miss=[];let cc=null;
   const put=async b=>{if(mvA._u)URL.revokeObjectURL(mvA._u);const u=mvA._u=URL.createObjectURL(b);mvA.src=u;mvA.load();for(let i=0;i<100;i++){if(mvA.duration>1)return true;await new Promise(k=>setTimeout(k,40));if(!ok()||mvA.error&&i>4)break}return false};
   try{for(const p of mxL(X)){const nm=muNm(p[0],p[1],p[2]);X.at=p.slice(0,3).join();mxShow();media();if(LS.get('mursay')!=='0')await mvSay('سورة '+MU.n[p[0]-1]+'، الآية '+p[1]);if(!ok())return;
-      for(let y=p[1];y<=(p[2]||p[1]);y++){const K=muClip(p[0],y);if(!K){miss.push(nm);break}if(cc!==K.c){const b=await mqBlob(K.c);if(!ok())return;if(!await put(b)&&(!ok()||!await put(await wavOf(await ensurePcm(K.c)))))throw new Error('load');cc=K.c}if(!ok())return;
+      for(let y=p[1];y<=(p[2]||p[1]);y++){if(!muClip(p[0],y)&&navigator.onLine)await qNet(MSH.find(m=>m.q===p[0]));const K=muClip(p[0],y);if(!K){miss.push(nm);break}if(cc!==K.c){const b=await mqBlob(K.c);if(!ok())return;if(!await put(b)&&(!ok()||!await put(await wavOf(await ensurePcm(K.c)))))throw new Error('load');cc=K.c}if(!ok())return;
         const P=K.c.parts[K.i];mvA.defaultPlaybackRate=mvA.playbackRate=wantRate||1;mvA.currentTime=P.s;await mvA.play();mxTick();
         await new Promise(k=>{const f=()=>{if(!ok()||mvA.ended||mvA.currentTime>=P.e-.03){clearInterval(z);mvA.removeEventListener('timeupdate',f);k()}},z=setInterval(f,40);mvA.addEventListener('timeupdate',f)});if(!ok())return;mvA.pause()}}
   }catch(e){console.warn('mx',e);if(ok())notice('تعذّر تشغيل الصوت. حاول مرة أخرى.')}
@@ -2031,7 +2044,7 @@ async function showMuRun(q){if(!muRdy())return showMut();mvStop();clip=null;view
       /* استماع المتشابهات: اسم السورة ورقم الآية، ثم تلاوتها */
       hear=async hb=>{unH();const t=ht,me=()=>alive()&&asking&&t===ht,L=[...new Map(muAskQ(q,v).flatMap(x=>x.L).map(p=>[p[0]+':'+p[1]+':'+(p[2]||p[1]),p])).values()],miss=[];hr=hz=true;hb&&(hb.textContent='أوقف الاستماع');
         try{for(const p of L){const nm=muNm(p[0],p[1],p[2]);if(!me())return;mvA.pause();mms(nm);if(LS.get('mursay')!=='0')await mvSay('سورة '+MU.n[p[0]-1]+'، الآية '+p[1]);if(!me())return;
-          for(let y=p[1];y<=(p[2]||p[1]);y++){const K=muClip(p[0],y);if(!K){miss.push(nm);break}if(cc!==K.c)await load(K.c);if(!me())return;setR();hp=K.c.parts[K.i];mvA.currentTime=hp.s;await mvA.play();mms(nm);
+          for(let y=p[1];y<=(p[2]||p[1]);y++){if(!muClip(p[0],y)&&navigator.onLine)await qNet(MSH.find(m=>m.q===p[0]));const K=muClip(p[0],y);if(!K){miss.push(nm);break}if(cc!==K.c)await load(K.c);if(!me())return;setR();hp=K.c.parts[K.i];mvA.currentTime=hp.s;await mvA.play();mms(nm);
             await new Promise(k=>{const z=setInterval(()=>{if(!me()||mvA.ended||mvA.currentTime>=hp.e-.03){clearInterval(z);k()}},40)});if(!me())return}}
         }catch(e){console.warn('hear',e)}finally{if(t===ht){hr=false;hp=null;if(alive()&&asking){mvA.pause();mms(1);mvHush();if(hb)hb.textContent='استمع إلى المتشابهات';if(miss.length)notice('تلاوة هذه المواضع ليست في جهازك: '+[...new Set(miss)].join('، ')+'. أضفها من صفحة سورتها.')}}}},
       nx=()=>{if(!P)return;const d=$('dlg');if(asking&&d.open){unH();d.close();if(!asking)return;asking=false;v++;LS.set(key,v<=nv?String(v):null);return loop()}
@@ -2084,19 +2097,39 @@ function showMushaf(){muCol();muLoad().catch(()=>{});clip=null;view='mushaf';fx(
     (b=>{b.disabled=true;return b})(it('c_qir','القراءات','قيد التطوير',()=>{},'qoff'))));mini()}
 function showSur(){clip=null;view='sur';fx(true);
   mount(el('section',{class:'mat'},el('div',{class:'hd hdw'},el('h1',{},'السور'),btn('القرآن الكريم',back(()=>showMushaf())),homeBtn()),btn([el('b',{},DL.run?'جارٍ التحميل: '+DL.done+' من '+DL.n:'حمّل القرآن كاملًا'),el('span',{class:'soft'},'التلاوة وتفسير السعدي المسموع')],()=>showQDl(),'mutb cl1'),srchBox({ph:'ابحث في الآيات والتفسير',g:1,in:c=>c.kind==='quran',items:MSH.map(s=>[s.t,()=>el('li',{},btn([el('b',{},s.t),el('span',{class:'soft'},ayN(QNV[s.q-1]))],()=>openMushaf(s),'go'))])}),qList()));mini()}
-function qList(){const last=MSH.find(m=>m.q===+LS.get('mqlast')),row=s=>el('li',{},btn([el('b',{},s.t),el('span',{class:'soft'},ayN(QNV[s.q-1])+(mqHas(s).length?' · ✓ التلاوة'+(TAFM.has('s'+s.q)?' والتفسير':''):''))],()=>openMushaf(s),'go'));
+function qList(){const last=MSH.find(m=>m.q===+LS.get('mqlast')),row=s=>el('li',{},btn([el('b',{},s.t),el('span',{class:'soft'},ayN(QNV[s.q-1])+(lib.some(c=>c.group===s.t&&(!c.net||c.loc))?' · ✓ التلاوة'+(TAFM.has('s'+s.q)?' والتفسير':''):''))],()=>openMushaf(s),'go'));
   return el('div',{},last?el('ul',{class:'list'},el('li',{class:'li3'},btn([el('b',{},'تابع: '+last.t),el('span',{class:'soft'},'آخر ما فتحت')],()=>openMushaf(last,+LS.get('mqlp')||0),'go cl3'))):null,el('ul',{class:'list'},MSH.map(row)))}
 
 /* الصوت مع الصفحة: الكلمة تتظلل على صورة المصحف نفسها. مكان كل كلمة محسوب مسبقًا في mushaf/words.json */
-const mqA=new Audio();let mqW=null,mqS=null,mqRaf=0;mqA.preload='auto';
+let mqW=null,mqS=null,mqRaf=0;
+/* مشغل المصحف: ملف الصفحة من الجهاز، أو نافذة على ملف السورة في موقعه */
+const mqA=(()=>{const a=new Audio(),m={_u:null,w:null,e:false,sk:false};a.preload='auto';let iv=0;
+  const end=()=>{const w=m.w;if(!w||m.e||m.sk)return;if(a.ended||a.currentTime>=w.b-.03){m.e=true;m.onended?.();if(m.e&&m.w===w)a.pause()}},stop=()=>{clearInterval(iv);iv=0};
+  for(const k of['currentSrc','error','paused'])Object.defineProperty(m,k,{get:()=>a[k]});
+  for(const k of['playbackRate','defaultPlaybackRate','onloadedmetadata','onerror'])Object.defineProperty(m,k,{get:()=>a[k],set:v=>{a[k]=v}});
+  Object.defineProperties(m,{src:{get:()=>a.src,set:v=>{m.w=null;m.e=m.sk=false;a.muted=false;a.src=v}},duration:{get:()=>m.w?m.w.b-m.w.a:a.duration},
+    currentTime:{get:()=>m.w?Math.max(0,a.currentTime-m.w.a):a.currentTime,set:t=>{m.e=false;if(!m.w){a.currentTime=t;return}const x=m.w.a+t;if(t<.25&&!a.paused&&!a.muted&&Math.abs(a.currentTime-x)<.3)return;m.sk=true;a.muted=true;a.currentTime=x}}});
+  a.onplay=()=>{if(!iv)iv=setInterval(end,40);m.onplay?.()};a.onpause=()=>{stop();m.onpause?.()};a.ontimeupdate=()=>{end();m.ontimeupdate?.()};a.onended=()=>m.w?end():m.onended?.();
+  a.addEventListener('seeked',()=>{if(m.w){m.sk=false;a.muted=false}});
+  a.addEventListener('error',()=>{if(!m.w||!mqS)return;m._u=null;if(mqS.c&&!mqS.load){mqS.c=null;mqS.p=0;notice('انقطع الصوت. تأكد من اتصالك بالإنترنت وحاول مرة أخرى.')}});
+  return Object.assign(m,{play:()=>a.play(),pause:()=>a.pause(),drop(){if(!m.w)return;m.w=null;a.pause();a.removeAttribute('src');a.load()},
+    /* يعيد null إن سبقه طلب آخر */
+    net(c){const o=noAt(c,0),w={a:o,b:o+c.dur};m.w=w;m.e=false;m._u=c.net;if(a.getAttribute('src')===c.net&&!a.error&&a.readyState>=1)return Promise.resolve(true);
+      m.sk=true;a.muted=true;a.src=c.net;a.play().catch(()=>{});return new Promise(k=>{const t0=Date.now(),t=setInterval(()=>{const r=m.w!==w?null:a.readyState>=1?true:a.error||Date.now()-t0>25e3?false:0;if(r!==0){clearInterval(t);k(r)}},50)})}})})();
 const SIL='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
-function mqStop(){cancelAnimationFrame(mqRaf);if(mqS){mqS=null;mqA.pause();if(mqA._u){URL.revokeObjectURL(mqA._u);mqA._u=null}}}
+function mqStop(){cancelAnimationFrame(mqRaf);if(mqS){mqS=null;mqA.pause();if(mqA._u){URL.revokeObjectURL(mqA._u);mqA._u=null}mqA.drop()}}
 /* لو الجهاز ما قرأ الملف المضغوط نعطيه الصوت مفكوك */
 const wavOf=async p=>{const n=p.size,b=new ArrayBuffer(44),v=new DataView(b),t=(o,x)=>[...x].forEach((k,i)=>v.setUint8(o+i,k.charCodeAt(0)));t(0,'RIFF');v.setUint32(4,36+n,true);t(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,R,true);v.setUint32(28,R*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);t(36,'data');v.setUint32(40,n,true);return new Blob([b,p],{type:'audio/wav'})};
 const QRD=[HUM,BDR,'محمود خليل الحصري'],mqHas=s=>[...new Set(lib.filter(c=>c.group===s.t).map(c=>c.reciter))],mqRd=s=>[...new Set([...QRD.filter(r=>mqLk(s,r)),...mqHas(s)])],mqLk=(s,r)=>LOCKS.find(l=>l.q===s.q&&l.by===r);
 const mqBy=s=>{const H=mqHas(s),k=LS.get('mqr:'+s.q);return H.includes(k)||mqLk(s,k)?k:H[0]||QRD.find(r=>mqLk(s,r)?.ok)||QRD.find(r=>mqLk(s,r))||HUM},mqClip=(s,p)=>{const r=mqBy(s);return lib.find(c=>c.group===s.t&&c.sec===p&&c.reciter===r)};
-async function zStore(c){if(await pcmHas(c))return;const b=await(await fetch(c.file)).arrayBuffer();if(b.byteLength<1000)throw 0;await putZ(c,b);save(c)}
-async function mqBlob(c){await zStore(c);let v=db&&await tx('pcm','readonly',t=>t.objectStore('pcm').get(c.id));if(v&&v.z)return new Blob([v.z],{type:'audio/mpeg'});return new Blob([await(await fetch(c.file)).arrayBuffer()],{type:'audio/mpeg'})}
+async function zStore(c){if(ntUse(c)||await pcmHas(c))return;const b=await(await fetch(c.file)).arrayBuffer();if(b.byteLength<1000)throw 0;await putZ(c,b);save(c)}
+/* صفحة واحدة من ملف السورة في موقعه، دون بقية الملف */
+const NPC=new Map();async function netPart(c){if(NPC.has(c.id))return NPC.get(c.id);const o=noAt(c,0),u=c.net;let b=null;
+  try{const G=async(x,y)=>{const r=await fetch(u,{headers:{Range:'bytes='+x+'-'+y}});if(r.status!==206){r.body?.cancel().catch(()=>{});throw 0}return r.arrayBuffer()},h=new Uint8Array(await G(0,9)),z=h[0]===73&&h[1]===68&&h[2]===51?10+((h[6]&127)<<21|(h[7]&127)<<14|(h[8]&127)<<7|h[9]&127):0,f=new Uint8Array(await G(z,z+3));
+    if(f[0]!==255||(f[1]>>3&3)!==3)throw 0;const r=[0,32,40,48,56,64,80,96,112,128,160,192,224,256,320][f[2]>>4]*125;if(!r)throw 0;b=mp3Cut(await G(z+Math.floor(o*r),z+Math.ceil((o+c.dur+.3)*r)))(0,1e6).z}
+  catch(e){if(c.nmb>12)throw e;const r=await fetch(u);if(!r.ok)throw 0;b=mp3Cut(await r.arrayBuffer())(o,o+c.dur+.2).z}
+  b=new Blob([b],{type:'audio/mpeg'});while(NPC.size>3)NPC.delete(NPC.keys().next().value);NPC.set(c.id,b);return b}
+async function mqBlob(c){if(ntUse(c))return netPart(c);await zStore(c);let v=db&&await tx('pcm','readonly',t=>t.objectStore('pcm').get(c.id));if(v&&v.z)return new Blob([v.z],{type:'audio/mpeg'});return new Blob([await(await fetch(c.file)).arrayBuffer()],{type:'audio/mpeg'})}
 /* تحميل السورة كاملة: الصوت والصفحات ومكان الكلمات، عشان تشتغل بدون نت */
 function surBox(s){const box=el('div',{class:'audb'}),L=lib.filter(c=>c.group===s.t&&c.reciter===mqBy(s));if(!L.length)return null;const imgs=[...Array(s.b-s.a+1)].map((_,i)=>'mushaf/p'+(s.a+i)+'.webp');
   const saved=async()=>{try{let k=0;for(const f of imgs)if(await caches.match(f))k++;return k===imgs.length}catch(e){return false}};
@@ -2109,11 +2142,11 @@ function surBox(s){const box=el('div',{class:'audb'}),L=lib.filter(c=>c.group===
     box.replaceChildren(...[el('b',{},'هل تريد تحميل السورة كاملة للاستماع إليها بدون إنترنت؟'),n?el('p',{class:'soft'},'تم تحميل '+n+' من '+numU(L.length,UNITS['صفحة'])):null,el('div',{class:'audk'},get,goR)].filter(Boolean))};
   draw();return box}
 /* تلاوة السورة: ينزّلها المستخدم من موقعها ثم يضيفها، ونصها وتوقيتها من عندنا */
-function quranGet(s,done){const A=LOCKS.filter(l=>l.q===s.q&&l.by===mqBy(s)&&!lib.some(c=>lp(c,l)));return A.length?el('div',{},...A.map(L=>quranOne(L,()=>{LS.set('mqr:'+s.q,L.by);done()}))):null}
+function quranGet(s,done){const A=LOCKS.filter(l=>l.q===s.q&&l.by===mqBy(s)&&!qLoc(l));return A.length?el('div',{},...A.map(L=>quranOne(L,()=>{LS.set('mqr:'+s.q,L.by);done()}))):null}
 function quranOne(L,done){let went=false;const say=el('p',{class:'soft flsay',role:'status'},L.ok?'':'إضافة الملف قيد التطوير، وتُتاح بعد التأكد من عملها.'),inp=el('input',{type:'file',accept:'audio/*,.mp3',multiple:true,hidden:true,class:'qfile'}),a=el('a',{href:L.src+dlR()+'&k=flow',target:'_blank',rel:'opener',class:'btnl flb'}),b=btn('',()=>inp.click(),'flb');b.disabled=!L.ok;
   const paint=()=>{a.replaceChildren(el('span',{class:'num'},went?'✓':'1'),el('span',{},went?'فُتحت صفحة التنزيل':'حمّل التلاوة',el('small',{},'اسم الملف '+sameNm(L.q)+'، وحجمه '+mbd(L.z))),el('span',{class:'fli dwn'},svg('dwn')));b.replaceChildren(el('span',{class:'num'},'2'),el('span',{},'أضف الملف',el('small',{},'اختر الملف الذي حجمه '+mbd(L.z)+' من «التنزيلات»')),el('span',{class:'fli upl'},svg('upl')));a.classList.toggle('now',!went);a.classList.toggle('dn1',went);b.classList.toggle('now',went&&!!L.ok)};paint();
   a.addEventListener('click',()=>setTimeout(()=>{went=true;paint()},600));
-  inp.onchange=async()=>{const fs=[...inp.files];inp.value='';if(!fs.length)return;if(fs.every(f=>/\.html?$/i.test(f.name)||/html/.test(f.type))){say.textContent='هذه صفحة موقع وليست التلاوة. ارجع إلى صفحة التنزيل، واضغط زرها ضغطة مطوّلة حتى تظهر القائمة.';return}b.disabled=true;try{const R=await addSura(fs,t=>say.textContent=t,L);if(lib.some(c=>lp(c,L)))return done();say.textContent=suraSay(R,L.q,L.z,recNm(L))}catch(e){console.warn(e);say.textContent='تعذّرت إضافة الملف. تأكد من المساحة والاتصال بالإنترنت وحاول مرة أخرى.'}b.disabled=false};
+  inp.onchange=async()=>{const fs=[...inp.files];inp.value='';if(!fs.length)return;if(fs.every(f=>/\.html?$/i.test(f.name)||/html/.test(f.type))){say.textContent='هذه صفحة موقع وليست التلاوة. ارجع إلى صفحة التنزيل، واضغط زرها ضغطة مطوّلة حتى تظهر القائمة.';return}b.disabled=true;try{const R=await addSura(fs,t=>say.textContent=t,L);if(qLoc(L))return done();say.textContent=suraSay(R,L.q,L.z,recNm(L))}catch(e){console.warn(e);say.textContent='تعذّرت إضافة الملف. تأكد من المساحة والاتصال بالإنترنت وحاول مرة أخرى.'}b.disabled=false};
   return el('div',{class:'audb'},el('b',{class:'lkq'},svg('lock2'),' التلاوة بصوت '+L.by),el('p',{class:'soft'},'تنزّل ملف السورة مرة واحدة ويبقى في جهازك، ثم تعمل معه متابعة الكلمات والحفظ والمراجعة.'),el('div',{class:'flst'},a,b),say,inp)}
 /* ---------- تنزيل التلاوة والتفسير من موقعيهما إلى جهاز المستخدم مباشرة، بضغطة واحدة ---------- */
 const QNV=[7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,110,98,135,112,78,118,64,77,227,93,88,69,60,34,30,73,54,45,83,182,88,75,85,54,53,89,59,37,35,38,29,18,45,60,49,62,55,78,96,29,22,24,13,14,11,11,18,12,12,30,52,52,44,28,28,20,56,40,31,50,40,46,42,29,19,36,25,22,17,19,26,30,20,15,21,11,8,8,19,5,8,8,11,11,8,3,9,5,4,7,3,6,3,5,4,5,6];
@@ -2122,7 +2155,7 @@ const SDB=['chain/ar_Tafceer_Saadi_Al-Ahmad','chain/Tafceer_Saadi_Al-Ahmad','ar_
 const recUrl=L=>L.by===HUM?['https://server16.mp3quran.net/a_binhameed/Rewayat-Hafs-A-n-Assem/'+q3(L.q)+'.mp3']:L.by===BDR?['https://server10.mp3quran.net/bader/Rewayat-Hafs-A-n-Assem/'+q3(L.q)+'.mp3']:[];
 const sdUrl=q=>{const k=LS.get('sdb')==null?1:+LS.get('sdb')||0;return[SDB[k],...SDB.filter((_,i)=>i!==k)].map(d=>'https://d1.islamhouse.com/data/ar/ih_sounds/'+d+'/ar_'+q3(q)+'_Tafceer_Saadi_Al-Ahmad.mp3')};
 /* ما ينقص السورة: التلاوة بقارئها المختار، وتفسير السعدي المسموع */
-const qNeed=s=>{const L=mqLk(s,mqBy(s)),N='s'+s.q,a=[];if(L?.ok&&recUrl(L).length&&!lib.some(c=>lp(c,L)))a.push({k:'r',s,L,z:L.z});if(TAFZ[N]&&(!TAFM.has(N)||tafOld(N)))a.push({k:'t',s,N,z:TAFZ[N]});return a};
+const qNeed=s=>{const L=mqLk(s,mqBy(s)),N='s'+s.q,a=[];if(L?.ok&&recUrl(L).length&&!qLoc(L))a.push({k:'r',s,L,z:L.z});if(TAFZ[N]&&(!TAFM.has(N)||tafOld(N)))a.push({k:'t',s,N,z:TAFZ[N]});return a};
 const gb=z=>z>=1e9?(z/1e9).toFixed(1)+' جيجابايت':z<1e6?'أقل من ميجابايت':mbd(z);
 const DL={q:[],cur:null,got:0,n:0,done:0,bad:[],on:new Set(),run:false,ac:null,msg:''},dlTell=()=>{for(const f of[...DL.on])f()};
 const dlHas=s=>DL.run&&(DL.cur?.s===s||DL.q.some(x=>x.s===s));
@@ -2147,14 +2180,14 @@ const dlWhy=()=>DL.full?'لا تكفي المساحة في جهازك. أفرغ 
 const dlPct=()=>DL.cur?Math.min(100,Math.floor(DL.got/DL.cur.z*100)):0;
 const dlBar=()=>{const i=el('i',{}),b=el('div',{class:'qbar',role:'progressbar','aria-label':'تقدّم التحميل','aria-valuemin':0,'aria-valuemax':100},i);b.up=p=>{i.style.width=p+'%';b.setAttribute('aria-valuenow',Math.round(p))};return b};
 /* خانة «حمّل السورة»: التلاوة والتفسير معًا في مكان واحد. وتختفي متى اكتملا */
-function qGet(s,done){const box=el('div',{class:'audb qdl'}),N='s'+s.q,L=mqLk(s,mqBy(s)),off=new Set();let need=qNeed(s);if(!need.length&&(!L||lib.some(c=>lp(c,L))))return null;
+function qGet(s,done){const box=el('div',{class:'audb qdl'}),N='s'+s.q,L=mqLk(s,mqBy(s)),off=new Set();let need=qNeed(s);if(!need.length&&(!L||qLoc(L)))return null;
   const manual=()=>{const m=[quranGet(s,done),need.some(x=>x.k==='t')&&TAFL[N]?tafGet(N,done):null].filter(Boolean);return el('details',{class:'qman'},el('summary',{},'التحميل اليدوي'),el('p',{class:'soft'},'إن تعذّر التحميل بضغطة واحدة فنزّل الملف من موقعه، ثم أضفه هنا.'),...m)};
   if(!need.length){box.append(el('b',{},'حمّل التلاوة'),quranGet(s,done)||'');return box}
   const bar=dlBar(),say=el('p',{class:'soft',role:'status'}),go=btn('',()=>{if(dlHas(s)){dlStop();return}const w=need.filter(x=>!off.has(x.k));if(w.length)dlStart(w)},'main',{style:'width:100%'}),
     rows=need.map(x=>{const c=el('input',{type:'checkbox',id:'dl'+x.k,checked:true});c.onchange=()=>{c.checked?off.delete(x.k):off.add(x.k);up()};x.c=c;return el('label',{class:'qrow',for:'dl'+x.k},c,el('span',{},el('b',{},x.k==='r'?'التلاوة':'تفسير السعدي المسموع'),el('small',{},(x.k==='r'?x.L.by:tafOld(x.N)?'نسخة مصححة':'مع كل آية')+'، '+gb(x.z))))});
   let was=dlHas(s);const up=()=>{if(!box.isConnected&&box._in){DL.on.delete(up);return}const on=dlHas(s),w=need.filter(x=>!off.has(x.k));for(const x of need)x.c.disabled=on;bar.hidden=!on;go.disabled=!on&&!w.length;
     if(on){const mine=DL.cur?.s===s;bar.up(mine?dlPct():0);say.textContent=mine?DL.msg||'جارٍ تحميل '+dlNm(DL.cur)+'... '+dlPct()+'%':'في الانتظار...';go.textContent='أوقف التحميل'}else{go.textContent='حمّل السورة ('+gb(w.reduce((a,x)=>a+x.z,0))+')';say.textContent=was?dlWhy():'';if(was){was=false;if(qNeed(s).length<need.length){DL.on.delete(up);done();return}}}was=on};
-  box.append(el('b',{},L&&!lib.some(c=>lp(c,L))?'حمّل السورة لتبدأ الحفظ والاستماع':'أكمل تحميل السورة'),...rows,go,bar,say,legal('التلاوة من surahquran.com، والتفسير من دار الإسلام (islamhouse.com)'),manual());DL.on.add(up);up();requestAnimationFrame(()=>box._in=true);return box}
+  box.append(el('b',{},!L||qLoc(L)?'أكمل تحميل السورة':flHas(L)?'حمّل السورة لتسمعها دون إنترنت':'حمّل السورة لتبدأ الحفظ والاستماع'),L&&flHas(L)&&!qLoc(L)?el('p',{class:'soft'},'التلاوة تُسمع الآن بالإنترنت، ولا تُحفظ في جهازك.'):'',...rows,go,bar,say,legal('التلاوة من surahquran.com، والتفسير من دار الإسلام (islamhouse.com)'),manual());DL.on.add(up);up();requestAnimationFrame(()=>box._in=true);return box}
 /* تحميل القرآن كاملًا */
 function showQDl(){clip=null;view='qdl';fx(true);const all=()=>MSH.flatMap(qNeed).sort((a,b)=>a.z-b.z),on=LS.get('dlk')||'rt',ck={};let K=new Set(on);
   const bar=dlBar(),say=el('p',{class:'soft',role:'status'}),go=btn('',()=>{if(DL.run)return dlStop();dlStart(all().filter(x=>K.has(x.k)))},'main',{style:'width:100%'}),row=(k,t,x)=>{const c=el('input',{type:'checkbox',id:'qa'+k,checked:K.has(k)}),m=el('small',{});c.onchange=()=>{c.checked?K.add(k):K.delete(k);LS.set('dlk',[...K].join('')||'-');up()};ck[k]={c,m};return el('label',{class:'qrow',for:'qa'+k},c,el('span',{},el('b',{},t),el('small',{},x),m))};
@@ -2194,7 +2227,7 @@ function startCard(cs,O){const L=cs.flatMap(c=>c.parts.map((_,i)=>({c,i}))),n=L.
       btn('إعدادات أكثر',()=>{keep();const x=L[a].c;clip=x;Object.assign(x.o,{speed:qSpd(),rep:rp()});showSetup(a,b,cs,false,key)},'qmo'))};
   box.draw=draw;draw();return box}
 /* خانة القارئ: كل القرّاء المتاحين للسورة، المضاف منهم والذي لم يُضف بعد */
-function mqPick(s,done){const H=mqHas(s),S=el('select',{onchange:()=>{LS.set('mqr:'+s.q,S.value);done()}},mqRd(s).map(r=>{const l=mqLk(s,r),h=H.includes(r);return el('option',{value:r,...(h||l?{}:{disabled:true})},(h?'✓ ':'')+r+(h||l?.ok?'':l?' (قيد التطوير)':' (قريبًا)'))}));S.value=mqBy(s);const F=field('mqrs','القارئ',S);
+function mqPick(s,done){const H=mqHas(s),S=el('select',{onchange:()=>{LS.set('mqr:'+s.q,S.value);done()}},mqRd(s).map(r=>{const l=mqLk(s,r),h=H.includes(r);return el('option',{value:r,...(h||l?{}:{disabled:true})},(h&&(!l||qLoc(l))?'✓ ':'')+r+(h||l?.ok?'':l?' (قيد التطوير)':' (قريبًا)'))}));S.value=mqBy(s);const F=field('mqrs','القارئ',S);
   return el('div',{class:'mqrd'},F)}
 const mqNK=(s,v)=>'munote:'+s.q+':'+v,mqNP=(s,v)=>{for(const c of lib)if(c.kind==='quran'&&c.group===s.t&&c.reciter===mqBy(s)){const p=c.parts[v-1-(c.n0||0)];if(p&&p.note)return p.note}return''};
 function mqNote(s,v,ed,done){const d=$('dlg'),t=LS.get(mqNK(s,v))||'',pn1=mqNP(s,v),none=!t&&!pn1;d.onclose=()=>{d.onclose=null;done()};
@@ -2303,11 +2336,12 @@ function openQ(p){mqStop();muCol();clip=null;view='mfull';fx(true);const PN=MSH.
   inp.oninput=()=>{const v=nz(inp.value);[...grid.children].forEach((b,i)=>b.hidden=!!v&&!nz(MSH[i].t.slice(5)).includes(v)&&String(i+1)!==v)};
   const shut=x=>{ix.hidden=x;ixB.setAttribute('aria-expanded',!x);if(!x){inp.value='';inp.oninput();const o=grid.querySelector('.on');if(o)grid.scrollTop=o.offsetTop-grid.offsetTop-60}},ixB=btn([ixT,el('span',{class:'chev','aria-hidden':'true'},'▾')],()=>shut(!ix.hidden),'shtog qixt',{'aria-expanded':false});
   const muB=btn('عرض المتشابهات',()=>{if(!muRdy())return showMut();LS.set('mumode',muOn()?'0':'1');mark();for(let k=cur-3;k<=cur+3;k++)if(lay2(k))paintMu(k)},'mubt'),lay2=k=>k>0&&k<=PN&&lay(k),mark=()=>{const o=muOn()&&muRdy();muB.classList.toggle('on',o);muB.setAttribute('aria-pressed',String(o))};
-  const pp=btn('شغّل',()=>{if(me.load)return;if(me.p&&!mqA.paused)return mqA.pause();if(me.p===cur&&me.c&&mqA.currentTime<mqA.duration-.2)return mqA.play();const s=at0(cur).find(s=>mqClip(s,cur));if(!s)return notice('التلاوة لم تُضف بعد. أضفها من صفحة السورة.');play(s,cur,0,true)},'main'),lab=()=>{pp.textContent=me.load?'جارٍ تجهيز الصوت...':me.p&&!mqA.paused?'أوقف':'شغّل'};
+  const pp=btn('شغّل',()=>{if(me.load)return;if(me.p&&!mqA.paused)return mqA.pause();if(me.p===cur&&me.c&&mqA.currentTime<mqA.duration-.2)return mqA.play();const s=at0(cur).find(s=>mqClip(s,cur));if(!s)return addPlay(at0(cur)[0],cur,0,true);play(s,cur,0,true)},'main'),lab=()=>{pp.textContent=me.load?'جارٍ تجهيز الصوت...':me.p&&!mqA.paused?'أوقف':'شغّل'};
   const tip=el('p',{class:'soft mqn',hidden:true},'الآيات الملوّنة لها متشابهات، اضغطها مطوّلًا لتراها');
   const paint=async()=>{const s=MSH[me.q-1];strip.querySelectorAll('.mqh').forEach(b=>b.replaceChildren());if(!s||!me.p)return;const A=wq(await fW(me.q),me.q,me.p)[me.i],b=on()&&lay2(me.p);if(!b||!A)return;b.querySelector('.mqh').replaceChildren(...A.map(x=>el('i',{class:'ay',style:rc(x)})),...(me.j>=0&&A[me.j]?[el('i',{class:'wo',style:rc(A[me.j])})]:[]))};
   const loop=()=>{cancelAnimationFrame(mqRaf);if(!on())return;const c=me.c;if(c&&!me.load){const t=mqA.currentTime,P=c.parts;let i=P.findIndex(p=>t<p.e);if(i<0)i=P.length-1;const j=t<P[i].s-.05?-1:P[i].w.reduce((k,w,q)=>w<=t+.03?q:k,-1);if(i!==me.i||j!==me.j){me.i=i;me.j=j;paint()}}if(!mqA.paused)mqRaf=eco()?requestAnimationFrame(()=>{mqRaf=0;setTimeout(()=>{if(!mqRaf)loop()},110)}):requestAnimationFrame(loop)};
-  const play=async(s,p,i,full)=>{const c=mqClip(s,p);if(!c)return;if(me.q!==s.q||me.p!==p||!mqA._u){me.load=true;lab();me.q=s.q;me.p=p;me.c=null;me.i=i;me.j=-1;paint();mqA.src=SIL;mqA.play().catch(()=>{});let b;try{b=await mqBlob(c)}catch(e){me.load=false;me.p=0;lab();return notice('تعذّر تنزيل الصوت. تأكد من اتصالك بالإنترنت وحاول مرة أخرى.')}if(!on())return;
+  const addPlay=async(s,p,i,full)=>{if(me.load)return;const no=()=>notice('التلاوة لم تُضف بعد. أضفها من صفحة السورة.');if(!navigator.onLine||!qNetOk(mqLk(s,mqBy(s))))return no();me.load=true;lab();mqA.src=SIL;mqA.play().catch(()=>{});const k=await qNet(s);if(!on())return;me.load=false;lab();k&&mqClip(s,p)?play(s,p,i,full):no()};
+  const play=async(s,p,i,full)=>{const c=mqClip(s,p);if(!c)return;if((me.q!==s.q||me.p!==p||!mqA._u)&&ntUse(c)){me.load=true;lab();me.q=s.q;me.p=p;me.c=null;me.i=i;me.j=-1;paint();if(p===s.b&&MSH[s.q]&&!mqClip(MSH[s.q],MSH[s.q].a))qNet(MSH[s.q]);const k=await mqA.net(c);if(k===null||!on())return;me.load=false;if(!k){me.p=0;mqA._u=null;mqA.drop();lab();return notice('تعذّر تشغيل الصوت. تأكد من اتصالك بالإنترنت وحاول مرة أخرى.')}me.c=c}else if(me.q!==s.q||me.p!==p||!mqA._u){me.load=true;lab();me.q=s.q;me.p=p;me.c=null;me.i=i;me.j=-1;paint();mqA.src=SIL;mqA.play().catch(()=>{});let b;try{b=await mqBlob(c)}catch(e){me.load=false;me.p=0;lab();return notice('تعذّر تنزيل الصوت. تأكد من اتصالك بالإنترنت وحاول مرة أخرى.')}if(!on())return;
       const put=async x=>{if(mqA._u)URL.revokeObjectURL(mqA._u);mqA._u=URL.createObjectURL(x);await new Promise(k=>{const u=mqA._u,ok=()=>{if(mqA.currentSrc===u||mqA.error)k()};mqA.onloadedmetadata=mqA.onerror=ok;mqA.src=u;setTimeout(k,3000)});mqA.playbackRate=qSpd();return mqA.duration>c.dur*.8};
       if(!await put(b)){try{await put(await wavOf(await ensurePcm(c)))}catch(e){}}mqA.onloadedmetadata=mqA.onerror=null;if(!on())return;me.load=false;me.c=c}
     mqA.currentTime=full?0:Math.max(0,c.parts[i].s+.01);me.i=i;me.j=-1;try{await mqA.play()}catch(e){}lab();loop();const x=nxt(s,p);if(x)setTimeout(()=>on()&&zStore(mqClip(...x)).catch(()=>{}),4000)};
@@ -2320,7 +2354,7 @@ function openQ(p){mqStop();muCol();clip=null;view='mfull';fx(true);const PN=MSH.
   let held=false,hT=0,hx=0,hy=0;const hOff=()=>clearTimeout(hT),upd=()=>paintMu(cur);
   strip.addEventListener('pointerdown',e=>{if(e.button||e.target.closest('.nd'))return;held=false;hx=e.clientX;hy=e.clientY;hOff();hT=setTimeout(async()=>{held=true;const a=await hit(hx,hy);if(!a)return;if(MU&&muRdy()&&muHas(a.s.q,a.v))mutDlg(a.s.q,a.v,{done:upd});else mqNote(a.s,a.v,0,upd)},480)});
   strip.addEventListener('pointermove',e=>{if(Math.hypot(e.clientX-hx,e.clientY-hy)>10)hOff()});for(const k of['pointerup','pointercancel','scroll'])strip.addEventListener(k,hOff,{passive:true});strip.addEventListener('contextmenu',e=>e.preventDefault());
-  strip.addEventListener('click',async e=>{if(held){held=false;return}const a=await hit(e.clientX,e.clientY);if(!a)return;if(!mqClip(a.s,a.p)){if(MU&&muRdy()&&muHas(a.s.q,a.v))mutDlg(a.s.q,a.v,{done:upd});return}if(me.load)return;if(me.q===a.s.q&&me.p===a.p&&me.i===a.i&&!mqA.paused)return mqA.pause();play(a.s,a.p,a.i)});
+  strip.addEventListener('click',async e=>{if(held){held=false;return}const a=await hit(e.clientX,e.clientY);if(!a)return;if(!mqClip(a.s,a.p)){if(MU&&muRdy()&&muHas(a.s.q,a.v))mutDlg(a.s.q,a.v,{done:upd});else addPlay(a.s,a.p,a.i);return}if(me.load)return;if(me.q===a.s.q&&me.p===a.p&&me.i===a.i&&!mqA.paused)return mqA.pause();play(a.s,a.p,a.i)});
   const sync=n=>{if(n===cur)return;cur=n;LS.set('mfp',n);const e=NAV.at(-1);if(e?.n==='openQ')e.a[0]=n;nm();near()};
   strip.onscroll=()=>{if(!on())return;const k=Math.round(Math.abs(strip.scrollLeft)/Math.max(1,strip.clientWidth));if(k!==twP(cur,1))sync(Math.min(PN,twN(k,1)))};
   const rz=()=>{if(!on())return removeEventListener('resize',rz);go(cur)};addEventListener('resize',rz);
@@ -2351,7 +2385,7 @@ function openMushaf(s,p){LS.set('mqlast',s.q);LS.set('mqlp',p>=s.a&&p<=s.b?p:s.a
       if(me.one&&me.i>=0&&i>me.i&&!me.sk){mqA.currentTime=P[me.i].s;i=me.i}me.sk=false;
       const j=t<P[i].s-.05?-1:P[i].w.reduce((k,w,q)=>w<=t+.03?q:k,-1);if(i!==me.i||j!==me.j){const ch=i!==me.i;me.i=i;me.j=j;paint();if(ch)tafs()}}if(!mqA.paused)mqRaf=eco()?requestAnimationFrame(()=>{mqRaf=0;setTimeout(()=>{if(!mqRaf)loop()},110)}):requestAnimationFrame(loop)};
   /* full = من أول الصفحة ومعها الاستعاذة والبسملة إن وجدت */
-  const play=async(p,i,full)=>{const c=mqClip(s,p);if(!c)return;if(me.p!==p||!mqA._u){me.load=true;lab();me.p=p;me.c=null;me.i=i;me.j=-1;paint();tafs();mqA.src=SIL;mqA.play().catch(()=>{});let b;try{b=await mqBlob(c)}catch(e){me.load=false;me.p=0;lab();return notice('تعذّر تنزيل الصوت. تأكد من اتصالك بالإنترنت وحاول مرة أخرى.')}
+  const play=async(p,i,full)=>{const c=mqClip(s,p);if(!c)return;if((me.p!==p||!mqA._u)&&ntUse(c)){me.load=true;lab();me.p=p;me.c=null;me.i=i;me.j=-1;paint();tafs();const k=await mqA.net(c);if(k===null||mqS!==me)return;me.load=false;if(!k){me.p=0;mqA._u=null;mqA.drop();lab();return notice('تعذّر تشغيل الصوت. تأكد من اتصالك بالإنترنت وحاول مرة أخرى.')}me.c=c}else if(me.p!==p||!mqA._u){me.load=true;lab();me.p=p;me.c=null;me.i=i;me.j=-1;paint();tafs();mqA.src=SIL;mqA.play().catch(()=>{});let b;try{b=await mqBlob(c)}catch(e){me.load=false;me.p=0;lab();return notice('تعذّر تنزيل الصوت. تأكد من اتصالك بالإنترنت وحاول مرة أخرى.')}
       if(mqS!==me)return;const put=async x=>{if(mqA._u)URL.revokeObjectURL(mqA._u);mqA._u=URL.createObjectURL(x);await new Promise(k=>{const u=mqA._u,ok=()=>{if(mqA.currentSrc===u||mqA.error)k()};mqA.onloadedmetadata=mqA.onerror=ok;mqA.src=u;setTimeout(k,3000)});mqA.playbackRate=qSpd();return mqA.duration>c.dur*.8};
       if(!await put(b)){try{await put(await wavOf(await ensurePcm(c)))}catch(e){}}mqA.onloadedmetadata=mqA.onerror=null;if(mqS!==me)return;me.load=false;me.c=c}
     me.sk=true;mqA.currentTime=full?0:Math.max(0,c.parts[i].s+.01);me.i=i;me.j=-1;try{await mqA.play()}catch(e){}lab();loop();if(p<s.b)setTimeout(()=>mqS===me&&mqClip(s,p+1)&&zStore(mqClip(s,p+1)).catch(()=>{}),4000)};
@@ -2370,9 +2404,9 @@ function openMushaf(s,p){LS.set('mqlast',s.q);LS.set('mqlp',p>=s.a&&p<=s.b?p:s.a
   const setC=n=>{if(n!==cur){cur=n;const e=NAV.at(-1);if(e?.n==='openMushaf')e.a[1]=n;LS.set('mqlp',n);no.textContent=twT(n,s.b,s.a);near();tafs();me.stB?.draw()}};
   const again=()=>{if(view==='mpage'&&mqS===me)openMushaf(s,cur)},stB=qStart(s,()=>cur);me.stB=stB;mqA.defaultPlaybackRate=mqA.playbackRate=qSpd();
   twS(strip,pg,s.a);const PN1=mqPens({strip,at:x=>twH(pg,s.a,x,cur),cur:()=>cur,lay:p=>pg[p-s.a]?.querySelector('.mqi'),go:n=>go(n,1),dots});
-  mount(el('section',{class:'mat mq'},el('div',{class:'hd hdw'},el('h1',{},s.t),btn('السور',back(()=>showSur())),homeBtn()),mqPick(s,()=>openMushaf(s,cur)),qGet(s,again),stB,
+  mount(el('section',{class:'mat mq'},el('div',{class:'hd hdw'},el('h1',{},s.t),btn('السور',back(()=>showSur())),homeBtn()),mqPick(s,()=>openMushaf(s,cur)),...(mqClip(s,s.a)&&!qLoc(mqLk(s,mqBy(s))||{})?[stB,qGet(s,again)]:[qGet(s,again),stB]),
     el('div',{class:'mqa'},kw(muB,'muv')),el('p',{class:'soft mqn'},(has()?'اضغط الآية لتستمع إليها. ':'')+'واضغطها مطوّلًا لتكتب ملاحظة'),el('p',{class:'soft mqn mqmh',hidden:true},'الآيات الملوّنة لها متشابهات، اضغطها مطوّلًا لتراها'),el('div',{class:'penr'},PN1.bt,N>1?twB(()=>{twS(strip,pg,s.a);near();no.textContent=twT(cur,s.b,s.a);go(cur);requestAnimationFrame(()=>go(cur))}):null),PN1.bar,strip,
-    el('div',{class:'mqk'},btn('السابقة',()=>go(cur-(TWO()?2:1),1)),no,btn('التالية',()=>go(cur+(TWO()?2:1),1))),tyB,tyX));near();requestAnimationFrame(()=>go(st));words();mini();qsOpen(tyB,tyX,me)}
+    el('div',{class:'mqk'},btn('السابقة',()=>go(cur-(TWO()?2:1),1)),no,btn('التالية',()=>go(cur+(TWO()?2:1),1))),tyB,tyX));near();requestAnimationFrame(()=>go(st));words();mini();qsOpen(tyB,tyX,me);if(!mqClip(s,s.a)&&navigator.onLine)qNet(s).then(k=>k&&mqClip(s,s.a)&&again())}
 /* ---------- الكتب PDF ---------- */
 const bkSt=b=>b.own?(LS.get('own:'+b.own)?'✓ موجود في جهازك':b.free?'يُنزَّل بضغطة واحدة':b.src?'مجاني في موقعه':'أضفه من ملفك'):mb(b.mb*1e6);
 const bookLi=b=>el('li',{},btn([el('b',{},b.t),el('span',{class:'soft'},(b.t==='التفسير الميسر'?'تفسير':b.x===1?'شرح':b.s||'متن')+'، '+bkSt(b)),null].filter(Boolean),()=>getBook(b),'go',{'aria-label':(b.own?LS.get('own:'+b.own)?'افتح ':'أضف ':'حمّل ')+b.t}));
@@ -2948,7 +2982,7 @@ function znDlg(){const d=$('dlg');d.onclose=()=>{d.onclose=null;if(znNew&&!ses){
     d.replaceChildren(el('h2',{},'اكتب الرمز'),i,say,go,btn('رجوع',off,'',W));i.focus()};
   znCode()?on():off();if(!d.open)d.showModal()}
 /* التحديث: الملف الصغير version.json يقول وش آخر نسخة */
-const APP_V='2026.12.22-25-dev503';
+const APP_V='2026.12.22-25-dev504';
 let swReg=null;
 if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('t-e62b5ed0e1/sw.js').then(r=>{swReg=r}).catch(()=>{});
 async function checkUpdate(loud){let v=null;
@@ -4061,7 +4095,7 @@ const TAFZ={19: 20458653, 20: 34025381, 25: 25284278, 26: 58600682, 27: 35999976
 const fileIs=f=>{for(const n in TAFZ)if(TAFZ[n]===f.size)return{taf:n[0]==='s'?n:+n};const L=LOCKS.find(l=>l.q&&l.z===f.size);return L?{L}:null};
 /* يضيف كل ما اختاره المستخدم: التفسير إلى التفسير، والتلاوة إلى قارئها. ويعيد ما أُضيف وما لم يُضف */
 async function addSura(fs,say,want){const R={taf:[],rec:[],not:[]};for(const f of fs){say('جارٍ فحص الملف...');const w=fileIs(f);if(w?.taf||!w){const n=await tafAdd(f,say);if(n){R.taf.push(n);continue}}
-    const L=w?.L||(w?null:want);if(L&&L.ok){const had=lib.some(c=>lp(c,L)),q=await openOwn(f,say,L);if(q){R.rec.push({L,had});continue}}R.not.push({f,w})}return R}
+    const L=w?.L||(w?null:want);if(L&&L.ok){const had=qLoc(L),q=await openOwn(f,say,L);if(q){R.rec.push({L,had});continue}}R.not.push({f,w})}return R}
 const recNm=L=>'تلاوة '+L.g+' بصوت '+L.by;
 /* رسالة واضحة: ما الملف الذي اختاره، وما المطلوب، وكيف يفرّق بينهما */
 function suraSay(R,N,z,what){const TN=n=>(String(n)[0]==='s'?SDN:'التفسير الميسر')+'، '+(MSH.find(m=>m.q===tafQ(n))?.t||''),a=[];const w=[...R.rec.map(x=>recNm(x.L)),...R.not.filter(x=>x.w?.L).map(x=>recNm(x.w.L)),...R.taf.map(TN),...R.not.filter(x=>x.w?.taf).map(x=>TN(x.w.taf))];
@@ -4791,835 +4825,7 @@ if(!LS.get('relock3')){LS.set('relock3',1);LS.set('own:qs1','')}
 if(!LS.get('relock4')){LS.set('relock4',1);for(const o of['qs0','qs1','qs2','qs3','qs4','qsa'])LS.set('own:'+o,'');const F=LS.get('fold:c:lv');if(F)LS.set('fold:c:lv','1')}
 const tools=()=>{const d=$('dlg');if(d.open)return;d.replaceChildren(el('h2',{},'نسخة المطوّر'),el('p',{class:'soft'},'النسخة ',el('bdi',{dir:'ltr'},APP_V)),el('p',{class:'soft'},'اللي تسويه هنا ما يأثر على التطبيق العادي ولا على حفظك فيه.'),el('div',{class:'stack'},btn('افتح أي باب',babs),btn('ما الجديد',()=>{d.close();setTimeout(()=>showNews(true),80)}),btn('أعد مسار المتن من بدايته',()=>{d.close();setTimeout(flowReset,80)}),btn('جيب آخر تجربة',()=>{d.close();setTimeout(doUpdate,80)}),btn('صفّر بيانات التجربة',()=>{d.close();setTimeout(wipe,80)},'bad'),btn('إغلاق',()=>d.close())));d.onclose=()=>{d.onclose=null};d.showModal()};
 /* ما الجديد: يظهر مرة واحدة بعد كل تحديث */
-const NEWS=[
-{
-"i": 1,
-"t": [
-"شرح منظومة البيقوني من كتابك نفسه: بعد إضافة ملف الكتاب اختر «أضف الشرح إلى المتن»، فيظهر مع كل بيت موضع شرحه من صفحات الكتاب مع حواشيه.",
-"التظليل والملاحظات مشتركة: ما تظلّله أو تكتبه عند البيت يظهر في القارئ، والعكس، ويُحفظ كله في نسخة PDF.",
-"في موضع الشرح: تكبير بإصبعين، ووضع ليلي، وتراجع، وزر يفتح الكتاب عند الصفحة نفسها.",
-"شريط بحث في الصفحة الرئيسة بين القرآن وسلسلة الأيام.",
-"إذا كانت لديك نسخة محفوظة من ملف PDF ثم عدّلته، يعرض التطبيق تحديثها عند الخروج.",
-"صفحة تنزيل واضحة لتسجيلات المتون المقفلة: البيقونية، والإلبيري، والآجرومية، والألفية.",
-"هذه النافذة: تظهر مرة واحدة بعد كل تحديث لنسخة التجربة، وتذكر ما تغيّر."
-]
-},
-{
-"i": 2,
-"t": [
-"الشاطبية: تصحيح الشطر الثاني من بيتين كان مكررًا خطأً، وهما البيت 22 من باب سورة البقرة، والبيت 19 من باب سورة الكهف."
-]
-},
-{
-"i": 3,
-"t": [
-"صفحة التنزيل صارت لكل كتاب وتسجيل من موقع الشيخ، وفيها رابط الملف نفسه وشرح يناسب جهازك: آيفون أو أندرويد أو حاسوب.",
-"بعد التنزيل يصبح الزر أخضر، واضغطه لتعود إلى التطبيق.",
-"شرح التنزيل على الأندرويد أضيف داخل التطبيق وفي المساعدة."
-]
-},
-{
-"i": 4,
-"t": [
-"المسار الجديد للمتن، تجربة على الآجرومية ومنظومة البيقوني: فعّل المتن بنسختك من كتابه، ثم اختر من «الصوتيات»، ثم من «الشروحات». وما اكتمل يصبح أخضر.",
-"أُعيد القفل على منظومة البيقوني لتجرّب المسار من بدايته. تقدمك وتظليلك باقيان، وستضيف ملفاتها من جديد.",
-"بعد التنزيل والعودة تجد زر «أضف الملف» ينتظرك في النافذة نفسها.",
-"عرض متحرك قصير بعد تفعيل المتن وبعد إضافة الشرح.",
-"أُخفيت التسجيلات القديمة من المتون كلها في نسخة التجربة، ولم يُحذف تقدمك فيها. القرآن كما هو.",
-"لإعادة المسار من بدايته: الزر الأحمر «تجربة»، ثم «أعد مسار المتن من بدايته».",
-"صفحة التنزيل: الملاحظة صارت تحت الزر مباشرة."
-]
-},
-{
-"i": 5,
-"t": [
-"«استماع فقط» فيه الآن تكرار: كرر كل بيت أو جزء، أو كرر ما اخترته كله، بعدد تحدده أو بلا نهاية."
-]
-},
-{
-"i": 6,
-"t": [
-"أُعيد القفل على منظومة البيقوني لتجرّب المسار مرة أخرى. تقدمك وتظليلك باقيان.",
-"الرجوع من سفاري: يحاول الزر الأخضر فتح التطبيق، وإن لم يسمح جهازك عرض لك حركة الرجوع.",
-"زر «أضف شرحًا» صار بلون يميّزه عن الزر الذي فوقه، مهما كانت السمة.",
-"«جلسة حفظ حرة» تظهر في المتون المبوّبة فقط."
-]
-},
-{
-"i": 7,
-"t": [
-"أزرار مسار المتن وصفحة التنزيل بشكل جديد وحركة: الخطوة التالية تلمع، وما اكتمل يُرسم عليه صح أخضر. وتهدأ الحركة بعد ثوانٍ لئلا يسخن الجوال.",
-"صفحة التنزيل بالأبيض والأسود، وفي أعلاها شعار سمّاع واسمه."
-]
-},
-{
-"i": 8,
-"t": [
-"الأربعون النووية صارت بالمسار الجديد: مقفلة حتى تفعّلها بنسختك. ويتعرّف التطبيق إلى تسجيلها من صوته نفسه. تقدمك فيها باقٍ.",
-"«فتح القوي المتين» على الأربعين: اضغطه فيُنزَّل ويُضاف وحده، ويظهر مع كل حديث شرحه من صفحات الكتاب.",
-"العرض المتحرك جديد كله: إصبع يختار اللون ويظلّل، وإصبعان يكبّران الصفحة، وملاحظة تُكتب وتُحفظ ثم تُفتح.",
-"نافذة النجاح فيها زر «متابعة» وحده.",
-"«فعّل المتن» بدل «اذهب إلى الحفظ»، ومعه حركة ينفتح فيها القفل بألوان سمتك.",
-"في صفحة المتن: النص والصوتيات والشروحات داخل «كل ما يخص المتن»، مطوية، وتلمع إن بقي الشرح.",
-"الواجهة تجربة: القرآن الكريم، والمتون وفيها كل الأقسام مطوية، والمكتبة.",
-"شريط السمع والحفظ يمشي الآن بحركة متصلة، بلا تقطيع ولا توقف.",
-"«كرر كل بيت أو جزء» صار مرة واحدة ما لم تغيّره من إعداداتك."
-]
-},
-{
-"i": 9,
-"t": [
-"شرح الشيخ عبد المحسن القاسم على الأربعين النووية: أضف ملفه، فيظهر عند كل جزء من الحديث شرحه من صفحات الكتاب مع حواشيه.",
-"للأربعين قارئ ثانٍ: راشد الحليبة، وفيها 42 حديثًا دون زيادة ابن رجب. تجده في «جرّب القرّاء الآخرين».",
-"صُحّحت صفحة تنزيل تسجيل عبد الحميد القريو للأربعين."
-]
-},
-{
-"i": 10,
-"t": [
-"التعرف إلى التسجيلات أُعيد بناؤه: يبحث عن كل باب وحده، فيُقبل ملف الموقع ولو زادت فيه مقدمة أو أبواب. جُرّب على ملفي الأربعين اللذين رُفضا فنجحا.",
-"صفحة التنزيل تعطيك الملف مباشرة دائمًا: اضغط الزر ضغطة مطوّلة. وإن فتحتها في سفاري صار الزر أخضر وحده.",
-"متون طالب العلم كلها مقفلة ابتداءً، ولها المسار نفسه.",
-"أُضيفت شروح الشيخ عبد المحسن القاسم الثلاثة عشر موزّعة على المتون مع حواشيها.",
-"لا يُتاح تسجيل إلا بعد تجربة فك قفله بملف الموقع نفسه، وما لم يُجرّب مكتوب عليه «قيد التجربة».",
-"عند اكتمال الملف: الزر الملوّن هو «إغلاق»."
-]
-},
-{
-"i": 11,
-"t": [
-"أُعيد نص كتاب التوحيد ونص شروط الصلاة من كتاب الشيخ عبد المحسن القاسم بتشكيله، وصُحّحت فيهما آيات كانت ناقصة.",
-"الانتقال إلى جهاز آخر (في الإعدادات و«تقدمي»): ينتقل المحفوظ والملاحظات والكتب والشروحات والتسجيلات بملف واحد أو ملفين، ولا يُحذف شيء من الجهاز الآخر."
-]
-},
-{
-"i": 12,
-"t": [
-"«احفظ هذا الحديث» و«احفظ هذه الصفحة»: تختار ربعًا أو نصفًا أو الكل، أو تحدد بنفسك.",
-"التكرار مع ما قبله بخيارات أوضح: ما قبله مباشرة، أو آخر اثنين إلى خمسة، أو كل ما قبله، أو بدون تكرار. و«سكتة الترديد» اسمها الآن خاصية «دورك» ولونها برتقالي.",
-"بعد الاستماع يمكنك أن تبدأ حفظ المقدار نفسه.",
-"الاختبار يسأل من مواضع عشوائية، وعدد الأسئلة ثلث المقدار. وعند الخطأ تحدد موضعه، فيظهر بالأحمر في النص والجلسة وصفحة المصحف حتى تجيب عنه صوابًا.",
-"المتون لها صفحة وحدها، وعلومها مطوية ابتداءً. والمراجعة اليومية و«ذكّرني» ظاهرتان في الصفحة الرئيسة دائمًا.",
-"إعدادات التفسير داخل جلسة القرآن: المكتوب يعمل الآن، والمسموع ينتظر التسجيلات."
-]
-},
-{
-"i": 13,
-"t": [
-"باب القرض من زاد المستقنع: يُكتب آخره كما في الكتاب «إن لم تكن»، ويُسمع كما قرأه القارئ."
-]
-},
-{
-"i": 14,
-"t": [
-"المتون المقفلة تظهر بأسمائها داخل مستواها، بدل كلمة «قريبًا».",
-"إن فتحت صفحة التنزيل في سفاري، يشير لك سهم إلى «سمّاع» في أعلى الشاشة لتعود."
-]
-},
-{
-"i": 15,
-"t": [
-"لون موضع الخطأ يتبع إجابتك: أحمر، ثم برتقالي إذا أصبت، ثم يعود عاديًا إذا أصبت مرة ثانية. وأي خطأ يعيده أحمر."
-]
-},
-{
-"i": 16,
-"t": [
-"فُتحت كل الأقفال الباقية في المستويات من التمهيدي إلى الثاني: مختصر الأذكار، والأصول الثلاثة، والقواعد الأربع، ونواقض الإسلام، وشروط الصلاة، وكتاب التوحيد، بأصوات القريو والزوري والعيناتي. جُرّب كل قفل بملف الموقع نفسه."
-]
-},
-{
-"i": 17,
-"t": [
-"أُلغيت روابط archive.org كلها، وصارت التسجيلات من موقع الشيخ عبد المحسن القاسم وحده.",
-"عادت إلى «قيد التجربة» حتى يُجرّب ملف الموقع: تسجيلات عبد العزيز الصيني كلها، ومنها تحفة الأطفال والواسطية ومتون المستوى الرابع وبلوغ المرام. ومعها زاد المستقنع بصوت ماجد مصطفى وعامر العامري من الموقع."
-]
-},
-{
-"i": 18,
-"t": [
-"التفسير الميسر المسموع بصوت د. علي عطيف: افتح السورة، ثم «إعدادات التفسير» قبل الجلسة، ونزّل تسجيل السورة وأضفه. البداية بسورتي مريم والفرقان، وبقية السور تتبعهما.",
-"تختار متى تسمعه: بعد كل آية، أو بعدها مع إعادة الآية، أو بعد المقدار كله، أو وحده.",
-"سرعة التلاوة منفصلة عن سرعة التفسير."
-]
-},
-{
-"i": 19,
-"t": [
-"التفسير المسموع: أُضيفت سورتا طه والنمل.",
-"تكرار التفسير: مع كل تكرار للآية، أو في المرة الأولى فقط. تجده في «إعدادات التفسير».",
-"من شاشة الحفظ والجلسة تعود إلى الصفحة نفسها في المصحف.",
-"فُتحت تسجيلات عبد العزيز الصيني من موقع الشيخ: الأصول والقواعد والنواقض وتحفة الأطفال وشروط الصلاة والتوحيد والإلبيري والواسطية والورقات وعنوان الحكم والرحبية والطحاوية."
-]
-},
-{
-"i": 20,
-"t": [
-"بلوغ المرام كاملًا بصوت عبد العزيز الصيني من موقع الشيخ: 124 بابًا في ملف واحد.",
-"«متون طالب العلم» صارت أول ما تجده في العلم الشرعي.",
-"المتون التي لم تُفعَّل بعد يظهر عليها: «معطّل، اضغط للتفعيل»."
-]
-},
-{
-"i": 21,
-"t": [
-"شرح الأذكار «فتح العزيز الوهاب» صار مربوطًا بالمتن من صفحات الكتاب نفسها: يُنزَّل ويُضاف وحده، ويظهر مع كل حديث شرحه وحواشيه."
-]
-},
-{
-"i": 22,
-"t": [
-"الشاطبية كاملة: 1173 بيتًا في 78 بابًا، نصها وتشكيلها من تحقيق الشيخ عبد المحسن القاسم، بتسجيلي عبد الغني الفقيه ود. محمود بن حليم من موقعه."
-]
-},
-{
-"i": 23,
-"t": [
-"زاد المستقنع كاملًا بصوت عامر العامري من موقع الشيخ: 286 بابًا، ونصه كما في تحقيق الشيخ عبد المحسن القاسم."
-]
-},
-{
-"i": 24,
-"t": [
-"الجزرية على تحقيق الشيخ عبد المحسن القاسم: 107 أبيات في 18 بابًا، بتسعة قرّاء من موقعه.",
-"الدرة المضية كاملة: 241 بيتًا في 37 بابًا، بثلاثة قرّاء من موقعه.",
-"شرح الجزرية «اللآلئ الذهبية» مربوط بكل بيت من صفحات الكتاب نفسه، يُنزَّل ويُضاف وحده.",
-"شروح تضيفها من نسختك وتظهر مع كل بيت: «الوافي» للشاطبية، و«الروضة الندية» للجزرية، و«الإيضاح» للدرة."
-]
-},
-{
-"i": 25,
-"t": [
-"لا تُنزَّل تلاوات الحصري من التطبيق بعد الآن. في صفحة كل سورة زر يفتح صفحتها في surahquran.com لتنزّلها بنفسك.",
-"إضافة ملف التلاوة قيد التجربة، وتُتاح بعد التأكد من عملها. أما المصحف والتفسير المكتوب فيعملان كما كانا.",
-"في كتب الشرح: زر لصفحة تنزيل «الروضة الندية»، وزر لشراء المطبوع من كتب الشيخ عبد الفتاح القاضي."
-]
-},
-{
-"i": 26,
-"t": [
-"سورة النمل بصوت أحمد طالب بن حميد: نزّل التلاوة من زرها في صفحة السورة، ثم أضف الملف، فتُفتح مع متابعة كل كلمة.",
-"إذا أضفت أكثر من تلاوة لسورة واحدة، اختر القارئ من صفحتها."
-]
-},
-{
-"i": 27,
-"t": [
-"التفسير المسموع لسورة الشعراء جاهز، ويُضاف من «إعدادات التفسير» بعد إضافة تلاوتها.",
-"زر تنزيل التلاوة صار على ملف التلاوة نفسه: اضغطه ضغطة مطوّلة."
-]
-},
-{
-"i": 28,
-"t": [
-"تفسير السعدي مع التفسير الميسر، من سورة الكهف إلى سورة النمل: افتح التفسير واختر بينهما.",
-"سورة الشعراء بصوت أحمد طالب بن حميد.",
-"خانة «القارئ» في أعلى صفحة السورة: اضغطها واختر القارئ.",
-"روابط مباشرة للكتب بدل زر البحث، وبيان المصدر والحقوق في أعلى صفحة التنزيل."
-]
-},
-{
-"i": 29,
-"t": [
-"ملف التلاوة وملف التفسير يحملان الاسم نفسه في موقعيهما. صار التطبيق يعرف كل ملف وحده ويضعه في مكانه، ويُكتب حجم الملف المطلوب بجانب زره.",
-"إن وجدت أكثر من ملف باسم السورة، فاخترها كلها معًا.",
-"زر «حمّل» بجانب خانة القارئ."
-]
-},
-{
-"i": 30,
-"t": [
-"المتشابهات في المصحف: الآية المتشابهة مظللة بالأزرق، وموضع الفرق بالبنفسجي، والضغط عليها يعرض مواضعها بألوانها.",
-"وقت الحفظ: ينبهك التطبيق إذا أشبهت الآية ما سبق في ترتيبك.",
-"صفحة «المتشابهات» في القرآن الكريم: تصفح واختبار، وملاحظاتك على كل آية.",
-"زر «رجوع» في كل شاشة، وزر الخلف في المتصفح يعمل مثله.",
-"المتن الذي لا شرح له يظهر بالأحمر."
-]
-},
-{
-"i": 31,
-"t": [
-"المصحف كاملًا: صفحات السور كلها، ومتابعة الكلمات عليها.",
-"تفسير السعدي مكتوب لكل السور.",
-"تلاوة أحمد طالب بن حميد، وبدر التركي للسور السبع التي ليست له، وتفسير السعدي المسموع: من آخر المصحف إلى سورة السجدة، ويُضاف الباقي تباعًا."
-]
-},
-{
-"i": 32,
-"t": [
-"المتشابهات من ملف «المتشابهات اللفظية»: 1720 مسألة، مع الضابط، والبيان بزر لمن أراده.",
-"«نمط المتشابهات» أعلى صفحة المصحف: يعمل ويُغلق، ويبقى كما تركته.",
-"لا يظهر من المتشابهات إلا ما سبق في ترتيبك.",
-"مراجعة القرآن صارت اختيارية: حفظ أو متشابهات."
-]
-},
-{
-"i": 33,
-"t": [
-"اكتملت تلاوة سور القرآن كلها: أحمد طالب بن حميد في 107 سور، وبدر التركي في 7 سور.",
-"تفسير السعدي المسموع لسور القرآن، ملف لكل سورة.",
-"ألوان المتشابهات أوضح في المصحف والحفظ."
-]
-},
-{
-"i": 34,
-"t": [
-"مراجعة المتشابهات بالاستماع: يقف القارئ عند الآية المتشابهة لتذكر مواضعها، ثم تعلّم ما أصبت فيه وتظهر درجتك.",
-"صُحّحت مواضع تفسير السعدي المسموع. إن أضفت ملف سورة من قبل فأضفه مرة أخرى من إعدادات التفسير.",
-"صُحّحت مقاطع مكررة وموضع خاطئ في نص السعدي في سورتي آل عمران وص."
-]
-},
-{
-"i": 35,
-"t": [
-"تحميل بضغطة واحدة: التلاوة والتفسير المسموع معًا في أعلى صفحة السورة، دون ملفات تبحث عنها.",
-"تحميل القرآن كاملًا من صفحة «القرآن الكريم»، ويكمل من حيث توقف.",
-"صفحة السورة أبسط: من آية إلى آية، والتكرار والسرعة، ثم «ابدأ الحفظ» أو «ابدأ الاستماع».",
-"السرعة والتكرار في أعلى الجلسة، وتغيّرهما أثناءها."
-]
-},
-{
-"i": 37,
-"t": [
-"تجربة: منظومة الإلبيري أُقفلت لتُفتح بزر واحد: «حمّل وابدأ». ومن أراد التحميل اليدوي اختار ملفاته الثلاثة معًا. ولم يُحذف تقدمك.",
-"مع كل تحميل بيان بالمصدر والحقوق."
-]
-},
-{
-"i": 38,
-"t": [
-"المتون تُفتح بخطوتين: نزّل الملفات من صفحة واحدة، ثم أضفها كلها معًا.",
-"في الآيفون تُفتح صفحة التنزيل في سفاري، ومعها سهم يعيدك إلى سمّاع.",
-"خانة البدء في المتون مثل القرآن: من وإلى والتكرار والسرعة، ثم «ابدأ الحفظ» أو «ابدأ الاستماع».",
-"«إعدادات أكثر» صارت أوضح: ماذا تحفظ، ثم دورك، ثم التكرار والربط، ثم التفسير المسموع.",
-"تسجيلات التفسير تُحذف الآن من «تسجيلاتي».",
-"أسئلة المتشابهات: تختار اللفظ، ثم تكمل الآية وتقرأ التي بعدها. ومعها «اختبرني فيها كلها»."
-]
-},
-{
-"i": 39,
-"t": [
-"المراجعة وأسئلة نهاية الورد: تكمل الآية أو البيت ثم تقرأ ما بعده، والوقت مفتوح حتى تضغط «أرني الجواب»",
-"الجواب يُعرض مكتوبًا ويقرؤه القارئ، والسرعة فوق زر «التالي»",
-"التفسير المكتوب زر أسفل الصفحة، ومقفل دائمًا حتى تفتحه"
-]
-},
-{
-"i": 40,
-"t": [
-"شرح الأذكار «فتح العزيز الوهاب» يظهر عند فتح المتن، وينزل وحده بعد فتحه"
-]
-},
-{
-"i": 41,
-"t": [
-"في الجلسة: الموضع الذي يُقرأ أكبر من غيره، وكل الأسطر تتغير مع زري حجم الخط",
-"أعلى الجلسة: تكرار النطاق، وتكرار الآية أو البيت أو الجزء. والسرعة صارت في زر أسفلها",
-"باقي أزرار الجلسة داخل «خيارات أكثر»، وهي مقفلة حتى تفتحها"
-]
-},
-{
-"i": 42,
-"t": [
-"في صفحة المتشابهات زر واحد ينزّل كتبها الثلاثة من مواقعها إلى جهازك"
-]
-},
-{
-"i": 43,
-"t": [
-"المتشابهات من كتبها: المواضع والضابط من «إعانة الحفاظ»، والسبب من «ملاك التأويل»، وقواعد «الضبط بالتقعيد». تظهر بعد تحميل الكتب بزر واحد",
-"إرشاد واضح عند الملفات التي تُنزّل من موقع ناشرها"
-]
-},
-{
-"i": 44,
-"t": [
-"في آخر كل متشابه نوع ضبطه من «إعانة الحفاظ»، وشرحه، وزر يفتح صفحته من كتابك",
-"تصفّح المتشابهات بحسب نوع الضبط",
-"المتشابهات تُفتح بملف «إعانة الحفاظ» نفسه، ويُحمّل بزر كتب المتشابهات"
-]
-},
-{
-"i": 45,
-"t": [
-"يسألك التطبيق بعد أن تتم المقدار: هل حفظته؟",
-"«تكرار المقدار» و«تكرار الجزء أو البيت أو الآية» في خانة البدء",
-"الأبواب فوق «كل ما يخص المتن»، وكل القوائم مقفلة وتعود مقفلة إذا خرجت",
-"المتشابهات والسبب والقواعد تُفتح بملفات كتبها نفسها"
-]
-},
-{
-"i": 46,
-"t": [
-"كل الآيات، في المتون والتفسير والمتشابهات، بنص المصحف وخطه العثماني"
-]
-},
-{
-"i": 47,
-"t": [
-"في المصحف: اضغط الآية لتسمعها، واضغطها مطوّلًا لمتشابهاتها أو لتكتب ملاحظة",
-"نقطة على رقم الآية التي لك عليها ملاحظة، وتُقرأ منها",
-"ألوان صفحة القرآن والمتشابهات من لون السمة، وبلا تظليل"
-]
-},
-{
-"i": 48,
-"t": [
-"خانة «القارئ» في أعلى صفحة المتن تعرض كل قرّائه، وتضيف منها تسجيل قارئ آخر.",
-"في الجلسة: السرعة في الأعلى، والتكرار داخل «خيارات أكثر».",
-"شريط الموضع يُسحب إلى أي مكان، ومعه زرّا التقديم والتأخير ثلاث ثوانٍ."
-]
-},
-{
-"i": 49,
-"t": [
-"متون جديدة: طيبة النشر، وناظمة الزهر، وملحة الإعراب، ولامية الأفعال، ومئة المعاني والبيان، والقصيدة الخزرجية، والأرجوزة المئية في السيرة.",
-"وقصائد: الحائية في السنة، وقصيدة في السنة، والتائية، وقصيدة في فضل أم المؤمنين عائشة.",
-"منظومة الإلبيري: سبعة قرّاء جدد، تختارهم من خانة «القارئ»."
-]
-},
-{
-"i": 50,
-"t": [
-"متون جديدة: نخبة الفكر، وكشف الشبهات، ولمعة الاعتقاد، ومقدمة في أصول التفسير، ومختصر قواعد الأسماء والصفات، وبداية السول، وكتاب عمر في القضاء، واعتقاد الإمام الشافعي، واعتقاد الإمام البخاري.",
-"وألفيات: العراقي في علوم الحديث، والعراقي في السيرة، والسيوطي في علم الأثر، ومرتقى الوصول.",
-"وفي الفقه والعقيدة: غاية الاختصار لأبي شجاع، وتحفة الملوك، والفتيا الحموية.",
-"مراجعة المتشابهات بالاستماع: «التالي» مكان «إنهاء»، و«إنهاء» في الأعلى مع الرجوع، والسرعة فوق الأزرار. وعند السؤال يصير مكان «التالي» زر «اعرض المتشابهات».",
-"والجوال مقفل: زر «التالي» في شاشة القفل يعرض المتشابهات وتُكتب مواضعها، وبضغطة أخرى يتابع.",
-"خيار جديد: الاستماع إلى المتشابهات بعد السؤال، مع ذكر اسم السورة ورقم الآية.",
-"مواضع المتشابهات من «إعانة الحفاظ» وحده، و«ملاك التأويل» للسبب فقط."
-]
-},
-{
-"i": 51,
-"t": [
-"متون جديدة: نزهة النظر، والعمدة في الأحكام وأحاديثها مرقمة، والتدمرية."
-]
-},
-{
-"i": 52,
-"t": [
-"مراجعة المتشابهات: الزر الثالث، وزر «التالي» في مشغل الجوال، يعرضان المتشابهات عند كل آية متشابهة، ولو قبل أن يتم القارئ الآية. والضغطة التالية تتابع."
-]
-},
-{
-"i": 53,
-"t": [
-"متون جديدة: أفراد البخاري، وأفراد مسلم. وفي موقع الشيخ تسجيل 18 كتابًا من كتب أفراد مسلم الـ45، وهي الموجودة هنا.",
-"شروح مربوطة بالمتن من صفحات كتبها: لمعة الاعتقاد، والتدمرية، والحائية، ونخبة الفكر (نزهة النظر)، وألفيتا العراقي والسيوطي في الحديث، وغاية الاختصار، وناظمة الزهر، والأرجوزة المئية. أضف ملف الشرح من «الشروحات» داخل المتن.",
-"تصحيح مواضع عناوين الأبواب في أوائل الكتب من العمدة وتحفة الملوك."
-]
-},
-{
-"i": 54,
-"t": [
-"متن جديد: المحرر في أحاديث الأحكام، بقراءة علي العامري.",
-"شروح جديدة مربوطة بالمتن: كشف الشبهات، ومقدمة في أصول التفسير، ومنحة السلوك بأجزائه الأربعة على تحفة الملوك.",
-"في الشروح: إذا جاء المتن متصلًا بلا شرح بعده، يظهر معه الشرح الذي يليه."
-]
-},
-{
-"i": 55,
-"t": [
-"شروح جديدة مربوطة بالمتن: الفتوى الحموية لصالح آل الشيخ، وعمدة الأحكام لسعد الشثري، وشرح ابن عقيل بأجزائه الأربعة على ألفية ابن مالك.",
-"ضبط مواضع الأبيات في شروح المنظومات، وظهور شرح أبيات لم يكن لها شرح."
-]
-},
-{
-"i": 56,
-"t": [
-"شروح جديدة مربوطة بالمتن: فقه الإسلام شرح بلوغ المرام لعبد القادر شيبة الحمد بأجزائه العشرة، وشرح الروض المربع لسامي الصقير على زاد المستقنع."
-]
-},
-{
-"i": 57,
-"t": [
-"بطاقة القرآن الكريم تعرض عدد السور، وبطاقة المتون تعرض عدد المتون الجاهزة وعدد تسجيلاتها.",
-"خاصية «دورك» في إعدادات الجلسة صار اختيارها واضح القراءة في الوضع الداكن."
-]
-},
-{
-"i": 58,
-"t": [
-"المتن الذي لم يُفتح تسجيله بعد يُكتب عليه «قيد التطوير» في كل مكان."
-]
-},
-{
-"i": 59,
-"t": [
-"صفحة القرآن الكريم صارت أربعة خيارات: المصحف، والسور، والمتشابهات، والقراءات (قيد التطوير).",
-"المصحف كاملًا في 604 صفحات متتابعة، وفوقه فهرس السور ونمط المتشابهات، ويفتح على آخر صفحة وصلت إليها.",
-"أقسام المتون والمكتبة تبقى مفتوحة وأنت تتصفح، ولا تُقفل إلا إذا عدت إلى الرئيسية."
-]
-},
-{
-"i": 60,
-"t": [
-"في نافذة المتشابهات خيار «ما سبق إلى حفظك»: اختر بداية حفظك من الناس أو من الفاتحة، وآخر سورة وصلت إليها، فلا يظهر لك إلا ما حفظته.",
-"متن جديد: إتحاف البرية بتحريرات الشاطبية، بصوت طه الفهد."
-]
-},
-{
-"i": 61,
-"t": [
-"عجلة الألوان: زر «خلفية سوداء / بيضاء» يبدّل بينهما، وزر «خلفية بلون آخر» يفتح تفاصيل الألوان: الأساسي، والثانوي، والخلفية، والبطاقات، والنص.",
-"انتقال جديد بين الصفحات مع الألوان: سرب طيور هادئ يتغيّر بلون التطبيق. ولكل سمة انتقالها الخاص كما هو.",
-"في «تسجيلاتي» تفصيل لحجم التطبيق في جهازك، وتُزال النسخ غير المستعملة تلقائيًا."
-]
-},
-{
-"i": 62,
-"t": [
-"الموجات حول الشعار تكمل حتى تختفي ثم تهدأ، ولا تقف في منتصفها."
-]
-},
-{
-"i": 63,
-"t": [
-"نمط توفير الطاقة في الإعدادات: يوقف الحركات والخلفية المتحركة، ويترك الشاشة تنطفئ أثناء الاستماع.",
-"آخر سورة وصلت إليها تتجدد تلقائيًا مع كل موضع تحفظه، وتتغير معها المتشابهات المعروضة.",
-"الطيور أكثر وأسرع، من اليمين ومن اليسار.",
-"المتن المفعّل صار بحجم غيره في القوائم."
-]
-},
-{
-"i": 64,
-"t": [
-"أزرار المسح والملاحظة والتراجع في الشرح صارت واضحة مع كل الألوان."
-]
-},
-{
-"i": 65,
-"t": [
-"أعمدة الصوت والشعار تتساوى في الطول ثم تهدأ.",
-"الطيور في اتجاه واحد: من اليسار إلى اليمين عند التقدم، ومن اليمين إلى اليسار عند الرجوع.",
-"بطاقات مستويات «متون طالب العلم» صارت بحجم بقية المتون."
-]
-},
-{
-"i": 66,
-"t": [
-"توفير الطاقة: لا انتقالات في أي مكان، حتى عند فتح الإعدادات، وتبقى افتتاحية السمة عند فتح التطبيق."
-]
-},
-{
-"i": 67,
-"t": [
-"التكرار صار في «إعدادات أكثر» وحدها، وفيها زران: «إعدادات الحفظ» و«إعدادات الاستماع»، ولكل منهما تكراره الخاص.",
-"خانة «دورك» صارت واضحة مع كل السمات."
-]
-},
-{
-"i": 68,
-"t": [
-"كل متن مكتوب تحته وصفه وعدد أبوابه، وكل مستوى مكتوب تحته متونه.",
-"المتون المفعّلة لونها أفتح، والمغلقة لونها أغمق، والضغط على المغلق يفتح صفحة التفعيل."
-]
-},
-{
-"i": 69,
-"t": [
-"شاشة الجلسة صارت في صفحة واحدة بلا تمرير، إلا إذا فتحت الشرح.",
-"السرعة زر صغير في الأعلى يمينًا، والأزرار العلوية والعنوان أصغر.",
-"التوهج يتحرك خلف الكلمة وحده، ولا يمس الحروف ولا التشكيل.",
-"عند الانتقال من موضع إلى الذي بعده يكبر الموضع الجديد ويتوسط الشاشة، ويخفت ما فوقه وما تحته.",
-"أُزيل «وضع السيارة»، فشاشة الجلسة صارت تغني عنه."
-]
-},
-{
-"i": 70,
-"t": [
-"البيت الأول والأخير يتوسطان الشاشة كغيرهما."
-]
-},
-{
-"i": 71,
-"t": [
-"شاشة الحفظ والاستماع تتبع لون التطبيق: إن كانت الخلفية فاتحة صارت الشاشة فاتحة وخطها داكنًا."
-]
-},
-{
-"i": 73,
-"t": [
-"المتن المغلق يُكتب بجانب اسمه «اضغط للتفعيل»."
-]
-},
-{
-"i": 74,
-"t": [
-"الانتقال بين الصفحات موحّد: التقدم من اليسار إلى اليمين، والرجوع من اليمين إلى اليسار، والصفحة تنتقل مع حركة اللون أو السمة.",
-"للأزرار كلها حركة عند الضغط."
-]
-},
-{
-"i": 75,
-"t": [
-"«الأقلام» فوق المصحف: أربعة ألوان للتظليل، وتستطيع أن تزيدها إلى سبعة وتغيّر كل لون من «دائرة الألوان».",
-"الممحاة والتراجع، والملاحظة بلون تختاره، وعلامتها على أول الآية."
-]
-},
-{
-"i": 76,
-"t": [
-"شرح مقدمة التفسير للشيخ صالح آل الشيخ ينزل وحده بعد فتح المتن، بلا خطوات يدوية."
-]
-},
-{
-"i": 77,
-"t": [
-"شرح عمدة الأحكام للشيخ سعد الشثري ينزل وحده من دار الإسلام بعد فتح المتن."
-]
-},
-{
-"i": 78,
-"t": [
-"منظومة البيقوني مفتوحة دون ملفات، ويُسمع تسجيلها من موقعه مباشرة.",
-"القصيدة الحائية مفتوحة كذلك بصوت رشيد الشيظمي، وشرحها «الدر المنضود» يُقرأ من شبكة الألوكة دون حفظه في جهازك.",
-"في صفحة كل منهما خانة «الاستماع»: بالإنترنت، أو من جهازك بعد تحميل التسجيل."
-]
-},
-{
-"i": 79,
-"t": [
-"التكرار في كل المتون صار متصلًا: لا يُسمع أول البيت التالي، ولا يُقتطع أول البيت المعاد، ونغمة «دورك» حاضرة دائمًا.",
-"شرح البيت الأول من القصيدة الحائية ظاهر الآن مع شرح الثاني.",
-"الصفحة تبقى في مكانها عند اختيار «بالإنترنت» أو «تحميل»، وعند وضع علامة الحفظ.",
-"الصوت يُجهَّز عند فتح المتن فيبدأ أسرع، وأزرار الشاشة المقفلة تبقى عاملة بعد الإيقاف مدة نصف ساعة."
-]
-},
-{
-"i": 80,
-"t": [
-"متون المستويات من التمهيدي إلى الرابع تُفتح الآن بكتاب المتن وشرحه فقط، والتسجيل يُسمع بالإنترنت من موقعه، ولك أن تحمّله.",
-"الكتاب الواحد يفتح كل متون مستواه، فلا يُطلب منك مرة أخرى.",
-"اختيار أي قارئ معدّ من القائمة يعمل فورًا دون إضافة ملف.",
-"حذف التسجيل من جهازك لا يغلق المتن، بل يعود إلى الاستماع بالإنترنت."
-]
-},
-{
-"i": 81,
-"t": [
-"المتشابهات محدّثة بألوانها وتظليلها: اللفظ المبدّل مظلّل بالأحمر، والمشترك أزرق، والزيادة خضراء."
-]
-},
-{
-"i": 82,
-"t": [
-"المتفق عليه: ثلاثة أجزاء في 1130 بابًا، بصوت د. محمد الشاذلي.",
-"الأذكار والآداب بصوت عبد العزيز الصيني.",
-"رشيد الشيظمي قارئ جديد للبيقونية وتحفة الأطفال وعنوان الحكم والرحبية، بالإنترنت أو بالتحميل بضغطة."
-]
-},
-{
-"i": 83,
-"t": [
-"ملحة الإعراب بصوت رشيد الشيظمي.",
-"الأذكار والآداب تُسمع بالإنترنت بعد إضافة كتابها.",
-"عناوين الأبواب التي كانت ناقصة في أفراد البخاري وأفراد مسلم اكتملت."
-]
-},
-{
-"i": 84,
-"t": [
-"وضع نهاري ووضع ليلي لكل لون وكل سمة، من الإعدادات: نهاري، ليلي، أو تلقائي يتبع جهازك."
-]
-},
-{
-"i": 85,
-"t": [
-"حركة السمات أصبحت دورات: تأتي الأوراق ونحوها مجموعة، ثم تخرج كلها وتقف الصورة ثوانيَ قبل المجموعة التالية، لتخفيف حرارة الجوال.",
-"انتقال سمة الصحراء: عاصفة رملية فقط."
-]
-},
-{
-"i": 86,
-"t": [
-"المفضلة: اضغط النجمة في أعلى صفحة السورة أو المتن أو الباب أو الكتاب، وتجدها كلها في «المفضلة» بالصفحة الرئيسة."
-]
-},
-{
-"i": 87,
-"t": [
-"بقية المتون تُسمع بالإنترنت من موقعها بعد إضافة كتاب المتن وحده، ومعها الجزرية والدرة والشاطبية وبلوغ المرام والزاد والمتفق عليه. ومن أراد التسجيل في جهازه يحمّله كما كان."
-]
-},
-{
-"i": 88,
-"t": [
-"«جولة في التطبيق» بدل الدليل: تمرّ على شاشات سمّاع نفسها، وتضيء كل زر وتشرحه، من القرآن والمتون إلى الإعدادات. وتظهر وحدها للمستخدم الجديد."
-]
-},
-{
-"i": 89,
-"t": [
-"الشروح من دار الإسلام والألوكة وموسوعة القرآن: تُقرأ بالإنترنت مع المتن دون حفظها في جهازك، أو تُحمّل بضغطة.",
-"طيبة النشر تُسمع بالإنترنت، وإتحاف البرية يُحمّل بضغطة."
-]
-},
-{
-"i": 90,
-"t": [
-"ثلاث سمات جديدة بمشاهد واقعية: الغروب على البحر، وجبال الفجر، ومطر على النافذة. وكثبان الصحراء صارت واقعية.",
-"التصميم الافتراضي النهاري بلون جديد: أبيض ونعناعي وزمردي."
-]
-},
-{
-"i": 91,
-"t": [
-"نمط المتشابهات في الحفظ والاستماع: يقف القارئ بعد الآية المتشابهة بتنبيه، ثم «التالي» يعرض متشابهاتها، ثم يقرؤها، ثم يكمل. ويعمل من مشغل الجوال.",
-"الأقلام أسهل: اضغط الكلمة لتظللها، أو اضغط مطوّلًا ثم اسحب لتظلل أكثر. والصفحة تُمرَّر بإصبعك كالمعتاد."
-]
-},
-{
-"i": 92,
-"t": [
-"ثلاثة متون جديدة: قصيدة أبي طاهر السِّلفي بأربعة قراء، ونصيحة ابن دقيق العيد لقاضي إخميم، ومختصر سيرة رسول الله ﷺ للقزويني.",
-"زاد المستقنع وألفية ابن مالك يُفتحان الآن بكتابيهما من موقع الشيخ عبد المحسن القاسم."
-]
-},
-{
-"i": 93,
-"t": [
-"ملف المتشابهات الجديد: مواضع أكثر، ومسائل من «فنون الأفنان» ومن مقارنة المصحف.",
-"في المصحف: اللفظ المتكرر بالأخضر، واللفظ المفرد بالأصفر الداكن.",
-"سرعة 0.85، وبجانب اسم كل متن منظوم أنه منظومة أو قصيدة."
-]
-},
-{
-"i": 94,
-"t": [
-"ثلاثون تسجيلًا جديدًا من موقع الشيخ عبد المحسن القاسم: عشرة قرّاء لعنوان الحكم، وأحد عشر لمنظومة البيقوني، وسبعة لنواقض الإسلام، واثنان للقواعد الأربع."
-]
-},
-{
-"i": 95,
-"t": [
-"المتشابهات: تظهر الآن مسائل الملف كلها، ومنها ما ذُكر في «ملاك التأويل».",
-"تحفة الأطفال باثني عشر قارئًا آخرين، وشرح «عون البديع» لمئة المعاني والبيان."
-]
-},
-{
-"i": 96,
-"t": [
-"خمسون تسجيلًا جديدًا من موقع الشيخ عبد المحسن القاسم: الرحبية (9)، والآجرومية (7)، والأرجوزة المئية (6)، وقصيدة أم المؤمنين عائشة (6)، والورقات (4)، والحائية (4)، والطحاوية والتائية وشروط الصلاة والأصول الثلاثة (3 لكل متن)، ومئة المعاني وقصيدة في السنة."
-]
-},
-{
-"i": 97,
-"t": [
-"أحد عشر تسجيلًا جديدًا: الأربعون النووية مع زيادات ابن رجب بستة قرّاء، والعقيدة الواسطية بثلاثة، وكتاب التوحيد باثنين."
-]
-},
-{
-"i": 98,
-"t": [
-"اثنا عشر تسجيلًا جديدًا: ألفية ابن مالك (2)، وألفية العراقي في السيرة (2)، ونخبة الفكر (2)، ومختصر الأذكار والآداب (2)، وتسجيل لكل من ألفية العراقي في علوم الحديث، ومرتقى الوصول، وملحة الإعراب، والخزرجية."
-]
-},
-{
-"i": 99,
-"t": [
-"السير والتراجم في «المكتبة»: 119 حلقة مسموعة عن الصحابة والصحابيات والتابعين والعشرة المبشرين بالجنة. تكمل من حيث وقفت."
-]
-},
-{
-"i": 100,
-"t": [
-"أربعة متون جديدة بصوت رشيد الشيظمي، تُسمع بضغطة: مقصورة ابن دريد، ولامية ابن الوردي، ونظم الآجرومية، ونظم الورقات للعمريطي.",
-"شرح مقصورة ابن دريد يظهر مع كل بيت."
-]
-},
-{
-"i": 101,
-"t": [
-"المزامنة بين الأجهزة: محفوظك ومراجعاتك وملاحظاتك تتبعك في أجهزتك كلها برمز واحد، بلا حساب. من الإعدادات، ثم «المزامنة بين الأجهزة»."
-]
-},
-{
-"i": 102,
-"t": [
-"المتشابهات: أحدث نسخة من الملف، والسبب من «ملاك التأويل» يُفتح مباشرة دون تحميل الكتاب."
-]
-},
-{
-"i": 103,
-"t": [
-"المزامنة تعمل وحدها كلما فتحت التطبيق أو حدّثت الصفحة."
-]
-},
-{
-"i": 104,
-"t": [
-"زر «اعرف أكثر» بجانب نمط المتشابهات والمزامنة و«دورك» وغيرها، يشرح كل واحدة باختصار.",
-"السمات أصبحت بوضع واحد، والنهاري والليلي للألوان."
-]
-},
-{
-"i": 105,
-"t": [
-"في قائمة المتون: اللون الأحمر لما ليس له تسجيل بعد، والبرتقالي الخفيف لما ليس له شرح."
-]
-},
-{
-"i": 106,
-"t": [
-"زر «عرض وجهين» في المصحف وصفحة السورة، يعرض الصفحتين المتقابلتين معًا."
-]
-},
-{
-"i": 107,
-"t": [
-"تفسير السعدي المسموع صار يأتي بعد كل آية فسّرها وحدها في السور كلها، وإذا فُسّرت آيات معًا ظهر سطر يبيّن موضع تفسيرها.",
-"أسهم لوحة المفاتيح تقلّب صفحات المصحف وتنقلك بين الآيات.",
-"ثلاثة قراء جدد لـ«الأذكار والآداب»."
-]
-},
-{
-"i": 108,
-"t": [
-"في المتشابهات: «اعرض الآيات كاملة»، و«اعرض باقي المتشابهات» لما كان خارج حفظك، بخلفية برتقالية."
-]
-},
-{
-"i": 109,
-"t": [
-"لوّن خلفية أي موضع متشابه لتفرّقه عن غيره: اضغط القطرة عليه، أو اضغطه مطوّلًا."
-]
-},
-{
-"i": 110,
-"t": [
-"البحث في القرآن كله من صفحة المصحف: الآيات والتفسير وأسماء السور، وبجانبه زر «فهرس».",
-"ثلاثة قراء جدد لـ«العمدة في الأحكام»."
-]
-},
-{
-"i": 111,
-"t": [
-"قراء جدد: طه الفهد لسبعة متون، منها ألفية ابن مالك وألفيتا العراقي والسيوطي، وماجد مصطفى لـ«زاد المستقنع»."
-]
-},
-{
-"i": 112,
-"t": [
-"قارئان جديدان لـ«بلوغ المرام»: راشد الحليبة وسيف الرحمن شاهين."
-]
-},
-{
-"i": 113,
-"t": [
-"متن جديد: «الدرة البهية» في النحو، ومعه شرحه مع كل بيت.",
-"شرح «الأذكار والآداب» يظهر الآن مع الأبواب الموجودة في كتاب «فتح العزيز الوهاب».",
-"شرح «لامية ابن الوردي» للقناوي مع كل بيت، من كتاب مطبوع سنة 1880م."
-]
-},
-{
-"i": 114,
-"t": [
-"شرح «القصيدة الخزرجية» في العروض للدماميني مع كل بيت، من كتاب مطبوع سنة 1885م."
-]
-}
-],last=NEWS.at(-1).i,showNews=all=>{const d=$('dlg'),N=NEWS.filter(x=>all||x.i>(+LS.get('newsSeen')||last-1)).slice(-4).reverse();LS.set('newsSeen',last);if(!N.length)return;d.replaceChildren(el('h2',{},'ما الجديد في هذا التحديث'),el('p',{class:'soft'},'النسخة ',el('bdi',{dir:'ltr'},APP_V.split('-').pop())),el('div',{style:'max-height:56vh;overflow:auto;text-align:start'},...N.map(x=>el('ul',{style:'margin:0;padding-inline-start:20px;display:grid;gap:9px;line-height:1.7'},...x.t.map(t=>el('li',{},t))))),btn('حسنًا',()=>d.close(),'main'));d.onclose=()=>{d.onclose=null};d.showModal()};
+const NEWS=[{"i": 1, "t": ["شرح منظومة البيقوني من كتابك نفسه: بعد إضافة ملف الكتاب اختر «أضف الشرح إلى المتن»، فيظهر مع كل بيت موضع شرحه من صفحات الكتاب مع حواشيه.", "التظليل والملاحظات مشتركة: ما تظلّله أو تكتبه عند البيت يظهر في القارئ، والعكس، ويُحفظ كله في نسخة PDF.", "في موضع الشرح: تكبير بإصبعين، ووضع ليلي، وتراجع، وزر يفتح الكتاب عند الصفحة نفسها.", "شريط بحث في الصفحة الرئيسة بين القرآن وسلسلة الأيام.", "إذا كانت لديك نسخة محفوظة من ملف PDF ثم عدّلته، يعرض التطبيق تحديثها عند الخروج.", "صفحة تنزيل واضحة لتسجيلات المتون المقفلة: البيقونية، والإلبيري، والآجرومية، والألفية.", "هذه النافذة: تظهر مرة واحدة بعد كل تحديث لنسخة التجربة، وتذكر ما تغيّر."]}, {"i": 2, "t": ["الشاطبية: تصحيح الشطر الثاني من بيتين كان مكررًا خطأً، وهما البيت 22 من باب سورة البقرة، والبيت 19 من باب سورة الكهف."]}, {"i": 3, "t": ["صفحة التنزيل صارت لكل كتاب وتسجيل من موقع الشيخ، وفيها رابط الملف نفسه وشرح يناسب جهازك: آيفون أو أندرويد أو حاسوب.", "بعد التنزيل يصبح الزر أخضر، واضغطه لتعود إلى التطبيق.", "شرح التنزيل على الأندرويد أضيف داخل التطبيق وفي المساعدة."]}, {"i": 4, "t": ["المسار الجديد للمتن، تجربة على الآجرومية ومنظومة البيقوني: فعّل المتن بنسختك من كتابه، ثم اختر من «الصوتيات»، ثم من «الشروحات». وما اكتمل يصبح أخضر.", "أُعيد القفل على منظومة البيقوني لتجرّب المسار من بدايته. تقدمك وتظليلك باقيان، وستضيف ملفاتها من جديد.", "بعد التنزيل والعودة تجد زر «أضف الملف» ينتظرك في النافذة نفسها.", "عرض متحرك قصير بعد تفعيل المتن وبعد إضافة الشرح.", "أُخفيت التسجيلات القديمة من المتون كلها في نسخة التجربة، ولم يُحذف تقدمك فيها. القرآن كما هو.", "لإعادة المسار من بدايته: الزر الأحمر «تجربة»، ثم «أعد مسار المتن من بدايته».", "صفحة التنزيل: الملاحظة صارت تحت الزر مباشرة."]}, {"i": 5, "t": ["«استماع فقط» فيه الآن تكرار: كرر كل بيت أو جزء، أو كرر ما اخترته كله، بعدد تحدده أو بلا نهاية."]}, {"i": 6, "t": ["أُعيد القفل على منظومة البيقوني لتجرّب المسار مرة أخرى. تقدمك وتظليلك باقيان.", "الرجوع من سفاري: يحاول الزر الأخضر فتح التطبيق، وإن لم يسمح جهازك عرض لك حركة الرجوع.", "زر «أضف شرحًا» صار بلون يميّزه عن الزر الذي فوقه، مهما كانت السمة.", "«جلسة حفظ حرة» تظهر في المتون المبوّبة فقط."]}, {"i": 7, "t": ["أزرار مسار المتن وصفحة التنزيل بشكل جديد وحركة: الخطوة التالية تلمع، وما اكتمل يُرسم عليه صح أخضر. وتهدأ الحركة بعد ثوانٍ لئلا يسخن الجوال.", "صفحة التنزيل بالأبيض والأسود، وفي أعلاها شعار سمّاع واسمه."]}, {"i": 8, "t": ["الأربعون النووية صارت بالمسار الجديد: مقفلة حتى تفعّلها بنسختك. ويتعرّف التطبيق إلى تسجيلها من صوته نفسه. تقدمك فيها باقٍ.", "«فتح القوي المتين» على الأربعين: اضغطه فيُنزَّل ويُضاف وحده، ويظهر مع كل حديث شرحه من صفحات الكتاب.", "العرض المتحرك جديد كله: إصبع يختار اللون ويظلّل، وإصبعان يكبّران الصفحة، وملاحظة تُكتب وتُحفظ ثم تُفتح.", "نافذة النجاح فيها زر «متابعة» وحده.", "«فعّل المتن» بدل «اذهب إلى الحفظ»، ومعه حركة ينفتح فيها القفل بألوان سمتك.", "في صفحة المتن: النص والصوتيات والشروحات داخل «كل ما يخص المتن»، مطوية، وتلمع إن بقي الشرح.", "الواجهة تجربة: القرآن الكريم، والمتون وفيها كل الأقسام مطوية، والمكتبة.", "شريط السمع والحفظ يمشي الآن بحركة متصلة، بلا تقطيع ولا توقف.", "«كرر كل بيت أو جزء» صار مرة واحدة ما لم تغيّره من إعداداتك."]}, {"i": 9, "t": ["شرح الشيخ عبد المحسن القاسم على الأربعين النووية: أضف ملفه، فيظهر عند كل جزء من الحديث شرحه من صفحات الكتاب مع حواشيه.", "للأربعين قارئ ثانٍ: راشد الحليبة، وفيها 42 حديثًا دون زيادة ابن رجب. تجده في «جرّب القرّاء الآخرين».", "صُحّحت صفحة تنزيل تسجيل عبد الحميد القريو للأربعين."]}, {"i": 10, "t": ["التعرف إلى التسجيلات أُعيد بناؤه: يبحث عن كل باب وحده، فيُقبل ملف الموقع ولو زادت فيه مقدمة أو أبواب. جُرّب على ملفي الأربعين اللذين رُفضا فنجحا.", "صفحة التنزيل تعطيك الملف مباشرة دائمًا: اضغط الزر ضغطة مطوّلة. وإن فتحتها في سفاري صار الزر أخضر وحده.", "متون طالب العلم كلها مقفلة ابتداءً، ولها المسار نفسه.", "أُضيفت شروح الشيخ عبد المحسن القاسم الثلاثة عشر موزّعة على المتون مع حواشيها.", "لا يُتاح تسجيل إلا بعد تجربة فك قفله بملف الموقع نفسه، وما لم يُجرّب مكتوب عليه «قيد التجربة».", "عند اكتمال الملف: الزر الملوّن هو «إغلاق»."]}, {"i": 11, "t": ["أُعيد نص كتاب التوحيد ونص شروط الصلاة من كتاب الشيخ عبد المحسن القاسم بتشكيله، وصُحّحت فيهما آيات كانت ناقصة.", "الانتقال إلى جهاز آخر (في الإعدادات و«تقدمي»): ينتقل المحفوظ والملاحظات والكتب والشروحات والتسجيلات بملف واحد أو ملفين، ولا يُحذف شيء من الجهاز الآخر."]}, {"i": 12, "t": ["«احفظ هذا الحديث» و«احفظ هذه الصفحة»: تختار ربعًا أو نصفًا أو الكل، أو تحدد بنفسك.", "التكرار مع ما قبله بخيارات أوضح: ما قبله مباشرة، أو آخر اثنين إلى خمسة، أو كل ما قبله، أو بدون تكرار. و«سكتة الترديد» اسمها الآن خاصية «دورك» ولونها برتقالي.", "بعد الاستماع يمكنك أن تبدأ حفظ المقدار نفسه.", "الاختبار يسأل من مواضع عشوائية، وعدد الأسئلة ثلث المقدار. وعند الخطأ تحدد موضعه، فيظهر بالأحمر في النص والجلسة وصفحة المصحف حتى تجيب عنه صوابًا.", "المتون لها صفحة وحدها، وعلومها مطوية ابتداءً. والمراجعة اليومية و«ذكّرني» ظاهرتان في الصفحة الرئيسة دائمًا.", "إعدادات التفسير داخل جلسة القرآن: المكتوب يعمل الآن، والمسموع ينتظر التسجيلات."]}, {"i": 13, "t": ["باب القرض من زاد المستقنع: يُكتب آخره كما في الكتاب «إن لم تكن»، ويُسمع كما قرأه القارئ."]}, {"i": 14, "t": ["المتون المقفلة تظهر بأسمائها داخل مستواها، بدل كلمة «قريبًا».", "إن فتحت صفحة التنزيل في سفاري، يشير لك سهم إلى «سمّاع» في أعلى الشاشة لتعود."]}, {"i": 15, "t": ["لون موضع الخطأ يتبع إجابتك: أحمر، ثم برتقالي إذا أصبت، ثم يعود عاديًا إذا أصبت مرة ثانية. وأي خطأ يعيده أحمر."]}, {"i": 16, "t": ["فُتحت كل الأقفال الباقية في المستويات من التمهيدي إلى الثاني: مختصر الأذكار، والأصول الثلاثة، والقواعد الأربع، ونواقض الإسلام، وشروط الصلاة، وكتاب التوحيد، بأصوات القريو والزوري والعيناتي. جُرّب كل قفل بملف الموقع نفسه."]}, {"i": 17, "t": ["أُلغيت روابط archive.org كلها، وصارت التسجيلات من موقع الشيخ عبد المحسن القاسم وحده.", "عادت إلى «قيد التجربة» حتى يُجرّب ملف الموقع: تسجيلات عبد العزيز الصيني كلها، ومنها تحفة الأطفال والواسطية ومتون المستوى الرابع وبلوغ المرام. ومعها زاد المستقنع بصوت ماجد مصطفى وعامر العامري من الموقع."]}, {"i": 18, "t": ["التفسير الميسر المسموع بصوت د. علي عطيف: افتح السورة، ثم «إعدادات التفسير» قبل الجلسة، ونزّل تسجيل السورة وأضفه. البداية بسورتي مريم والفرقان، وبقية السور تتبعهما.", "تختار متى تسمعه: بعد كل آية، أو بعدها مع إعادة الآية، أو بعد المقدار كله، أو وحده.", "سرعة التلاوة منفصلة عن سرعة التفسير."]}, {"i": 19, "t": ["التفسير المسموع: أُضيفت سورتا طه والنمل.", "تكرار التفسير: مع كل تكرار للآية، أو في المرة الأولى فقط. تجده في «إعدادات التفسير».", "من شاشة الحفظ والجلسة تعود إلى الصفحة نفسها في المصحف.", "فُتحت تسجيلات عبد العزيز الصيني من موقع الشيخ: الأصول والقواعد والنواقض وتحفة الأطفال وشروط الصلاة والتوحيد والإلبيري والواسطية والورقات وعنوان الحكم والرحبية والطحاوية."]}, {"i": 20, "t": ["بلوغ المرام كاملًا بصوت عبد العزيز الصيني من موقع الشيخ: 124 بابًا في ملف واحد.", "«متون طالب العلم» صارت أول ما تجده في العلم الشرعي.", "المتون التي لم تُفعَّل بعد يظهر عليها: «معطّل، اضغط للتفعيل»."]}, {"i": 21, "t": ["شرح الأذكار «فتح العزيز الوهاب» صار مربوطًا بالمتن من صفحات الكتاب نفسها: يُنزَّل ويُضاف وحده، ويظهر مع كل حديث شرحه وحواشيه."]}, {"i": 22, "t": ["الشاطبية كاملة: 1173 بيتًا في 78 بابًا، نصها وتشكيلها من تحقيق الشيخ عبد المحسن القاسم، بتسجيلي عبد الغني الفقيه ود. محمود بن حليم من موقعه."]}, {"i": 23, "t": ["زاد المستقنع كاملًا بصوت عامر العامري من موقع الشيخ: 286 بابًا، ونصه كما في تحقيق الشيخ عبد المحسن القاسم."]}, {"i": 24, "t": ["الجزرية على تحقيق الشيخ عبد المحسن القاسم: 107 أبيات في 18 بابًا، بتسعة قرّاء من موقعه.", "الدرة المضية كاملة: 241 بيتًا في 37 بابًا، بثلاثة قرّاء من موقعه.", "شرح الجزرية «اللآلئ الذهبية» مربوط بكل بيت من صفحات الكتاب نفسه، يُنزَّل ويُضاف وحده.", "شروح تضيفها من نسختك وتظهر مع كل بيت: «الوافي» للشاطبية، و«الروضة الندية» للجزرية، و«الإيضاح» للدرة."]}, {"i": 25, "t": ["لا تُنزَّل تلاوات الحصري من التطبيق بعد الآن. في صفحة كل سورة زر يفتح صفحتها في surahquran.com لتنزّلها بنفسك.", "إضافة ملف التلاوة قيد التجربة، وتُتاح بعد التأكد من عملها. أما المصحف والتفسير المكتوب فيعملان كما كانا.", "في كتب الشرح: زر لصفحة تنزيل «الروضة الندية»، وزر لشراء المطبوع من كتب الشيخ عبد الفتاح القاضي."]}, {"i": 26, "t": ["سورة النمل بصوت أحمد طالب بن حميد: نزّل التلاوة من زرها في صفحة السورة، ثم أضف الملف، فتُفتح مع متابعة كل كلمة.", "إذا أضفت أكثر من تلاوة لسورة واحدة، اختر القارئ من صفحتها."]}, {"i": 27, "t": ["التفسير المسموع لسورة الشعراء جاهز، ويُضاف من «إعدادات التفسير» بعد إضافة تلاوتها.", "زر تنزيل التلاوة صار على ملف التلاوة نفسه: اضغطه ضغطة مطوّلة."]}, {"i": 28, "t": ["تفسير السعدي مع التفسير الميسر، من سورة الكهف إلى سورة النمل: افتح التفسير واختر بينهما.", "سورة الشعراء بصوت أحمد طالب بن حميد.", "خانة «القارئ» في أعلى صفحة السورة: اضغطها واختر القارئ.", "روابط مباشرة للكتب بدل زر البحث، وبيان المصدر والحقوق في أعلى صفحة التنزيل."]}, {"i": 29, "t": ["ملف التلاوة وملف التفسير يحملان الاسم نفسه في موقعيهما. صار التطبيق يعرف كل ملف وحده ويضعه في مكانه، ويُكتب حجم الملف المطلوب بجانب زره.", "إن وجدت أكثر من ملف باسم السورة، فاخترها كلها معًا.", "زر «حمّل» بجانب خانة القارئ."]}, {"i": 30, "t": ["المتشابهات في المصحف: الآية المتشابهة مظللة بالأزرق، وموضع الفرق بالبنفسجي، والضغط عليها يعرض مواضعها بألوانها.", "وقت الحفظ: ينبهك التطبيق إذا أشبهت الآية ما سبق في ترتيبك.", "صفحة «المتشابهات» في القرآن الكريم: تصفح واختبار، وملاحظاتك على كل آية.", "زر «رجوع» في كل شاشة، وزر الخلف في المتصفح يعمل مثله.", "المتن الذي لا شرح له يظهر بالأحمر."]}, {"i": 31, "t": ["المصحف كاملًا: صفحات السور كلها، ومتابعة الكلمات عليها.", "تفسير السعدي مكتوب لكل السور.", "تلاوة أحمد طالب بن حميد، وبدر التركي للسور السبع التي ليست له، وتفسير السعدي المسموع: من آخر المصحف إلى سورة السجدة، ويُضاف الباقي تباعًا."]}, {"i": 32, "t": ["المتشابهات من ملف «المتشابهات اللفظية»: 1720 مسألة، مع الضابط، والبيان بزر لمن أراده.", "«نمط المتشابهات» أعلى صفحة المصحف: يعمل ويُغلق، ويبقى كما تركته.", "لا يظهر من المتشابهات إلا ما سبق في ترتيبك.", "مراجعة القرآن صارت اختيارية: حفظ أو متشابهات."]}, {"i": 33, "t": ["اكتملت تلاوة سور القرآن كلها: أحمد طالب بن حميد في 107 سور، وبدر التركي في 7 سور.", "تفسير السعدي المسموع لسور القرآن، ملف لكل سورة.", "ألوان المتشابهات أوضح في المصحف والحفظ."]}, {"i": 34, "t": ["مراجعة المتشابهات بالاستماع: يقف القارئ عند الآية المتشابهة لتذكر مواضعها، ثم تعلّم ما أصبت فيه وتظهر درجتك.", "صُحّحت مواضع تفسير السعدي المسموع. إن أضفت ملف سورة من قبل فأضفه مرة أخرى من إعدادات التفسير.", "صُحّحت مقاطع مكررة وموضع خاطئ في نص السعدي في سورتي آل عمران وص."]}, {"i": 35, "t": ["تحميل بضغطة واحدة: التلاوة والتفسير المسموع معًا في أعلى صفحة السورة، دون ملفات تبحث عنها.", "تحميل القرآن كاملًا من صفحة «القرآن الكريم»، ويكمل من حيث توقف.", "صفحة السورة أبسط: من آية إلى آية، والتكرار والسرعة، ثم «ابدأ الحفظ» أو «ابدأ الاستماع».", "السرعة والتكرار في أعلى الجلسة، وتغيّرهما أثناءها."]}, {"i": 37, "t": ["تجربة: منظومة الإلبيري أُقفلت لتُفتح بزر واحد: «حمّل وابدأ». ومن أراد التحميل اليدوي اختار ملفاته الثلاثة معًا. ولم يُحذف تقدمك.", "مع كل تحميل بيان بالمصدر والحقوق."]}, {"i": 38, "t": ["المتون تُفتح بخطوتين: نزّل الملفات من صفحة واحدة، ثم أضفها كلها معًا.", "في الآيفون تُفتح صفحة التنزيل في سفاري، ومعها سهم يعيدك إلى سمّاع.", "خانة البدء في المتون مثل القرآن: من وإلى والتكرار والسرعة، ثم «ابدأ الحفظ» أو «ابدأ الاستماع».", "«إعدادات أكثر» صارت أوضح: ماذا تحفظ، ثم دورك، ثم التكرار والربط، ثم التفسير المسموع.", "تسجيلات التفسير تُحذف الآن من «تسجيلاتي».", "أسئلة المتشابهات: تختار اللفظ، ثم تكمل الآية وتقرأ التي بعدها. ومعها «اختبرني فيها كلها»."]}, {"i": 39, "t": ["المراجعة وأسئلة نهاية الورد: تكمل الآية أو البيت ثم تقرأ ما بعده، والوقت مفتوح حتى تضغط «أرني الجواب»", "الجواب يُعرض مكتوبًا ويقرؤه القارئ، والسرعة فوق زر «التالي»", "التفسير المكتوب زر أسفل الصفحة، ومقفل دائمًا حتى تفتحه"]}, {"i": 40, "t": ["شرح الأذكار «فتح العزيز الوهاب» يظهر عند فتح المتن، وينزل وحده بعد فتحه"]}, {"i": 41, "t": ["في الجلسة: الموضع الذي يُقرأ أكبر من غيره، وكل الأسطر تتغير مع زري حجم الخط", "أعلى الجلسة: تكرار النطاق، وتكرار الآية أو البيت أو الجزء. والسرعة صارت في زر أسفلها", "باقي أزرار الجلسة داخل «خيارات أكثر»، وهي مقفلة حتى تفتحها"]}, {"i": 42, "t": ["في صفحة المتشابهات زر واحد ينزّل كتبها الثلاثة من مواقعها إلى جهازك"]}, {"i": 43, "t": ["المتشابهات من كتبها: المواضع والضابط من «إعانة الحفاظ»، والسبب من «ملاك التأويل»، وقواعد «الضبط بالتقعيد». تظهر بعد تحميل الكتب بزر واحد", "إرشاد واضح عند الملفات التي تُنزّل من موقع ناشرها"]}, {"i": 44, "t": ["في آخر كل متشابه نوع ضبطه من «إعانة الحفاظ»، وشرحه، وزر يفتح صفحته من كتابك", "تصفّح المتشابهات بحسب نوع الضبط", "المتشابهات تُفتح بملف «إعانة الحفاظ» نفسه، ويُحمّل بزر كتب المتشابهات"]}, {"i": 45, "t": ["يسألك التطبيق بعد أن تتم المقدار: هل حفظته؟", "«تكرار المقدار» و«تكرار الجزء أو البيت أو الآية» في خانة البدء", "الأبواب فوق «كل ما يخص المتن»، وكل القوائم مقفلة وتعود مقفلة إذا خرجت", "المتشابهات والسبب والقواعد تُفتح بملفات كتبها نفسها"]}, {"i": 46, "t": ["كل الآيات، في المتون والتفسير والمتشابهات، بنص المصحف وخطه العثماني"]}, {"i": 47, "t": ["في المصحف: اضغط الآية لتسمعها، واضغطها مطوّلًا لمتشابهاتها أو لتكتب ملاحظة", "نقطة على رقم الآية التي لك عليها ملاحظة، وتُقرأ منها", "ألوان صفحة القرآن والمتشابهات من لون السمة، وبلا تظليل"]}, {"i": 48, "t": ["خانة «القارئ» في أعلى صفحة المتن تعرض كل قرّائه، وتضيف منها تسجيل قارئ آخر.", "في الجلسة: السرعة في الأعلى، والتكرار داخل «خيارات أكثر».", "شريط الموضع يُسحب إلى أي مكان، ومعه زرّا التقديم والتأخير ثلاث ثوانٍ."]}, {"i": 49, "t": ["متون جديدة: طيبة النشر، وناظمة الزهر، وملحة الإعراب، ولامية الأفعال، ومئة المعاني والبيان، والقصيدة الخزرجية، والأرجوزة المئية في السيرة.", "وقصائد: الحائية في السنة، وقصيدة في السنة، والتائية، وقصيدة في فضل أم المؤمنين عائشة.", "منظومة الإلبيري: سبعة قرّاء جدد، تختارهم من خانة «القارئ»."]}, {"i": 50, "t": ["متون جديدة: نخبة الفكر، وكشف الشبهات، ولمعة الاعتقاد، ومقدمة في أصول التفسير، ومختصر قواعد الأسماء والصفات، وبداية السول، وكتاب عمر في القضاء، واعتقاد الإمام الشافعي، واعتقاد الإمام البخاري.", "وألفيات: العراقي في علوم الحديث، والعراقي في السيرة، والسيوطي في علم الأثر، ومرتقى الوصول.", "وفي الفقه والعقيدة: غاية الاختصار لأبي شجاع، وتحفة الملوك، والفتيا الحموية.", "مراجعة المتشابهات بالاستماع: «التالي» مكان «إنهاء»، و«إنهاء» في الأعلى مع الرجوع، والسرعة فوق الأزرار. وعند السؤال يصير مكان «التالي» زر «اعرض المتشابهات».", "والجوال مقفل: زر «التالي» في شاشة القفل يعرض المتشابهات وتُكتب مواضعها، وبضغطة أخرى يتابع.", "خيار جديد: الاستماع إلى المتشابهات بعد السؤال، مع ذكر اسم السورة ورقم الآية.", "مواضع المتشابهات من «إعانة الحفاظ» وحده، و«ملاك التأويل» للسبب فقط."]}, {"i": 51, "t": ["متون جديدة: نزهة النظر، والعمدة في الأحكام وأحاديثها مرقمة، والتدمرية."]}, {"i": 52, "t": ["مراجعة المتشابهات: الزر الثالث، وزر «التالي» في مشغل الجوال، يعرضان المتشابهات عند كل آية متشابهة، ولو قبل أن يتم القارئ الآية. والضغطة التالية تتابع."]}, {"i": 53, "t": ["متون جديدة: أفراد البخاري، وأفراد مسلم. وفي موقع الشيخ تسجيل 18 كتابًا من كتب أفراد مسلم الـ45، وهي الموجودة هنا.", "شروح مربوطة بالمتن من صفحات كتبها: لمعة الاعتقاد، والتدمرية، والحائية، ونخبة الفكر (نزهة النظر)، وألفيتا العراقي والسيوطي في الحديث، وغاية الاختصار، وناظمة الزهر، والأرجوزة المئية. أضف ملف الشرح من «الشروحات» داخل المتن.", "تصحيح مواضع عناوين الأبواب في أوائل الكتب من العمدة وتحفة الملوك."]}, {"i": 54, "t": ["متن جديد: المحرر في أحاديث الأحكام، بقراءة علي العامري.", "شروح جديدة مربوطة بالمتن: كشف الشبهات، ومقدمة في أصول التفسير، ومنحة السلوك بأجزائه الأربعة على تحفة الملوك.", "في الشروح: إذا جاء المتن متصلًا بلا شرح بعده، يظهر معه الشرح الذي يليه."]}, {"i": 55, "t": ["شروح جديدة مربوطة بالمتن: الفتوى الحموية لصالح آل الشيخ، وعمدة الأحكام لسعد الشثري، وشرح ابن عقيل بأجزائه الأربعة على ألفية ابن مالك.", "ضبط مواضع الأبيات في شروح المنظومات، وظهور شرح أبيات لم يكن لها شرح."]}, {"i": 56, "t": ["شروح جديدة مربوطة بالمتن: فقه الإسلام شرح بلوغ المرام لعبد القادر شيبة الحمد بأجزائه العشرة، وشرح الروض المربع لسامي الصقير على زاد المستقنع."]}, {"i": 57, "t": ["بطاقة القرآن الكريم تعرض عدد السور، وبطاقة المتون تعرض عدد المتون الجاهزة وعدد تسجيلاتها.", "خاصية «دورك» في إعدادات الجلسة صار اختيارها واضح القراءة في الوضع الداكن."]}, {"i": 58, "t": ["المتن الذي لم يُفتح تسجيله بعد يُكتب عليه «قيد التطوير» في كل مكان."]}, {"i": 59, "t": ["صفحة القرآن الكريم صارت أربعة خيارات: المصحف، والسور، والمتشابهات، والقراءات (قيد التطوير).", "المصحف كاملًا في 604 صفحات متتابعة، وفوقه فهرس السور ونمط المتشابهات، ويفتح على آخر صفحة وصلت إليها.", "أقسام المتون والمكتبة تبقى مفتوحة وأنت تتصفح، ولا تُقفل إلا إذا عدت إلى الرئيسية."]}, {"i": 60, "t": ["في نافذة المتشابهات خيار «ما سبق إلى حفظك»: اختر بداية حفظك من الناس أو من الفاتحة، وآخر سورة وصلت إليها، فلا يظهر لك إلا ما حفظته.", "متن جديد: إتحاف البرية بتحريرات الشاطبية، بصوت طه الفهد."]}, {"i": 61, "t": ["عجلة الألوان: زر «خلفية سوداء / بيضاء» يبدّل بينهما، وزر «خلفية بلون آخر» يفتح تفاصيل الألوان: الأساسي، والثانوي، والخلفية، والبطاقات، والنص.", "انتقال جديد بين الصفحات مع الألوان: سرب طيور هادئ يتغيّر بلون التطبيق. ولكل سمة انتقالها الخاص كما هو.", "في «تسجيلاتي» تفصيل لحجم التطبيق في جهازك، وتُزال النسخ غير المستعملة تلقائيًا."]}, {"i": 62, "t": ["الموجات حول الشعار تكمل حتى تختفي ثم تهدأ، ولا تقف في منتصفها."]}, {"i": 63, "t": ["نمط توفير الطاقة في الإعدادات: يوقف الحركات والخلفية المتحركة، ويترك الشاشة تنطفئ أثناء الاستماع.", "آخر سورة وصلت إليها تتجدد تلقائيًا مع كل موضع تحفظه، وتتغير معها المتشابهات المعروضة.", "الطيور أكثر وأسرع، من اليمين ومن اليسار.", "المتن المفعّل صار بحجم غيره في القوائم."]}, {"i": 64, "t": ["أزرار المسح والملاحظة والتراجع في الشرح صارت واضحة مع كل الألوان."]}, {"i": 65, "t": ["أعمدة الصوت والشعار تتساوى في الطول ثم تهدأ.", "الطيور في اتجاه واحد: من اليسار إلى اليمين عند التقدم، ومن اليمين إلى اليسار عند الرجوع.", "بطاقات مستويات «متون طالب العلم» صارت بحجم بقية المتون."]}, {"i": 66, "t": ["توفير الطاقة: لا انتقالات في أي مكان، حتى عند فتح الإعدادات، وتبقى افتتاحية السمة عند فتح التطبيق."]}, {"i": 67, "t": ["التكرار صار في «إعدادات أكثر» وحدها، وفيها زران: «إعدادات الحفظ» و«إعدادات الاستماع»، ولكل منهما تكراره الخاص.", "خانة «دورك» صارت واضحة مع كل السمات."]}, {"i": 68, "t": ["كل متن مكتوب تحته وصفه وعدد أبوابه، وكل مستوى مكتوب تحته متونه.", "المتون المفعّلة لونها أفتح، والمغلقة لونها أغمق، والضغط على المغلق يفتح صفحة التفعيل."]}, {"i": 69, "t": ["شاشة الجلسة صارت في صفحة واحدة بلا تمرير، إلا إذا فتحت الشرح.", "السرعة زر صغير في الأعلى يمينًا، والأزرار العلوية والعنوان أصغر.", "التوهج يتحرك خلف الكلمة وحده، ولا يمس الحروف ولا التشكيل.", "عند الانتقال من موضع إلى الذي بعده يكبر الموضع الجديد ويتوسط الشاشة، ويخفت ما فوقه وما تحته.", "أُزيل «وضع السيارة»، فشاشة الجلسة صارت تغني عنه."]}, {"i": 70, "t": ["البيت الأول والأخير يتوسطان الشاشة كغيرهما."]}, {"i": 71, "t": ["شاشة الحفظ والاستماع تتبع لون التطبيق: إن كانت الخلفية فاتحة صارت الشاشة فاتحة وخطها داكنًا."]}, {"i": 73, "t": ["المتن المغلق يُكتب بجانب اسمه «اضغط للتفعيل»."]}, {"i": 74, "t": ["الانتقال بين الصفحات موحّد: التقدم من اليسار إلى اليمين، والرجوع من اليمين إلى اليسار، والصفحة تنتقل مع حركة اللون أو السمة.", "للأزرار كلها حركة عند الضغط."]}, {"i": 75, "t": ["«الأقلام» فوق المصحف: أربعة ألوان للتظليل، وتستطيع أن تزيدها إلى سبعة وتغيّر كل لون من «دائرة الألوان».", "الممحاة والتراجع، والملاحظة بلون تختاره، وعلامتها على أول الآية."]}, {"i": 76, "t": ["شرح مقدمة التفسير للشيخ صالح آل الشيخ ينزل وحده بعد فتح المتن، بلا خطوات يدوية."]}, {"i": 77, "t": ["شرح عمدة الأحكام للشيخ سعد الشثري ينزل وحده من دار الإسلام بعد فتح المتن."]}, {"i": 78, "t": ["منظومة البيقوني مفتوحة دون ملفات، ويُسمع تسجيلها من موقعه مباشرة.", "القصيدة الحائية مفتوحة كذلك بصوت رشيد الشيظمي، وشرحها «الدر المنضود» يُقرأ من شبكة الألوكة دون حفظه في جهازك.", "في صفحة كل منهما خانة «الاستماع»: بالإنترنت، أو من جهازك بعد تحميل التسجيل."]}, {"i": 79, "t": ["التكرار في كل المتون صار متصلًا: لا يُسمع أول البيت التالي، ولا يُقتطع أول البيت المعاد، ونغمة «دورك» حاضرة دائمًا.", "شرح البيت الأول من القصيدة الحائية ظاهر الآن مع شرح الثاني.", "الصفحة تبقى في مكانها عند اختيار «بالإنترنت» أو «تحميل»، وعند وضع علامة الحفظ.", "الصوت يُجهَّز عند فتح المتن فيبدأ أسرع، وأزرار الشاشة المقفلة تبقى عاملة بعد الإيقاف مدة نصف ساعة."]}, {"i": 80, "t": ["متون المستويات من التمهيدي إلى الرابع تُفتح الآن بكتاب المتن وشرحه فقط، والتسجيل يُسمع بالإنترنت من موقعه، ولك أن تحمّله.", "الكتاب الواحد يفتح كل متون مستواه، فلا يُطلب منك مرة أخرى.", "اختيار أي قارئ معدّ من القائمة يعمل فورًا دون إضافة ملف.", "حذف التسجيل من جهازك لا يغلق المتن، بل يعود إلى الاستماع بالإنترنت."]}, {"i": 81, "t": ["المتشابهات محدّثة بألوانها وتظليلها: اللفظ المبدّل مظلّل بالأحمر، والمشترك أزرق، والزيادة خضراء."]}, {"i": 82, "t": ["المتفق عليه: ثلاثة أجزاء في 1130 بابًا، بصوت د. محمد الشاذلي.", "الأذكار والآداب بصوت عبد العزيز الصيني.", "رشيد الشيظمي قارئ جديد للبيقونية وتحفة الأطفال وعنوان الحكم والرحبية، بالإنترنت أو بالتحميل بضغطة."]}, {"i": 83, "t": ["ملحة الإعراب بصوت رشيد الشيظمي.", "الأذكار والآداب تُسمع بالإنترنت بعد إضافة كتابها.", "عناوين الأبواب التي كانت ناقصة في أفراد البخاري وأفراد مسلم اكتملت."]}, {"i": 84, "t": ["وضع نهاري ووضع ليلي لكل لون وكل سمة، من الإعدادات: نهاري، ليلي، أو تلقائي يتبع جهازك."]}, {"i": 85, "t": ["حركة السمات أصبحت دورات: تأتي الأوراق ونحوها مجموعة، ثم تخرج كلها وتقف الصورة ثوانيَ قبل المجموعة التالية، لتخفيف حرارة الجوال.", "انتقال سمة الصحراء: عاصفة رملية فقط."]}, {"i": 86, "t": ["المفضلة: اضغط النجمة في أعلى صفحة السورة أو المتن أو الباب أو الكتاب، وتجدها كلها في «المفضلة» بالصفحة الرئيسة."]}, {"i": 87, "t": ["بقية المتون تُسمع بالإنترنت من موقعها بعد إضافة كتاب المتن وحده، ومعها الجزرية والدرة والشاطبية وبلوغ المرام والزاد والمتفق عليه. ومن أراد التسجيل في جهازه يحمّله كما كان."]}, {"i": 88, "t": ["«جولة في التطبيق» بدل الدليل: تمرّ على شاشات سمّاع نفسها، وتضيء كل زر وتشرحه، من القرآن والمتون إلى الإعدادات. وتظهر وحدها للمستخدم الجديد."]}, {"i": 89, "t": ["الشروح من دار الإسلام والألوكة وموسوعة القرآن: تُقرأ بالإنترنت مع المتن دون حفظها في جهازك، أو تُحمّل بضغطة.", "طيبة النشر تُسمع بالإنترنت، وإتحاف البرية يُحمّل بضغطة."]}, {"i": 90, "t": ["ثلاث سمات جديدة بمشاهد واقعية: الغروب على البحر، وجبال الفجر، ومطر على النافذة. وكثبان الصحراء صارت واقعية.", "التصميم الافتراضي النهاري بلون جديد: أبيض ونعناعي وزمردي."]}, {"i": 91, "t": ["نمط المتشابهات في الحفظ والاستماع: يقف القارئ بعد الآية المتشابهة بتنبيه، ثم «التالي» يعرض متشابهاتها، ثم يقرؤها، ثم يكمل. ويعمل من مشغل الجوال.", "الأقلام أسهل: اضغط الكلمة لتظللها، أو اضغط مطوّلًا ثم اسحب لتظلل أكثر. والصفحة تُمرَّر بإصبعك كالمعتاد."]}, {"i": 92, "t": ["ثلاثة متون جديدة: قصيدة أبي طاهر السِّلفي بأربعة قراء، ونصيحة ابن دقيق العيد لقاضي إخميم، ومختصر سيرة رسول الله ﷺ للقزويني.", "زاد المستقنع وألفية ابن مالك يُفتحان الآن بكتابيهما من موقع الشيخ عبد المحسن القاسم."]}, {"i": 93, "t": ["ملف المتشابهات الجديد: مواضع أكثر، ومسائل من «فنون الأفنان» ومن مقارنة المصحف.", "في المصحف: اللفظ المتكرر بالأخضر، واللفظ المفرد بالأصفر الداكن.", "سرعة 0.85، وبجانب اسم كل متن منظوم أنه منظومة أو قصيدة."]}, {"i": 94, "t": ["ثلاثون تسجيلًا جديدًا من موقع الشيخ عبد المحسن القاسم: عشرة قرّاء لعنوان الحكم، وأحد عشر لمنظومة البيقوني، وسبعة لنواقض الإسلام، واثنان للقواعد الأربع."]}, {"i": 95, "t": ["المتشابهات: تظهر الآن مسائل الملف كلها، ومنها ما ذُكر في «ملاك التأويل».", "تحفة الأطفال باثني عشر قارئًا آخرين، وشرح «عون البديع» لمئة المعاني والبيان."]}, {"i": 96, "t": ["خمسون تسجيلًا جديدًا من موقع الشيخ عبد المحسن القاسم: الرحبية (9)، والآجرومية (7)، والأرجوزة المئية (6)، وقصيدة أم المؤمنين عائشة (6)، والورقات (4)، والحائية (4)، والطحاوية والتائية وشروط الصلاة والأصول الثلاثة (3 لكل متن)، ومئة المعاني وقصيدة في السنة."]}, {"i": 97, "t": ["أحد عشر تسجيلًا جديدًا: الأربعون النووية مع زيادات ابن رجب بستة قرّاء، والعقيدة الواسطية بثلاثة، وكتاب التوحيد باثنين."]}, {"i": 98, "t": ["اثنا عشر تسجيلًا جديدًا: ألفية ابن مالك (2)، وألفية العراقي في السيرة (2)، ونخبة الفكر (2)، ومختصر الأذكار والآداب (2)، وتسجيل لكل من ألفية العراقي في علوم الحديث، ومرتقى الوصول، وملحة الإعراب، والخزرجية."]}, {"i": 99, "t": ["السير والتراجم في «المكتبة»: 119 حلقة مسموعة عن الصحابة والصحابيات والتابعين والعشرة المبشرين بالجنة. تكمل من حيث وقفت."]}, {"i": 100, "t": ["أربعة متون جديدة بصوت رشيد الشيظمي، تُسمع بضغطة: مقصورة ابن دريد، ولامية ابن الوردي، ونظم الآجرومية، ونظم الورقات للعمريطي.", "شرح مقصورة ابن دريد يظهر مع كل بيت."]}, {"i": 101, "t": ["المزامنة بين الأجهزة: محفوظك ومراجعاتك وملاحظاتك تتبعك في أجهزتك كلها برمز واحد، بلا حساب. من الإعدادات، ثم «المزامنة بين الأجهزة»."]}, {"i": 102, "t": ["المتشابهات: أحدث نسخة من الملف، والسبب من «ملاك التأويل» يُفتح مباشرة دون تحميل الكتاب."]}, {"i": 103, "t": ["المزامنة تعمل وحدها كلما فتحت التطبيق أو حدّثت الصفحة."]}, {"i": 104, "t": ["زر «اعرف أكثر» بجانب نمط المتشابهات والمزامنة و«دورك» وغيرها، يشرح كل واحدة باختصار.", "السمات أصبحت بوضع واحد، والنهاري والليلي للألوان."]}, {"i": 105, "t": ["في قائمة المتون: اللون الأحمر لما ليس له تسجيل بعد، والبرتقالي الخفيف لما ليس له شرح."]}, {"i": 106, "t": ["زر «عرض وجهين» في المصحف وصفحة السورة، يعرض الصفحتين المتقابلتين معًا."]}, {"i": 107, "t": ["تفسير السعدي المسموع صار يأتي بعد كل آية فسّرها وحدها في السور كلها، وإذا فُسّرت آيات معًا ظهر سطر يبيّن موضع تفسيرها.", "أسهم لوحة المفاتيح تقلّب صفحات المصحف وتنقلك بين الآيات.", "ثلاثة قراء جدد لـ«الأذكار والآداب»."]}, {"i": 108, "t": ["في المتشابهات: «اعرض الآيات كاملة»، و«اعرض باقي المتشابهات» لما كان خارج حفظك، بخلفية برتقالية."]}, {"i": 109, "t": ["لوّن خلفية أي موضع متشابه لتفرّقه عن غيره: اضغط القطرة عليه، أو اضغطه مطوّلًا."]}, {"i": 110, "t": ["البحث في القرآن كله من صفحة المصحف: الآيات والتفسير وأسماء السور، وبجانبه زر «فهرس».", "ثلاثة قراء جدد لـ«العمدة في الأحكام»."]}, {"i": 111, "t": ["قراء جدد: طه الفهد لسبعة متون، منها ألفية ابن مالك وألفيتا العراقي والسيوطي، وماجد مصطفى لـ«زاد المستقنع»."]}, {"i": 112, "t": ["قارئان جديدان لـ«بلوغ المرام»: راشد الحليبة وسيف الرحمن شاهين."]}, {"i": 113, "t": ["متن جديد: «الدرة البهية» في النحو، ومعه شرحه مع كل بيت.", "شرح «الأذكار والآداب» يظهر الآن مع الأبواب الموجودة في كتاب «فتح العزيز الوهاب».", "شرح «لامية ابن الوردي» للقناوي مع كل بيت، من كتاب مطبوع سنة 1880م."]}, {"i": 114, "t": ["شرح «القصيدة الخزرجية» في العروض للدماميني مع كل بيت، من كتاب مطبوع سنة 1885م."]}, {"i": 115, "t": ["سماع القرآن من الإنترنت: افتح أي سورة، وابدأ الاستماع أو الحفظ مباشرة دون تحميل. ومن أراد سماعها دون إنترنت فيحمّلها كما كان.", "شروح جديدة: «كتاب عمر في القضاء»، و«اعتقاد البخاري»، و«نظم الورقات»، و«نزهة النظر».", "قرّاء جدد للشاطبية: عبد الرشيد صوفي، ومشاري العفاسي، وياسر سلامة. و«طيبة النشر» بصوت ياسر المزروعي إلى آخر سورة البقرة."]}],last=NEWS.at(-1).i,showNews=all=>{const d=$('dlg'),N=NEWS.filter(x=>all||x.i>(+LS.get('newsSeen')||last-1)).slice(-4).reverse();LS.set('newsSeen',last);if(!N.length)return;d.replaceChildren(el('h2',{},'ما الجديد في هذا التحديث'),el('p',{class:'soft'},'النسخة ',el('bdi',{dir:'ltr'},APP_V.split('-').pop())),el('div',{style:'max-height:56vh;overflow:auto;text-align:start'},...N.map(x=>el('ul',{style:'margin:0;padding-inline-start:20px;display:grid;gap:9px;line-height:1.7'},...x.t.map(t=>el('li',{},t))))),btn('حسنًا',()=>d.close(),'main'));d.onclose=()=>{d.onclose=null};d.showModal()};
 if(+LS.get('newsSeen')!==last){const iv=setInterval(()=>{if($('dlg').open||ses||view!=='lib'||busy||document.hidden||$('intro')||$('trip'))return;clearInterval(iv);showNews()},900)}
 document.body.append(btn('تجربة',tools,'',{id:'dvb','aria-label':'أدوات نسخة المطوّر','data-notr':''}))}
 
