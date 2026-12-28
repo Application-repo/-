@@ -224,6 +224,8 @@ m0805tahaalfahd:['ألفية العراقي في علوم الحديث','طه ا
 m0826tahaalfahd:['ناظمة الزهر','طه الفهد','','16','https://alfiqh.net/?s=%D9%86%D8%A7%D8%B8%D9%85%D8%A9%20%D8%A7%D9%84%D8%B2%D9%87%D8%B1%20%D8%B7%D9%87%20%D8%A7%D9%84%D9%81%D9%87%D8%AF'],
 m0603tahaalfahd:['ألفية ابن مالك','طه الفهد','','20','https://alfiqh.net/%d9%85%d8%aa%d9%88%d9%86-%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%b7%d9%87-%d8%a7%d9%84%d9%81%d9%87%d8%af/'],
 m0602maajidmustafa:['زاد المستقنع','ماجد مصطفى','MaajidMustafa/0602Zaad_MaajidMustafa','172'],
+m0601raashidalhulaybah:['بلوغ المرام','راشد الحليبة','RaashidAlHulaybah/0601Buloogh_RaashidAlHulaybah','216'],
+m0601sayfalrahmaanshaaheen:['بلوغ المرام','سيف الرحمن شاهين','SayfAlRahmaanShaaheen/0601Buloogh_SayfAlRahmaanShaaheen','286'],
 shf:['الشاطبية','عبد الغني الفقيه','AbdulGhaniSaadiqAlFaqeeh/0814AsShaatibiyyah_AbdulGhaniSaadiqAlFaqeeh','74'],
 sh:['الشاطبية','د. محمود بن حليم','MahmudHaleem/0814AsShaatibiyyah_MahmudHaleem','72']};
 /* ملفات الكتب كما هي في موقع الشيخ. اسم الصفحة هو اسم الملف بحروف صغيرة، وما اختلف مذكور هنا */
