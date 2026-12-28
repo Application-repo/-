@@ -216,6 +216,14 @@ m0101sayfalrahmaanshaaheen:['الأذكار والآداب','سيف الرحمن
 m0802raashidalhulaybah:['العمدة في الأحكام','راشد الحليبة','RaashidAlHulaybah/0802AlUmdatuFilAhkaam_RaashidAlHulaybah','86'],
 m0802abdullaharraashid:['العمدة في الأحكام','عبد الله الراشد','AbdullahArRaashid/0802AlUmdatuFilAhkaam_AbdullahArRaashid','87'],
 m0802usaamahabuzayd:['العمدة في الأحكام','د. أسامة أبو زيد','UsaamahAbuZayd/0802AlUmdatuFilAhkaam_UsaamahAbuZayd','103'],
+mbqtahaalfahd:['منظومة البيقوني','طه الفهد','','1','https://alfiqh.net/%d9%82%d8%b1%d8%a7%d8%a1%d8%a9-%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%84%d9%85%d8%aa%d9%88%d9%86-%d8%b9%d9%84%d9%85-%d8%a7%d9%84%d8%ad%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d9%89/'],
+m0817tahaalfahd:['قصيدة في فضل أم المؤمنين عائشة','طه الفهد','','1','https://alfiqh.net/%d9%82%d8%b1%d8%a7%d8%a1%d8%a9-%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%84%d9%85%d8%aa%d9%88%d9%86-%d8%a7%d9%84%d8%b9%d9%82%d9%8a%d8%af%d8%a9-%d8%b7%d9%87-%d8%a7%d9%84%d9%81%d9%87%d8%af/'],
+m0810tahaalfahd:['لامية الأفعال','طه الفهد','','5','https://alfiqh.net/%d9%85%d8%aa%d9%88%d9%86-%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%b7%d9%87-%d8%a7%d9%84%d9%81%d9%87%d8%af/'],
+m0808tahaalfahd:['ألفية السيوطي في علم الأثر','طه الفهد','','16','https://alfiqh.net/%d9%82%d8%b1%d8%a7%d8%a1%d8%a9-%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%84%d9%85%d8%aa%d9%88%d9%86-%d8%b9%d9%84%d9%85-%d8%a7%d9%84%d8%ad%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d9%89/'],
+m0805tahaalfahd:['ألفية العراقي في علوم الحديث','طه الفهد','','17','https://alfiqh.net/%d9%82%d8%b1%d8%a7%d8%a1%d8%a9-%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%84%d9%85%d8%aa%d9%88%d9%86-%d8%b9%d9%84%d9%85-%d8%a7%d9%84%d8%ad%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d9%89/'],
+m0826tahaalfahd:['ناظمة الزهر','طه الفهد','','16','https://alfiqh.net/?s=%D9%86%D8%A7%D8%B8%D9%85%D8%A9%20%D8%A7%D9%84%D8%B2%D9%87%D8%B1%20%D8%B7%D9%87%20%D8%A7%D9%84%D9%81%D9%87%D8%AF'],
+m0603tahaalfahd:['ألفية ابن مالك','طه الفهد','','20','https://alfiqh.net/%d9%85%d8%aa%d9%88%d9%86-%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%b7%d9%87-%d8%a7%d9%84%d9%81%d9%87%d8%af/'],
+m0602maajidmustafa:['زاد المستقنع','ماجد مصطفى','MaajidMustafa/0602Zaad_MaajidMustafa','172'],
 shf:['الشاطبية','عبد الغني الفقيه','AbdulGhaniSaadiqAlFaqeeh/0814AsShaatibiyyah_AbdulGhaniSaadiqAlFaqeeh','74'],
 sh:['الشاطبية','د. محمود بن حليم','MahmudHaleem/0814AsShaatibiyyah_MahmudHaleem','72']};
 /* ملفات الكتب كما هي في موقع الشيخ. اسم الصفحة هو اسم الملف بحروف صغيرة، وما اختلف مذكور هنا */
