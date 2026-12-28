@@ -8,7 +8,7 @@ small{display:block;color:light-dark(#555,#aaa);font-size:14px;line-height:1.4}i
 <button class="g" id="b"></button><progress id="p" value="0" max="1"></progress><p role="status" id="m"></p><p role="status" id="w"></p>
 <button class="r" id="u" hidden>أعد التنزيل</button>
 <details><summary>القائمة</summary><p>للملف الذي لم ينزل: اضغط على اسمه.</p><ul id="l"></ul></details></main><script>
-const F=[["g", "نظم الآجرومية، ياسر النشمي", "https://islamhouse.com/ar/audios/322416/", "mp3", [8, 0]]],D=[],R=[],P=[["زاد المستقنع، عبد العزيز الصيني", "https://a-alqasim.com/sounds-explain/0602zaadalqasim_abdulazizassini/"]],$=i=>document.getElementById(i),W=t=>new Promise(k=>setTimeout(k,t)),KEY='want2',N=1000;
+const F=[],D=[],R=[],P=[["زاد المستقنع، عبد العزيز الصيني", "https://a-alqasim.com/sounds-explain/0602zaadalqasim_abdulazizassini/"]],$=i=>document.getElementById(i),W=t=>new Promise(k=>setTimeout(k,t)),KEY='want2',N=1000;
 let S={};try{S=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}S.d=S.d||{};S.x=S.x||[];S.l=S.l||[];const sv=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const li={},row=(n,u)=>{const l=document.createElement('li'),a=document.createElement('a');a.textContent=n.replace(/\.(mp3|zip|pdf)$/,'');a.href=u;a.target='_blank';a.rel='noreferrer';l.append(a);li[u]=l;$('l').append(l)};
 D.forEach(x=>row(x[1],x[2]));F.forEach(x=>row(x[1],x[2]));P.forEach(x=>row(x[0],x[1]));R.forEach(x=>row(x[0]+'، '+x[1],x[2]));
