@@ -250,3 +250,4 @@ Z.x_s_bukhari=['اعتقاد البخاري مع حاشيته، محمد زيا�
 Z.x_s_waraqat=['فواتح البركات، شرح نظم الورقات','https://www.alukah.net/Books/Files/Book_5689/BookFile/fawteh.pdf','https://www.alukah.net/Books/Files/Book_5689/BookFile/fawteh.pdf'];
 Z.x_s_nuzhaf=['نزهة النظر بتعليقات عبد الله الرحيلي','https://www.alukah.net/Books/Files/Book_13353/BookFile/nuzhat_alnazar_mae_jme.pdf','https://www.alukah.net/library/0/151154/'];
 Z.x_s_murtaqa=['نيل السول على مرتقى الوصول للولاتي، طبعة 1327هـ','https://archive.org/download/feqh-04/3756--1327.zip','https://archive.org/details/feqh-04'];
+Z.x_s_hazmi=['الشرح المختصر على نظم الآجرومية، أحمد الحازمي','https://saaid.org/book/21/15335.pdf','https://saaid.org/book/21/15335.pdf'];
