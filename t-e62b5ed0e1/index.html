@@ -2858,6 +2858,8 @@ const znSoon=(ms=25e3)=>{if(!znCode())return;clearTimeout(znT);znT=setTimeout(()
 document.addEventListener('visibilitychange',()=>{if(!znCode())return;if(document.hidden){clearTimeout(znT);znRun()}else znSoon(1200)});addEventListener('online',()=>znSoon(1500));
 /* مع كل فتح للتطبيق أو تحديث للصفحة: مزامنة وحدها، وإن تعذّرت أُعيدت بعد قليل */
 setTimeout(async function go(n=0){if(!znCode())return;if(!db||!lib.length){if(n<60)setTimeout(go,300,n+1);return}if(!await znRun()&&znE==='net'&&navigator.onLine)znSoon(8e3)},700);
+/* وكل خمس دقائق ما دام التطبيق ظاهرًا، ولا تقطع جلسة */
+setInterval(()=>{if(znCode()&&!document.hidden&&navigator.onLine&&!(ses&&!ses.done)&&Date.now()-(+LS.get('syncat')||0)>24e4)znRun()},3e5);
 const znWhen=()=>{const t=+LS.get('syncat');if(!t)return'لم تكتمل أول مزامنة بعد.';const m=Math.round((Date.now()-t)/6e4);return'آخر مزامنة: '+(m<1?'الآن':m<60?'قبل '+numU(m,{one:'دقيقة',two:'دقيقتين',pl:'دقائق',acc:'دقيقة'}):new Date(t).toLocaleString('ar',{day:'numeric',month:'long',hour:'numeric',minute:'2-digit',numberingSystem:'latn'}))},
  znWhy=()=>({auth:'الرمز غير صحيح.',size:'بياناتك أكبر من الحد المتاح.',many:'أُنشئت رموز كثيرة من شبكتك اليوم. حاول غدًا.'})[znE]||'تعذّر الاتصال بخادم المزامنة. تأكد من الإنترنت، وتقدمك محفوظ في جهازك.';
 function znDlg(){const d=$('dlg');d.onclose=()=>{d.onclose=null;if(znNew&&!ses){znNew=false;showLib()}};const say=el('p',{class:'soft',role:'status'}),W={style:'width:100%;margin-top:10px'},shut=btn('إغلاق',()=>d.close(),'cls',W);
@@ -2870,7 +2872,7 @@ function znDlg(){const d=$('dlg');d.onclose=()=>{d.onclose=null;if(znNew&&!ses){
     d.replaceChildren(el('h2',{},'اكتب الرمز'),i,say,go,btn('رجوع',off,'',W));i.focus()};
   znCode()?on():off();if(!d.open)d.showModal()}
 /* التحديث: الملف الصغير version.json يقول وش آخر نسخة */
-const APP_V='2026.12.22-25-dev492';
+const APP_V='2026.12.22-25-dev493';
 let swReg=null;
 if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('t-e62b5ed0e1/sw.js').then(r=>{swReg=r}).catch(()=>{});
 async function checkUpdate(loud){let v=null;
