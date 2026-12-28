@@ -210,6 +210,9 @@ szmq:['مقصورة ابن دريد','رشيد الشيظمي','','15','https://
 szwd:['لامية ابن الوردي','رشيد الشيظمي','','3','https://archive.org/details/shaydzmi4'],
 szaj:['نظم الآجرومية','رشيد الشيظمي','','7','https://archive.org/details/nathm_ajroumiah'],
 szwq:['نظم الورقات','رشيد الشيظمي','','11','https://archive.org/details/shaydzmi79'],
+m0101abdulhamidabdullahghraio:['الأذكار والآداب','عبد الحميد القريو','AbdulHamidAbdullahGhraio/0101AlAthkaar_AbdulHamidAbdullahGhraio','37'],
+m0101umaribraheemkhalil:['الأذكار والآداب','عمر إبراهيم خليل','UmarIbraheemKhalil/0101AlAthkaar_UmarIbraheemKhalil','41'],
+m0101sayfalrahmaanshaaheen:['الأذكار والآداب','سيف الرحمن شاهين','SayfAlRahmaanShaaheen/0101AlAthkaar_SayfAlRahmaanShaaheen','45'],
 shf:['الشاطبية','عبد الغني الفقيه','AbdulGhaniSaadiqAlFaqeeh/0814AsShaatibiyyah_AbdulGhaniSaadiqAlFaqeeh','74'],
 sh:['الشاطبية','د. محمود بن حليم','MahmudHaleem/0814AsShaatibiyyah_MahmudHaleem','72']};
 /* ملفات الكتب كما هي في موقع الشيخ. اسم الصفحة هو اسم الملف بحروف صغيرة، وما اختلف مذكور هنا */
