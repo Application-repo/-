@@ -206,6 +206,10 @@ m0805almahdibalqadi:['ألفية العراقي في علوم الحديث','د.
 m0807abdulazizassini:['ألفية العراقي في السيرة','عبد العزيز الصيني','AbdulAzizAsSini/0807AlfiyyahAlIraaqiSeerah_AbdulAzizAsSini','49'],
 m0807almahdibalqadi:['ألفية العراقي في السيرة','د. المهدي بلقادي','AlMahdiBalqadi/0807AlfiyyahAlIraaqiSeerah_AlMahdiBalqadi','55'],
 m0828almahdibalqadi:['مرتقى الوصول إلى علم الأصول','د. المهدي بلقادي','AlMahdiBalqadi/0828MurtaqalWusool_AlMahdiBalqadi','44'],
+szmq:['مقصورة ابن دريد','رشيد الشيظمي','','15','https://archive.org/details/shaydzmi144'],
+szwd:['لامية ابن الوردي','رشيد الشيظمي','','3','https://archive.org/details/shaydzmi4'],
+szaj:['نظم الآجرومية','رشيد الشيظمي','','7','https://archive.org/details/nathm_ajroumiah'],
+szwq:['نظم الورقات','رشيد الشيظمي','','11','https://archive.org/details/shaydzmi79'],
 shf:['الشاطبية','عبد الغني الفقيه','AbdulGhaniSaadiqAlFaqeeh/0814AsShaatibiyyah_AbdulGhaniSaadiqAlFaqeeh','74'],
 sh:['الشاطبية','د. محمود بن حليم','MahmudHaleem/0814AsShaatibiyyah_MahmudHaleem','72']};
 /* ملفات الكتب كما هي في موقع الشيخ. اسم الصفحة هو اسم الملف بحروف صغيرة، وما اختلف مذكور هنا */
@@ -217,3 +221,6 @@ const Y={'083102qasidahfissunnah':'083102pdf','083201bidayatussul':'083201pdf','
 /* سهم الرجوع إلى سمّاع في الآيفون: زر «سمّاع» الصغير يكون في زاوية الشاشة العليا */
 function coach(rtl){document.getElementById('co')?.remove();const o=document.createElement('div');o.id='co';o.setAttribute('role','dialog');o.setAttribute('aria-label','الرجوع إلى سمّاع');o.innerHTML=`<style>#co{position:fixed;inset:0;z-index:99;background:rgb(6 8 10/.95);color:#fff;font:19px/1.6 system-ui,-apple-system,sans-serif;animation:cof .25s both}#co svg{position:absolute;top:6px;${rtl?'right':'left'}:10px;width:150px;height:170px;${rtl?'transform:scaleX(-1)':''}}#co path{fill:none;stroke:#ffd34d;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}#co .g{animation:cob .7s ease-in-out infinite alternate}#co .x{position:absolute;top:178px;inset-inline:24px;text-align:center}#co b{display:block;font-size:27px;line-height:1.4;margin-bottom:8px}#co i{font-style:normal;display:inline-block;background:#fff;color:#111;border-radius:9px;padding:0 10px}#co button{margin-top:22px;min-height:52px;padding:8px 30px;border:2px solid #fff;border-radius:16px;background:none;color:#fff;font:inherit;font-weight:700}@keyframes cof{from{opacity:0}}@keyframes cob{from{transform:translate(9px,11px)}}@media(prefers-reduced-motion:reduce){#co,#co .g{animation:none}}</style><svg viewBox="0 0 150 170" aria-hidden="true"><g class="g"><path d="M118 158C126 96 96 46 34 22"/><path d="M66 10L28 19L48 54"/></g></svg><div class="x"><b>اضغط <i>سمّاع</i> هنا</b>كلمة صغيرة في زاوية الشاشة، تعيدك إلى التطبيق.<br>وإن لم تجدها فافتح سمّاع من الشاشة الرئيسية.<br><button type="button">فهمت</button></div>`;
   o.onclick=()=>o.remove();document.body.append(o);o.querySelector('button').focus({preventScroll:true})}
+/* كتب من مواقع أخرى: [الاسم، الملف، صفحته] */
+const Z={};
+Z.x_s_maqsura=['شرح مقصورة ابن دريد، طبعة 1355هـ','https://archive.org/download/AAlexandrina-119585/119585_%D8%B4%D8%B1%D8%AD_%D9%85%D9%82%D8%B5%D9%88%D8%B1%D8%A9_%D8%A7%D8%A8%D9%86_%D8%AF%D8%B1%D9%8A%D8%AF_%D8%A7%D8%AD%D8%AA%D9%88%D8%AA_%D8%A7%D8%BA%D8%B1%D8%A7%D8%B6%D8%A7_%D8%AD%D8%AC%D8%A9_%D9%85%D9%86_%D9%81%D9%86%D9%88%D9%86_%D8%A7%D9%84%D8%B4%D8%B9%D8%B1_%D9%88%D8%A7%D9%84%D8%BA%D8%B2%D9%84.pdf','https://archive.org/details/AAlexandrina-119585'];
