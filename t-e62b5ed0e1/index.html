@@ -1855,7 +1855,7 @@ let MU=null,muP=null,muBy=null,MUK='';const muMap=(E,f)=>{const m=new Map();E.fo
 muDiff=own=>'نسختك من «'+MUB.find(b=>b.own===own).t.split('،')[0]+'» تختلف عن النسخة المعتمدة. نزّل الكتاب من مصدره كما هو، ثم أعد المحاولة.',muKey=()=>['iana9','dabt'].filter(k=>LS.get('own:mu_'+k)).join()+'.',
 muLoad=()=>{const K=muKey();if(muP&&MUK===K)return muP;MUK=K;return muP=Promise.all([muOpen('pack-mu2.json','mu_iana9',muNo),muOpen('pack-mu-r3.json','mu_dabt',{r:[],t:{}})]).then(([j,{r,t}])=>{const X=r.flatMap(c=>c[3].map(x=>({c,x})));muC.m.clear();MUK=muKey();return MU={m:muMap(j.e,e=>e[2]),t:Object.fromEntries(MSH.map(m=>[m.q,{...t[m.q],...j.t[m.q]}])),n:j.n.length?j.n:SURA.map(x=>x[0]),e:j.e,ty:j.ty,r,X,xm:muMap(X,z=>z.x[2])}}).catch(e=>{muP=null;MUK='';throw e})};
 const muHv=k=>!!LS.get('own:mu_'+k),muRdy=()=>muHv('iana9');
-const muByL=()=>muBy||=muOpen('pack-mu-by3.json','mu_malak',null).then(d=>{if(!d)throw 0;return d}).catch(e=>{muBy=null;throw e});
+const muByL=()=>muBy||=fetch('pack-mu-by3.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>j.d).catch(e=>{muBy=null;throw e});
 const arN=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]),muQ=c=>c?.kind==='quran'?MSH.find(m=>m.t===c.group)?.q||0:0,muV=(c,i)=>(c.n0||0)+i+1,muNm=(q,a,b)=>MU.n[q-1]+' '+arN(a)+(b>a?'-'+arN(b):'');
 /* النمط: يبقى كما تركه المستخدم حتى يغيّره بنفسه */
 const muOn=()=>LS.get('mumode')!=='0',muDir=()=>LS.get('mudir')||'up',muStart=()=>muDir()==='all'?LS.get('mudr')||'up':muDir();
@@ -1898,7 +1898,7 @@ function mutDlg(q,v,o={}){const d=$('dlg'),was=ses&&!au.paused&&!o.grade,hit=new
   const okB=K=>o.grade?btn((hit.has(K)?'✓ ':'')+'أصبت فيه',()=>{hit.has(K)?hit.delete(K):hit.add(K);box.querySelectorAll('.mok').forEach(z=>{if(z.dataset.k===K){const y=hit.has(K);z.classList.toggle('on',y);z.setAttribute('aria-pressed',y);z.textContent=(y?'✓ ':'')+'أصبت فيه'}});gl()},'mok',{'data-k':K,'aria-pressed':'false'}):null;
   const issue=x=>{
     const pl=(p,me)=>{const ok=me?null:okB(p[0]+':'+p[1]);return el('div',{class:'mcd'+(me?' me':'')},el('b',{class:'mhd'},muNm(p[0],p[1],p[2])),muTx(p),ok)};
-    let by=null;if(x.e[4]&&!muHv('malak'))by=[btn('السبب: حمّل «ملاك التأويل» ليظهر',()=>{d.close();showMut()},'mbb')];else if(x.e[4]){const bx=el('div',{class:'mby',hidden:true}),t=btn('السبب',async()=>{if(!bx.firstChild){t.disabled=true;try{const Y=(await muByL())[x.e[4]-1];bx.append(el('b',{class:'mhd'},Y[0]),...Y[1].map(y=>el('p',{},...muQt(y))),btn('اقرأه في كتابك',()=>{d.close();muPg(arD(Y[0].split('/').pop()),'mu_malak')},'mbb'))}catch(e){t.disabled=false;if(!muHv('malak')){d.close();return showMut()}return notice('تعذّر فتح السبب. تأكد من اتصالك بالإنترنت وحاول مرة أخرى.')}t.disabled=false}bx.hidden=!bx.hidden;t.textContent=bx.hidden?'السبب':'أخفِ السبب';t.setAttribute('aria-expanded',!bx.hidden)},'mbb',{'aria-expanded':'false'});by=[t,bx]}
+    let by=null;if(x.e[4]){const bx=el('div',{class:'mby',hidden:true}),t=btn('السبب',async()=>{if(!bx.firstChild){t.disabled=true;try{const Y=(await muByL())[x.e[4]-1];bx.append(el('b',{class:'mhd'},Y[0]),...Y[1].map(y=>el('p',{},...muQt(y))),muHv('malak')?btn('اقرأه في كتابك',()=>{d.close();muPg(arD(Y[0].split('/').pop()),'mu_malak')},'mbb'):'')}catch(e){t.disabled=false;return notice('تعذّر فتح السبب. تأكد من اتصالك بالإنترنت وحاول مرة أخرى.')}t.disabled=false}bx.hidden=!bx.hidden;t.textContent=bx.hidden?'السبب':'أخفِ السبب';t.setAttribute('aria-expanded',!bx.hidden)},'mbb',{'aria-expanded':'false'});by=[t,bx]}
     return el('section',{class:'mis'},el('h3',{class:'qt mtl',dir:'rtl',lang:'ar','data-notr':''},x.e[1]),pl(x.me,1),...x.L.map(p=>pl(p)),...x.e[3].map(t=>el('p',{class:'mru'},el('b',{},'الضابط: '),...muQt(t))),!x.e[3].length&&x.e[5]?el('p',{class:'soft'},x.e[5]):null,...(by||[]),...x.e[6].map(([t,pn])=>muType(x,t,pn,()=>d.close())))};
   const nk='munote:'+q+':'+v,ta=el('textarea',{rows:3,'aria-label':'ملاحظتي',placeholder:'اكتب ما يعينك على التفريق بينها'}),nv=LS.get(nk)||'';ta.value=nv;const sv=()=>LS.set(nk,ta.value.trim()||null);ta.oninput=sv;const nb=el('details',{class:'mno'},el('summary',{},nv?'✎ ملاحظتي':'أضف ملاحظتي'),ta);if(nv)nb.open=true;
   const box=el('div',{class:'mbx'}),draw=()=>{const E=o.grade?muAskQ(q,v):muSeen(q,v),G=new Map();if(!o.grade&&muHv('dabt'))for(const i of MU.xm.get(q+':'+v)||[]){const{c,x}=MU.X[i];if(!E.some(z=>z.e[7].includes(i)))G.set(c,[...(G.get(c)||[]),x])}box.replaceChildren(...(E.length?E.map(issue):[el('p',{class:'soft'},'لا متشابه لها فيما سبق إلى حفظك.')]),...[...G].map(([c,X])=>muRl(c,X,'الضبط بالتقعيد: '+c[1])))};draw();
@@ -2868,7 +2868,7 @@ function znDlg(){const d=$('dlg');d.onclose=()=>{d.onclose=null;if(znNew&&!ses){
     d.replaceChildren(el('h2',{},'اكتب الرمز'),i,say,go,btn('رجوع',off,'',W));i.focus()};
   znCode()?on():off();if(!d.open)d.showModal()}
 /* التحديث: الملف الصغير version.json يقول وش آخر نسخة */
-const APP_V='2026.12.22-25-dev490';
+const APP_V='2026.12.22-25-dev491';
 let swReg=null;
 if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('t-e62b5ed0e1/sw.js').then(r=>{swReg=r}).catch(()=>{});
 async function checkUpdate(loud){let v=null;
@@ -5437,6 +5437,12 @@ const NEWS=[
 "i": 101,
 "t": [
 "المزامنة بين الأجهزة: محفوظك ومراجعاتك وملاحظاتك تتبعك في أجهزتك كلها برمز واحد، بلا حساب. من الإعدادات، ثم «المزامنة بين الأجهزة»."
+]
+},
+{
+"i": 102,
+"t": [
+"المتشابهات: أحدث نسخة من الملف، والسبب من «ملاك التأويل» يُفتح مباشرة دون تحميل الكتاب."
 ]
 }
 ],last=NEWS.at(-1).i,showNews=all=>{const d=$('dlg'),N=NEWS.filter(x=>all||x.i>(+LS.get('newsSeen')||last-1)).slice(-4).reverse();LS.set('newsSeen',last);if(!N.length)return;d.replaceChildren(el('h2',{},'ما الجديد في هذا التحديث'),el('p',{class:'soft'},'النسخة ',el('bdi',{dir:'ltr'},APP_V.split('-').pop())),el('div',{style:'max-height:56vh;overflow:auto;text-align:start'},...N.map(x=>el('ul',{style:'margin:0;padding-inline-start:20px;display:grid;gap:9px;line-height:1.7'},...x.t.map(t=>el('li',{},t))))),btn('حسنًا',()=>d.close(),'main'));d.onclose=()=>{d.onclose=null};d.showModal()};
