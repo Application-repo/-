@@ -226,6 +226,7 @@ m0603tahaalfahd:['ألفية ابن مالك','طه الفهد','','20','https:/
 m0602maajidmustafa:['زاد المستقنع','ماجد مصطفى','MaajidMustafa/0602Zaad_MaajidMustafa','172'],
 m0601raashidalhulaybah:['بلوغ المرام','راشد الحليبة','RaashidAlHulaybah/0601Buloogh_RaashidAlHulaybah','216'],
 m0601sayfalrahmaanshaaheen:['بلوغ المرام','سيف الرحمن شاهين','SayfAlRahmaanShaaheen/0601Buloogh_SayfAlRahmaanShaaheen','286'],
+szdu:['الدرة البهية','طه الفهد','','10','https://alfiqh.net/%d9%85%d8%aa%d9%88%d9%86-%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%b7%d9%87-%d8%a7%d9%84%d9%81%d9%87%d8%af/'],
 shf:['الشاطبية','عبد الغني الفقيه','AbdulGhaniSaadiqAlFaqeeh/0814AsShaatibiyyah_AbdulGhaniSaadiqAlFaqeeh','74'],
 sh:['الشاطبية','د. محمود بن حليم','MahmudHaleem/0814AsShaatibiyyah_MahmudHaleem','72']};
 /* ملفات الكتب كما هي في موقع الشيخ. اسم الصفحة هو اسم الملف بحروف صغيرة، وما اختلف مذكور هنا */
@@ -240,3 +241,5 @@ function coach(rtl){document.getElementById('co')?.remove();const o=document.cre
 /* كتب من مواقع أخرى: [الاسم، الملف، صفحته] */
 const Z={};
 Z.x_s_maqsura=['شرح مقصورة ابن دريد، طبعة 1355هـ','https://archive.org/download/AAlexandrina-119585/119585_%D8%B4%D8%B1%D8%AD_%D9%85%D9%82%D8%B5%D9%88%D8%B1%D8%A9_%D8%A7%D8%A8%D9%86_%D8%AF%D8%B1%D9%8A%D8%AF_%D8%A7%D8%AD%D8%AA%D9%88%D8%AA_%D8%A7%D8%BA%D8%B1%D8%A7%D8%B6%D8%A7_%D8%AD%D8%AC%D8%A9_%D9%85%D9%86_%D9%81%D9%86%D9%88%D9%86_%D8%A7%D9%84%D8%B4%D8%B9%D8%B1_%D9%88%D8%A7%D9%84%D8%BA%D8%B2%D9%84.pdf','https://archive.org/details/AAlexandrina-119585'];
+Z.x_s_durra=['اللآلئ الزهية في ضبط الدرة البهية، محمود مرسي','https://www.alukah.net/library/0/153853','https://www.alukah.net/library/0/153853'];
+Z.x_s_wardi=['نصيحة الإخوان، شرح لامية ابن الوردي للقناوي، طبعة 1880م','https://archive.org/download/AAlexandrina-114883/114883_%D9%87%D8%B0%D8%A7_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D8%B4%D8%B1%D8%AD_%D9%84%D8%A7%D9%85%D9%8A%D8%A9_%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%89_%D9%86%D8%B5%D9%8A%D8%AD%D8%A9_%D8%A7%D9%84%D8%A7%D8%AE%D9%88%D8%A7%D9%86.pdf','https://archive.org/details/AAlexandrina-114883'];
