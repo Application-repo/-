@@ -249,3 +249,4 @@ Z.x_s_umar=['خطاب عمر بن الخطاب في القضاء، عبد الل
 Z.x_s_bukhari=['اعتقاد البخاري مع حاشيته، محمد زياد التكلة','https://www.alukah.net/Books/Files/Book_2405/BookFile/Re-Bukhari%20belief.pdf','https://www.alukah.net/library/0/41091/'];
 Z.x_s_waraqat=['فواتح البركات، شرح نظم الورقات','https://www.alukah.net/Books/Files/Book_5689/BookFile/fawteh.pdf','https://www.alukah.net/Books/Files/Book_5689/BookFile/fawteh.pdf'];
 Z.x_s_nuzhaf=['نزهة النظر بتعليقات عبد الله الرحيلي','https://www.alukah.net/Books/Files/Book_13353/BookFile/nuzhat_alnazar_mae_jme.pdf','https://www.alukah.net/library/0/151154/'];
+Z.x_s_murtaqa=['نيل السول على مرتقى الوصول للولاتي، طبعة 1327هـ','https://archive.org/download/feqh-04/3756--1327.zip','https://archive.org/details/feqh-04'];
