@@ -228,6 +228,8 @@ m0602abdulazizassini:['زاد المستقنع','عبد العزيز الصين�
 m0601raashidalhulaybah:['بلوغ المرام','راشد الحليبة','RaashidAlHulaybah/0601Buloogh_RaashidAlHulaybah','216'],
 m0601sayfalrahmaanshaaheen:['بلوغ المرام','سيف الرحمن شاهين','SayfAlRahmaanShaaheen/0601Buloogh_SayfAlRahmaanShaaheen','286'],
 szdu:['الدرة البهية','طه الفهد','','10','https://alfiqh.net/%d9%85%d8%aa%d9%88%d9%86-%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%b7%d9%87-%d8%a7%d9%84%d9%81%d9%87%d8%af/'],
+m0835:['آداب المشي إلى الصلاة','عبد العزيز الصيني','AbdulAzizAsSini/0835AadaabAsSalaah_AbdulAzizAsSini','48'],
+m0824abdullahalwaayely:['مختصر قواعد الأسماء والصفات','عبد الله الوايلي','AbdullahAlWaayely/0824QawaaidAlAsmaWasSifaat_Mukhtasar_AbdullahAlWaayely','16'],
 shf:['الشاطبية','عبد الغني الفقيه','AbdulGhaniSaadiqAlFaqeeh/0814AsShaatibiyyah_AbdulGhaniSaadiqAlFaqeeh','74'],
 sh:['الشاطبية','د. محمود بن حليم','MahmudHaleem/0814AsShaatibiyyah_MahmudHaleem','72']};
 /* ملفات الكتب كما هي في موقع الشيخ. اسم الصفحة هو اسم الملف بحروف صغيرة، وما اختلف مذكور هنا */
@@ -251,3 +253,5 @@ Z.x_s_waraqat=['فواتح البركات، شرح نظم الورقات','https
 Z.x_s_nuzhaf=['نزهة النظر بتعليقات عبد الله الرحيلي','https://www.alukah.net/Books/Files/Book_13353/BookFile/nuzhat_alnazar_mae_jme.pdf','https://www.alukah.net/library/0/151154/'];
 Z.x_s_murtaqa=['نيل السول على مرتقى الوصول للولاتي، طبعة 1327هـ','https://archive.org/download/feqh-04/3756--1327.zip','https://archive.org/details/feqh-04'];
 Z.x_s_hazmi=['الشرح المختصر على نظم الآجرومية، أحمد الحازمي','https://saaid.org/book/21/15335.pdf','https://saaid.org/book/21/15335.pdf'];
+Z.x_s_qatr=['شرح قطر الندى وبل الصدى، ابن هشام الأنصاري','https://s2.ketabonline.com/uploads/2020/04/2520946372353785472.pdf','https://ketabonline.com/ar/books/5466'];
+Z.x_s_adab=['شرح آداب المشي إلى الصلاة، من تقريرات محمد بن إبراهيم آل الشيخ','','https://islamhouse.com/ar/books/144995/'];
