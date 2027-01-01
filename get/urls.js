@@ -230,6 +230,10 @@ m0601sayfalrahmaanshaaheen:['بلوغ المرام','سيف الرحمن شاه�
 szdu:['الدرة البهية','طه الفهد','','10','https://alfiqh.net/%d9%85%d8%aa%d9%88%d9%86-%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%b7%d9%87-%d8%a7%d9%84%d9%81%d9%87%d8%af/'],
 m0835:['آداب المشي إلى الصلاة','عبد العزيز الصيني','AbdulAzizAsSini/0835AadaabAsSalaah_AbdulAzizAsSini','48'],
 m0824abdullahalwaayely:['مختصر قواعد الأسماء والصفات','عبد الله الوايلي','AbdullahAlWaayely/0824QawaaidAlAsmaWasSifaat_Mukhtasar_AbdullahAlWaayely','16'],
+mnasialialamiri:['نصيحة ابن دقيق العيد لقاضي إخميم','علي العامري','AliAlAmiri/NasihahIbnDaqiq_AliAlAmiri','4'],
+mnasiraashidalhulaybah:['نصيحة ابن دقيق العيد لقاضي إخميم','راشد الحليبة','RaashidAlHulaybah/NasihahIbnDaqiq_RaashidAlHulaybah','5'],
+mnasimuhammadashshareefhaweel:['نصيحة ابن دقيق العيد لقاضي إخميم','محمد الشريف حويل','MuhammadAshShareefHaweel/NasihahIbnDaqiq_MuhammadAshShareefHaweel','4'],
+mnasiabdurrahmaanashsaraby:['نصيحة ابن دقيق العيد لقاضي إخميم','عبد الرحمن الشرعبي','AbdurRahmaanAshSaraby/NasihahIbnDaqiq_AbdurRahmaanAshSaraby','4'],
 shf:['الشاطبية','عبد الغني الفقيه','AbdulGhaniSaadiqAlFaqeeh/0814AsShaatibiyyah_AbdulGhaniSaadiqAlFaqeeh','74'],
 sh:['الشاطبية','د. محمود بن حليم','MahmudHaleem/0814AsShaatibiyyah_MahmudHaleem','72']};
 /* ملفات الكتب كما هي في موقع الشيخ. اسم الصفحة هو اسم الملف بحروف صغيرة، وما اختلف مذكور هنا */
@@ -247,6 +251,7 @@ Z.x_s_maqsura=['شرح مقصورة ابن دريد، طبعة 1355هـ','https:
 Z.x_s_durra=['اللآلئ الزهية في ضبط الدرة البهية، محمود مرسي','https://www.alukah.net/library/0/153853','https://www.alukah.net/library/0/153853'];
 Z.x_s_wardi=['نصيحة الإخوان، شرح لامية ابن الوردي للقناوي، طبعة 1880م','https://archive.org/download/AAlexandrina-114883/114883_%D9%87%D8%B0%D8%A7_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D8%B4%D8%B1%D8%AD_%D9%84%D8%A7%D9%85%D9%8A%D8%A9_%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%89_%D9%86%D8%B5%D9%8A%D8%AD%D8%A9_%D8%A7%D9%84%D8%A7%D8%AE%D9%88%D8%A7%D9%86.pdf','https://archive.org/details/AAlexandrina-114883'];
 Z.x_s_zad2=['زاد المسلم فيما اتفق عليه البخاري ومسلم، الجزء الثاني','https://archive.org/download/ZadAlmuslimMayaba/zmebm02.pdf','https://archive.org/details/ZadAlmuslimMayaba'];
+Z.x_s_zad3=['زاد المسلم فيما اتفق عليه البخاري ومسلم، الجزء الثالث','https://archive.org/download/ZadAlmuslimMayaba/zmebm03.pdf','https://archive.org/details/ZadAlmuslimMayaba'];
 Z.x_s_zad4=['زاد المسلم فيما اتفق عليه البخاري ومسلم، الجزء الرابع','https://archive.org/download/ZadAlmuslimMayaba/zmebm04.pdf','https://archive.org/details/ZadAlmuslimMayaba'];
 Z.x_s_zad5=['زاد المسلم فيما اتفق عليه البخاري ومسلم، الجزآن الخامس والسادس','https://archive.org/download/ZadAlmuslimMayaba/zmebm05-6.pdf','https://archive.org/details/ZadAlmuslimMayaba'];
 Z.x_s_jarallah=['شرح طيبة النشر، موسى جار الله','https://archive.org/download/20200116_20200116_2028/%D8%B4%D8%B1%D8%AD%20%D8%B7%D9%8A%D8%A8%D8%A9%20%D8%A7%D9%84%D9%86%D8%B4%D8%B1%20%D9%84%D9%85%D9%88%D8%B3%D9%89%20%D8%AC%D8%A7%D8%B1%20%D8%A7%D9%84%D9%84%D9%87.pdf','https://archive.org/details/20200116_20200116_2028'];
@@ -259,3 +264,4 @@ Z.x_s_murtaqa=['نيل السول على مرتقى الوصول للولاتي�
 Z.x_s_hazmi=['الشرح المختصر على نظم الآجرومية، أحمد الحازمي','https://saaid.org/book/21/15335.pdf','https://saaid.org/book/21/15335.pdf'];
 Z.x_s_qatr=['شرح قطر الندى وبل الصدى، ابن هشام الأنصاري','https://s2.ketabonline.com/uploads/2020/04/2520946372353785472.pdf','https://ketabonline.com/ar/books/5466'];
 Z.x_s_adab=['شرح آداب المشي إلى الصلاة، من تقريرات محمد بن إبراهيم آل الشيخ','','https://islamhouse.com/ar/books/144995/'];
+Z.x_s_shams=['الشمس المنيرة في شرح ألفية السيرة، وليد بن إدريس المنيسي','https://almenesi.com/catplay.php?catsmktba=9','https://almenesi.com/catplay.php?catsmktba=9'];
